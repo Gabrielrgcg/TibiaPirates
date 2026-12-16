@@ -2,6 +2,8 @@
 
 A local browser game with four modes available immediately. Run it on your own computer, choose a card and start playing. You do not need a TibiaCamp account, Docker, a database server or private game files.
 
+**Choose your world.** A fresh install opens Saltwind Cay with guest saves. If you already have the private map and models, use [full world setup](#local-rookgaard-and-mainland) for local accounts, Rookgaard and the mainland. Both options include all four modes.
+
 ![The four choices on the Tibia Pirates home screen](docs/launcher.png)
 
 ## Play locally
@@ -45,13 +47,48 @@ The public world uses the Pirates RPG simulation on an original island, with an 
 
 ## Local Rookgaard and mainland
 
-If you have the original private TibiaCamp export and client libraries, set `PIRATES_CAMP_ROOT` to the folder containing its `assets/` and `mods/` directories. To remember that folder for both launchers, save a JSON object with a single `root` property in the ignored file `build/tibiacamp.json`. Use forward slashes in the path. An incomplete configured folder stops startup with an error.
+The GitHub download includes the game code and starter island. For the full world you need your own authorized local copy of the matching TibiaCamp export. Keep that folder outside the clone. Setup reads the files in place and saves only the folder path in the ignored file `build/tibiacamp.json`.
+
+1. Stop the running server with **Ctrl+C**.
+2. On Windows, double-click **Pirates-Setup.bat**. On macOS or Linux, run `npm ci` once and then `npm run setup`.
+3. Paste the path to the **parent folder containing both `assets` and `mods`**. Quoted paths and spaces work. Setup checks the map, collision data, models and interface. An incomplete folder leaves the previous selection unchanged.
+4. Windows setup opens the game automatically. From a terminal run `npm start`. Use the normal launcher next time.
+
+To **return to Saltwind Cay**, run setup again and type `island`, or run `npm run setup -- --island`. Switching worlds preserves both sets of saves. Run `npm run setup -- --check` to check the current selection without changing it.
+
+<details>
+<summary>Required private folders and terminal shortcuts</summary>
+
+| Path inside the selected folder | Contents |
+| --- | --- |
+| `assets/map/mainland/` | Complete version-2 export with matching world catalogue, scenery and collision files for floors 0–15 |
+| `assets/client/860/` | `Tibia.dat`, `Tibia.spr`, `outfit-models/` and `held-items/` |
+| `mods/tibia-pirates/world/web/assets/creatures/` | Animated creature models |
+| `mods/tibia-pirates/world/.generated/skin/` | Classic interface files and generated fonts |
+
+Choose the unpacked export with the libraries above. A raw map alone is insufficient. For noninteractive setup run `npm run setup -- "/path/to/TibiaCamp"`. The optional environment variable `PIRATES_CAMP_ROOT` overrides the saved selection for the current shell. Clear it before changing the saved selection.
+
+</details>
+
+### Playing with a local account
 
 Run **Pirates-Start.bat** or `npm start`. Select **Create account** to register locally and sign in. Returning players use **Log in**. The four game cards appear immediately. Only **Open Tibia World** needs a world character. Choose a name and outfit, create the character, then press **Enter world**. Use **WASD** to walk, **F** to interact, **C** for the camera, and right-click to use items or attack. **Games** takes you home from a safe area. **Account** returns to character selection.
 
 Private mode reads the original map, client data, skin and models in place. It creates separate local account and character databases in `build/saves/world/`. Keep that folder and its local signing key together when backing up saves. No online TibiaCamp login or production database is used. Keep the server on loopback and never share the private folder or saves.
 
 ## Development
+
+Use a Git checkout to edit the game. Restart the server after changing server code.
+
+```sh
+git clone https://github.com/Gabrielrgcg/TibiaPirates.git
+cd TibiaPirates
+git config core.hooksPath .githooks
+npm ci
+npm start
+```
+
+Run these checks from the same folder.
 
 ```sh
 npm run test:standalone
@@ -60,8 +97,8 @@ npm run audio:check
 npm run leak-guard
 ```
 
-The leak guard requires a Git checkout. Use `git config core.hooksPath .githooks` to enable it before committing. `bash scripts/test-all` runs the complete offline gate. Private-asset checks skip when their inputs are absent.
+The leak guard requires a Git checkout. `bash scripts/test-all` runs the complete offline gate. Set `PIRATES_CAMP_ROOT` to include the full-world integration checks. Private-asset checks skip when their inputs are absent.
 
-For the browser smoke test, set `NAVAL_BROWSER` to a local Chromium or Edge executable and run `npm run verify:browser`. It starts a separate server on an unused port with temporary saves, visits the four cards and saves screenshots under `build/browser/`. Run `npm run verify:browser -- versus` for a two-captain matchmaking check.
+For the browser smoke test, set `NAVAL_BROWSER` to a local Chromium or Edge executable and run `npm run verify:browser`. It uses the selected world, starts a separate server with temporary saves and visits the four cards. Screenshots stay under `build/browser/` for the island or `build/private-browser/` for the mainland. Run `npm run verify:browser -- versus` for a two-captain matchmaking check.
 
 See the [project layout and private asset boundary](mods/tibia-pirates/README.md) and [asset credits](CREDITS.md).
