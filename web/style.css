@@ -1,0 +1,43 @@
+@font-face{font-family:Grenze;src:url('/pirates/modules/naval/assets/ui/grenze-gotisch-latin-700-normal.woff2') format('woff2');font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#f3c775;--cream:#fff2d4;--teal:#10282e;--brass:#987144;font:16px Georgia,serif;color:var(--cream);background:#061821}
+body,h1,h2,p{margin:0}
+body.home{min-height:100svh;display:grid;place-items:center;background:linear-gradient(180deg,#03142152,#03141abe 65%,#04141aee),url('/pirates/modules/naval/assets/ui/pirates-sea-background-v1.webp') center/cover fixed}
+a{color:var(--gold);text-underline-offset:4px}button,a{touch-action:manipulation}button{cursor:pointer}
+:focus-visible{outline:3px solid #fff3ac;outline-offset:5px}
+.selector{width:min(1300px,94vw);padding:clamp(16px,2.5vh,40px) 0}
+.logo{display:block;width:min(450px,72vw,49vh);margin:auto;filter:drop-shadow(0 6px 6px #000a)}
+.ribbon,small,.tag{font:700 11px/1.4 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.16em;color:var(--gold)}
+.ribbon{display:flex;justify-content:center;align-items:center;gap:20px;font-size:13px;margin:12px auto 24px;text-shadow:1px 2px 3px #000;letter-spacing:.24em}
+.ribbon:before,.ribbon:after{content:'';height:1px;width:100px;background:linear-gradient(90deg,transparent,var(--gold))}
+.ribbon:after{transform:rotate(180deg)}
+.modes{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.4vw,22px)}
+.card,.panel{background:linear-gradient(150deg,#183a40,#0b2028 75%);border:1px solid #b58a4a;box-shadow:inset 0 0 0 4px #081820,inset 0 0 0 5px #775733,0 12px 30px #0007;border-radius:5px}
+.card{display:flex;flex-direction:column;min-width:0;padding:6px;position:relative;text-decoration:none;transition:transform .18s ease,border-color .18s ease}
+.cover{display:block;width:100%;object-fit:cover;aspect-ratio:1.44;border-bottom:2px solid var(--brass);object-position:center 42%}
+.card:last-child .cover{object-position:center 25%}
+.card:nth-child(2) .cover{object-position:73% center}
+.card div{display:flex;flex-direction:column;flex:1;padding:21px 17px 16px}
+.card:hover,.card:focus-visible{transform:translateY(-5px);border-color:#ffda81}
+h2,.panel h1,.world-header b{font:700 clamp(28px,2.45vw,40px)/1.1 Grenze,Georgia,serif;color:var(--cream);margin:6px 0 12px;text-shadow:0 2px 3px #0009}
+.card p,.panel p{color:#c3d4cf;line-height:1.45;font-size:16px;flex:1;margin:0 0 22px}
+.card strong,.action{background:linear-gradient(#f6cf86,#ce9448);border:1px solid #f8df9e;border-radius:3px;color:#332310;font:bold 16px Georgia,serif;text-align:center;padding:12px 14px;box-shadow:0 3px 0 #614123,inset 0 0 0 2px #845b26;text-decoration:none}
+.card:hover strong,.action:hover{filter:brightness(1.15)}
+footer{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:22px 5px 0;font:14px/1.4 system-ui;color:#cfdbd8}
+.panel{padding:32px;width:min(520px,92vw)}.panel p{margin:18px 0}.panel a,.panel button{display:block;margin:14px 0;width:100%}
+@media(max-width:1020px){.modes{grid-template-columns:repeat(2,1fr)}.selector{max-width:780px}.cover{aspect-ratio:2.4}.logo{max-width:320px}}
+@media(max-width:580px){.modes{grid-template-columns:1fr}.selector{width:91vw}.ribbon{gap:8px;letter-spacing:.15em;font-size:11px;white-space:nowrap}.ribbon:before,.ribbon:after{width:32px}.cover{aspect-ratio:2.65}.card div{padding:16px}.card p{margin-bottom:16px}footer{flex-direction:column;text-align:center}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover,.card:focus-visible{transform:none}}
+.world #game{width:100%;height:100dvh;display:flex;flex-direction:column}
+.world-header{display:flex;align-items:center;justify-content:space-between;padding:6px 22px;background:#0b2228;border-bottom:2px solid #c39654}
+.world-header b{font-size:27px;margin:0}.world-header span{color:#96e1b0;font:13px system-ui}
+.stage{flex:1;min-height:0;display:grid;grid-template-columns:1fr 275px}
+.stage aside{background:linear-gradient(140deg,#14343a,#091c24);padding:20px;border-left:2px solid #b5874b;overflow:auto}
+#island{display:block;width:100%;height:100%;min-width:0;min-height:0;outline:none;image-rendering:pixelated}
+.stage h2{font-size:30px;margin-bottom:6px}.stage h3{font:700 22px Grenze,Georgia,serif;color:#efc784;margin:18px 0 5px;border-top:1px solid #967f543f;padding-top:9px}
+.stage aside p,#pack{font:14px/1.45 system-ui;color:#d1ded8}
+.stage progress{width:100%;height:14px;accent-color:#8ed075;margin-top:7px}
+.stage button{background:#27545b;color:#fee3a7;border:1px solid #a5854b;border-radius:3px;padding:8px 12px;margin:8px 6px 0 0;font:bold 14px Georgia}
+.stage button:hover{background:#37727a}.stage button:disabled{opacity:.5}
+#notice{margin:16px 0;color:#fbe3a4}#health,.stage .keys{font-size:13px;color:#a5bbb9}
+@media(max-width:700px){.stage{grid-template-columns:1fr;grid-template-rows:60% 40%}.stage aside{border-left:none;border-top:2px solid #b5874b}.world-header{padding:8px}.world-header b{font-size:21px}}

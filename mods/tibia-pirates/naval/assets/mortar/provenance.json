@@ -1,0 +1,20 @@
+{
+  "author": "Gabriel, original Surface Creator mortar and projectile",
+  "sourceBundle": "pirate-mortar-surface-p45-2026-11-03",
+  "generator": "mods/tibia-pirates/naval/scripts/import-mortar.mjs",
+  "sourceUnitsPerMetre": 73.63636363636363,
+  "assets": {
+    "pirate-heavy-mortar": {
+      "sourceSha256": "12a410ff0a871778566e85e72564fe02f8cf1420afa6bded2aac9ed2314aa6b7",
+      "glbSha256": "6681630000bbadea2830eb443ac3e51265995d1bdf80f30bf6bc6b2d8774dd55",
+      "bytes": 139528,
+      "runtimeSource": "Artist-supplied optimized GLB",
+      "triangles": 1972
+    },
+    "pirate-mortar-cannonball": {
+      "sourceSha256": "1011e5dda503da039a21d04af4293c5dc0a685c7cd95c083d9ca672f9e72768a",
+      "glbSha256": "a87d42c23fb31680338a545036b24bae273f3cc4bb3c5c5ea86a5c9eeb7e922a",
+      "bytes": 47788
+    }
+  }
+}

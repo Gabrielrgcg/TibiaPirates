@@ -1,0 +1,53 @@
+import assert from 'node:assert/strict';
+import {mkdir,writeFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE?pathToFileURL(process.env.PLAYWRIGHT_MODULE).href:'playwright');
+const base=process.env.FISHING_RIG_URL??'http://127.0.0.1:8807',output=resolve(process.argv[2]??'build/kraken-rig');
+await mkdir(output,{recursive:true});
+const browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{channel:process.env.BROWSER_CHANNEL??'chrome'})});
+try{
+  const page=await browser.newPage({viewport:{width:1500,height:1120}}),errors=[],results={};
+  page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
+  await page.goto(base+'/rig-prototype.html');
+  const inspect=()=>page.evaluate(async()=>{const {inspect}=await import('/rig-prototype.mjs');return inspect();});
+  // Poll resolved snapshots: some bundled browser runtimes treat an async wait predicate as truthy.
+  const until=async(predicate)=>{const deadline=Date.now()+20000;while(Date.now()<deadline){if(predicate(await inspect()))return;await page.waitForTimeout(50);}throw Error('Rig did not reach the expected state: '+JSON.stringify(await inspect()));};
+  await until(s=>s.rasterSamples>=12&&s.fallbacks===1);
+  await page.evaluate(()=>new Promise(ok=>requestAnimationFrame(()=>requestAnimationFrame(ok))));
+  assert.equal((await inspect()).worker,true);
+  await page.screenshot({path:resolve(output,'one-arm.png'),fullPage:true});
+  const dragHandle=async key=>{
+    const point=await page.evaluate(async key=>{const {rig,project}=await import('/rig-prototype.mjs');const p=project(key==='body'?rig.body:rig.arms[0].points.at(-1)),canvas=document.querySelector('#stage'),r=canvas.getBoundingClientRect();return{x:r.x+p.x*r.width/canvas.width,y:r.y+p.y*r.height/canvas.height};},key);
+    await page.mouse.move(point.x,point.y);await page.mouse.down();await page.mouse.move(point.x+22,point.y-10,{steps:8});await page.mouse.up();
+  };
+  const initial=await inspect();await dragHandle('body');assert.notDeepEqual((await inspect()).body,initial.body);
+  const oldTip=(await inspect()).target;await dragHandle('tip');assert.notDeepEqual((await inspect()).target,oldTip);
+  await page.locator('#attach-ship').click();assert.equal((await inspect()).mode,'ship');
+  const range=async(id,value)=>page.locator('#'+id).evaluate((e,value)=>{e.value=value;e.dispatchEvent(new Event('input',{bubbles:true}));},String(value));
+  const oldTarget=(await inspect()).target;await range('ship-heading',65);await range('ship-y',20);assert.notDeepEqual((await inspect()).target,oldTarget);
+  await page.locator('#attach-player').click();assert.equal((await inspect()).mode,'player');
+  const playerTarget=(await inspect()).target;await range('player-x',19);await range('player-y',7);assert.notDeepEqual((await inspect()).target,playerTarget);
+  await page.locator('#stage').focus();await page.keyboard.down('ArrowLeft');await page.waitForTimeout(200);await page.keyboard.up('ArrowLeft');
+  assert.ok((await inspect()).error<.05);
+  await page.screenshot({path:resolve(output,'player-attachment.png'),fullPage:true});
+  await range('ship-x',280);assert.equal((await inspect()).mode,'free');assert.match((await inspect()).message,/beyond arm reach/);
+  await page.locator('#attach-ship').click();assert.equal((await inspect()).mode,'free');assert.match((await inspect()).message,/Cannot attach/);
+  await page.locator('#reset').click();await page.locator('#attach-ship').click();await page.locator('#release').click();assert.equal((await inspect()).mode,'free');
+  await page.locator('#pause').click();const frozen=(await inspect()).tip;await page.waitForTimeout(250);assert.deepEqual((await inspect()).tip,frozen);await page.locator('#pause').click();
+  await page.locator('#automatic').check();await page.waitForTimeout(1800);results.oneArm=await inspect();
+  await page.locator('[data-arms="8"]').click();await until(s=>s.rasterSamples>=60&&s.fallbacks===8);
+  results.eightArms=await inspect();assert.equal(results.eightArms.segments,224);assert.ok(results.eightArms.cache<=24);assert.equal(results.eightArms.fallbacks,8);
+  await page.screenshot({path:resolve(output,'eight-arms.png'),fullPage:true});
+  await page.locator('#stage').screenshot({path:resolve(output,'preview.png')});
+  await page.locator('#skeleton-only').check();await page.waitForTimeout(500);results.skeletonOnly=await inspect();
+  await page.screenshot({path:resolve(output,'skeleton-only.png'),fullPage:true});
+  await page.locator('[data-arms="1"]').click();await page.locator('#skeleton-only').uncheck();await page.locator('#sync-render').check();
+  await until(s=>s.rasterSamples>=5);
+  results.synchronous=await inspect();assert.equal(results.synchronous.worker,false);
+  await page.setViewportSize({width:390,height:844});await page.screenshot({path:resolve(output,'mobile.png'),fullPage:true});
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'no horizontal mobile overflow');
+  assert.deepEqual(errors,[]);
+  await writeFile(resolve(output,'browser-results.json'),JSON.stringify({passed:true,errors,results},null,2)+'\n');
+  console.log(JSON.stringify({passed:true,output,results},null,2));
+}finally{await browser.close();}

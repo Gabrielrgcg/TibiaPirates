@@ -1,0 +1,30 @@
+Five revised Surface Creator models, with the prior front/side design sheets as clothing references.
+Cutthroat has a large round clothed pot belly, studded leather shoulders, brown lapels,
+red cuffs, brass belt accents, gray knee reinforcements and dark boots.
+Corsair has a green/gold hat with short feather, full purple-charcoal coat sleeves,
+red/gold epaulettes, gold closures, red coat hem, gloves and two blades.
+Buccaneer has a green short-sleeve shirt, cream neck cloth, diagonal leather strap,
+voluminous red/cream striped breeches, wrist wraps and one flintlock.
+Marauder has a red tied bandana, teal sleeveless shirt, gray hip panels, small back
+fitting, brown trousers and boots, and a narrow hooked boarding pick.
+Quartermaster has an ivory skull and exposed ribs, green open vest, turquoise
+headband, red sash/breeches, skeletal hands/limbs, boot remnants and two blades.
+
+Anatomy is mirrored about X=0 with equal paired limb dimensions and lengths.
+Each hand contains a palm, four modeled fingers and an opposed thumb. These
+small digits naturally merge into a few pixels in native P45 sprites. They are
+hand-bound rigid geometry, with no additional finger animation bones.
+The same 24-bone source Walk/Run/Jump animations remain embedded in every GLB.
+Handed equipment, the diagonal strap and animated poses are intentionally asymmetric.
+
+models/: editable native Surface Creator Aseprite recipes, eight P45 views each.
+definitions/: reusable Surface Creator JSON. aseprite/: animated pixel timelines.
+orthographic/: front and side geometry at a common 3x sampling scale.
+previews/: enlarged review sheets, P45 comparison and animations.
+design-references/: exact copies of the approved illustrated outfit sheets.
+Native P45 exports retain one world unit per pixel and a one-pixel black border.
+New neutral anatomy deliberately changes the prior skewed/action silhouettes;
+weapon-inclusive old bounding rectangles are not used to stretch the bodies.
+Previous packs, original sprite references and downloaded source GLBs are preserved.
+
+Rebuild: powershell -File tools/improve-pirates.ps1

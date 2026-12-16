@@ -1,0 +1,82 @@
+import assert from 'node:assert/strict';
+import {mkdir,writeFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {createPiratesDev} from '../../dev.mjs';
+import {loadMainland} from '../mainland.mjs';
+import {reviewBrowser} from './review-browser.mjs';
+import {OBJECTIVES} from '../src/lantern/catalog.mjs';
+import {loadLanternMainland} from '../src/lantern/map.mjs';
+
+const output=resolve('build/lantern-review');await mkdir(output,{recursive:true});
+const app=await createPiratesDev({directory:resolve(output,'saves'),mainland:loadMainland({enabled:true}),lanternMainland:loadLanternMainland({directory:process.env.LANTERN_MAP_DIRECTORY}),lanternEnabled:true}),report={};let browser,deadline,progress;
+try{
+ const address=await app.listen(0);console.log('Lantern test host ready');browser=await reviewBrowser(output,{profileDirectory:resolve(output,'browser'),args:['--disable-component-update','--disable-features=OptimizationHints,OptimizationGuideModelDownloading','--disk-cache-size=1048576','--media-cache-size=1','--disable-gpu-shader-disk-cache']});console.log('Isolated browser ready');
+ progress=setInterval(()=>{const responses=browser.events.filter(e=>e.method==='Network.responseReceived');console.log('Resources received: '+responses.length+'; latest '+responses.at(-1)?.params.response.url.split('/').slice(-2).join('/'));},15000);
+ deadline=setTimeout(()=>void browser.close(),8*60000);
+ const wait=expression=>browser.wait(async()=>{try{return await browser.evaluate(expression);}catch(error){if(/navigated or closed|Execution context was destroyed|Cannot find context/.test(error.message))return false;throw error;}});
+ const navigateClick=expression=>browser.evaluate('setTimeout(()=>{'+expression+'},50);true');
+ await browser.send('Page.addScriptToEvaluateOnNewDocument',{source:"window.addEventListener('pirates:ready',e=>window.qaLantern=e.detail);"});
+ await browser.send('Network.enable');await browser.navigate('http://127.0.0.1:'+address.port+'/lantern');
+ await wait("Boolean(document.querySelector('.naval-heroes[open] [data-hero=adventurer]'))");console.log('Hero picker ready');
+ await browser.evaluate("document.querySelector('[data-hero=adventurer]').click();document.querySelector('[data-confirm-hero]').click()");
+ await wait("Boolean(document.querySelector('.lantern-journal'))");console.log('World mounted');
+ report.dom=await browser.evaluate("document.querySelector('.lantern-journal').textContent");assert.match(report.dom,/Mara/);
+ const actor=app.lantern.world.crew.find(a=>!a.bot);assert.ok(actor.terrainSupport);assert.equal(actor.dead,false);
+ await browser.screenshot('01-rookgaard-p45');
+ // Native key input proves that world movement is driven through the normal client controls.
+ const start=app.lantern.world.point(actor);await browser.send('Input.dispatchKeyEvent',{type:'keyDown',key:'d',code:'KeyD'});
+ await new Promise(ok=>setTimeout(ok,700));await browser.send('Input.dispatchKeyEvent',{type:'keyUp',key:'d',code:'KeyD'});
+ const end=app.lantern.world.point(actor);report.movement=Math.hypot(end.x-start.x,end.y-start.y);assert.ok(report.movement>.2);
+ await browser.screenshot('02-island-movement');
+ await browser.evaluate("qaLantern.game.renderer.setCameraMode('third')");
+ await wait('Boolean(qaLantern.game.renderer.perspective)||Boolean(qaLantern.game.renderer.cameraFailed)');
+ assert.equal(await browser.evaluate('Boolean(qaLantern.game.renderer.cameraFailed)'),false);
+ await wait('(()=>{const s=qaLantern.game.renderer.perspective?.coast?.world.stats;return s?.chunks>10&&s.scenery.instances>30&&s.pendingChunks===0&&s.scenery.pending===0})()');
+ report.native3d=await browser.evaluate('qaLantern.game.renderer.perspective.coast.world.stats');assert.equal(report.native3d.error,null);await browser.screenshot('03-rookgaard-3d');
+ const world=app.lantern.world,rook=app.lantern.atlas.cities[0].spawn;
+ const down=world.land.geometry.index.passages.filter(p=>p[4]===7&&p[8]===8&&!p[10]).sort((a,b)=>Math.hypot(a[1]-rook.x,a[2]-rook.y)-Math.hypot(b[1]-rook.x,b[2]-rook.y))[0];assert.ok(down,'Rookgaard has a native cave entrance');
+ world.place(actor,{x:down[1],y:down[2],z:down[3]});
+ await wait(`qaLantern.game.renderer.interactor?.id===${JSON.stringify(down[0])}`);
+ await browser.evaluate('qaLantern.game.renderer.canvas.focus()');
+ const press=async(key,code)=>{await browser.send('Input.dispatchKeyEvent',{type:'keyDown',key,code,windowsVirtualKeyCode:code==='Space'?32:key.toUpperCase().charCodeAt(0)});await browser.send('Input.dispatchKeyEvent',{type:'keyUp',key,code,windowsVirtualKeyCode:code==='Space'?32:key.toUpperCase().charCodeAt(0)});};
+ await press('e','KeyE');await browser.wait(()=>actor.groundSurface?.floor===8);await wait('qaLantern.game.renderer.perspective.underground&&!qaLantern.game.renderer.perspective.water.visible');await browser.screenshot('03b-rookgaard-cave-3d');
+ await browser.evaluate("window.lanternVideoParts=[];window.lanternVideo=new MediaRecorder(qaLantern.game.renderer.perspective.canvas.captureStream(10),{mimeType:'video/webm;codecs=vp8'});lanternVideo.ondataavailable=e=>{if(e.data.size)lanternVideoParts.push(e.data);};lanternVideo.start(200)");
+ await new Promise(ok=>setTimeout(ok,1000));
+ await press(' ','Space');await browser.wait(()=>Boolean(actor.flight));await browser.wait(()=>Boolean(actor.terrainSupport&&!actor.flight));assert.equal(actor.groundSurface.floor,8);assert.equal(actor.water,null);
+ world.saveActor(actor);const checkpoint=app.lantern.store.load(actor.profileId);assert.equal(checkpoint.positionFrame.sourceX,app.lantern.atlas.layout.sourceBounds.x1);assert.ok(checkpoint.position.z<0);report.caveCheckpoint=checkpoint.position;
+ await new Promise(ok=>setTimeout(ok,1000));
+ const video=await browser.evaluate("new Promise(resolve=>{lanternVideo.onstop=()=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.readAsDataURL(new Blob(lanternVideoParts,{type:'video/webm'}));};lanternVideo.stop();})"),videoBytes=Buffer.from(video.split(',')[1],'base64');assert.ok(videoBytes.length>1000,'Cave recording contains video frames');await writeFile(resolve(output,'lantern-cave-jump.webm'),videoBytes);report.videoBytes=videoBytes.length;
+ await browser.evaluate("qaLantern.game.renderer.setCameraMode('p45')");await wait('!qaLantern.game.renderer.perspective&&qaLantern.game.renderer.nativeCoastView.cutFloor===8');await browser.screenshot('03c-rookgaard-cave-p45');
+ const up=world.land.interaction(world.point(actor));assert.equal(up?.kind,'ladder');await wait(`qaLantern.game.renderer.interactor?.id===${JSON.stringify(up.id)}`);await press('e','KeyE');await browser.wait(()=>actor.groundSurface?.floor===7);report.caveRoundTrip=true;console.log('Lantern normal E cave descent, jump, checkpoint and P45 climb passed');
+ await browser.evaluate("qaLantern.game.renderer.setCameraMode('p45')");await wait('!qaLantern.game.renderer.perspective');
+ report.perspectiveReleased=true;
+ // Short isolated setup checks the city adapter; the separate journey proves ordinary-input progression.
+ for(const objective of OBJECTIVES.filter(o=>['rookgaard','crossing'].includes(o.chapter)))app.lantern.store.complete(actor.profileId,objective.id);
+ app.lantern.world.place(actor,app.lantern.atlas.cities.find(c=>c.id==='thais').point);
+ await wait("qaLantern.game.state.lantern.nearby.includes('elian')");
+ await browser.send('Input.dispatchKeyEvent',{type:'keyDown',key:'e',code:'KeyE'});await browser.send('Input.dispatchKeyEvent',{type:'keyUp',key:'e',code:'KeyE'});
+ await wait("Boolean(document.querySelector('.lantern-dialog[open]'))");
+ await browser.screenshot('04-thais-npc');
+ await navigateClick("[...document.querySelectorAll('.lantern-dialog button')].find(b=>b.textContent==='Prepare The Last Watch').click()");
+ await wait("Boolean(document.querySelector('.bc-landing'))");await browser.screenshot('05-arcade-entry');
+ await navigateClick("document.querySelector('.bc-exit').click()");
+ await wait("Boolean(document.querySelector('.naval-heroes[open]'))");await browser.evaluate("document.querySelector('[data-hero=adventurer]').click();document.querySelector('[data-confirm-hero]').click()");
+ await wait("Boolean(document.querySelector('.lantern-journal'))");
+ assert.equal(app.lantern.store.load(actor.profileId).home,'thais');assert.equal(app.lantern.store.load(actor.profileId).activity,null);report.arcadeRoundTrip=true;
+ const identity=actor.profileId;
+ const enterNpc=async(cityId,npc)=>{
+  const captain=app.lantern.world.crew.find(a=>!a.bot&&a.profileId===identity),city=app.lantern.atlas.cities.find(c=>c.id===cityId);
+  app.lantern.store.discover(identity,cityId);app.lantern.world.place(captain,city.point);
+  await wait(`qaLantern.game.state.lantern.nearby.includes('${npc}')&&qaLantern.game.state.lantern.progress.location==='${cityId}'`);
+  await browser.send('Input.dispatchKeyEvent',{type:'keyDown',key:'e',code:'KeyE'});await browser.send('Input.dispatchKeyEvent',{type:'keyUp',key:'e',code:'KeyE'});await wait("Boolean(document.querySelector('.lantern-dialog[open]'))");
+ };
+ const rejoin=async()=>{await wait("Boolean(document.querySelector('.naval-heroes[open]'))");await browser.evaluate("document.querySelector('[data-hero=adventurer]').click();document.querySelector('[data-confirm-hero]').click()");await wait("Boolean(document.querySelector('.lantern-journal'))");};
+ await enterNpc('venore','pell');await navigateClick("[...document.querySelectorAll('.lantern-dialog button')].find(b=>b.textContent==='Prepare Deepwater Fishing').click()");
+ await wait("Boolean(document.querySelector('.dw:not([hidden])'))&&getComputedStyle(document.querySelector('.dw')).visibility!=='hidden'&&Boolean(document.querySelector('.dw-harbor [data-action=start]'))");await browser.screenshot('06-fishing-npc-entry');await navigateClick("document.querySelector('.dw-harbor [data-action=exit]').click()");await rejoin();assert.equal(app.lantern.store.load(identity).home,'venore');report.fishingRoundTrip=true;
+ await enterNpc('carlin','ysra');await navigateClick("[...document.querySelectorAll('.lantern-dialog button')].find(b=>b.textContent==='Prepare Naval PvP').click()");
+ await wait("[...document.querySelectorAll('.pirates-tabs button')].some(b=>b.textContent.toLowerCase().includes('crew')&&b.getAttribute('aria-current')==='page')&&Boolean(document.querySelector('#local-lantern:not([hidden])'))");await browser.screenshot('07-pvp-npc-preparation');await navigateClick("document.querySelector('#local-lantern').click()");await rejoin();assert.equal(app.lantern.store.load(identity).home,'carlin');report.pvpRoundTrip=true;
+ app.lantern.world.startGhost();await wait("qaLantern.game.state.ships.some(s=>s.team==='hostile')");report.largeEncounterStream=true;
+ const errors=browser.events.filter(e=>e.method==='Runtime.exceptionThrown').map(e=>e.params.exceptionDetails);assert.deepEqual(errors,[]);
+ report.errors=errors;report.resources=browser.events.filter(e=>e.method==='Network.responseReceived'&&e.params.response.status>=400).map(e=>({url:e.params.response.url,status:e.params.response.status}));assert.deepEqual(report.resources,[]);report.passed=true;console.log('Lantern browser entry and ordinary-input movement passed.');
+}catch(error){report.failure=error.stack;report.page=await browser?.evaluate("({url:location.href,dom:document.body.innerText.slice(-4000)})").catch(()=>null);report.errors=browser?.events.filter(e=>e.method==='Runtime.exceptionThrown').map(e=>e.params.exceptionDetails);await browser?.screenshot('failure').catch(()=>{});throw error;}
+finally{clearTimeout(deadline);clearInterval(progress);await browser?.close();await app.close();await writeFile(resolve(output,'report.json'),JSON.stringify(report,null,2));}

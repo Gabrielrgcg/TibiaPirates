@@ -1,0 +1,69 @@
+@font-face{font-family:Camp UI;src:url('/world/ui/skin/monochrome.otf') format('opentype');font-display:swap}
+@font-face{font-family:Camp Rounded;src:url('/world/ui/skin/rounded.otf') format('opentype');font-display:swap}
+.world-play,.world-play button,.world-play input,.world-play select,.world-play dialog{font-family:"Camp UI",Verdana,sans-serif;font-size:11px}
+.world-play{color:#dfdfdf;background:#464646;grid-template-columns:minmax(0,1fr) 196px}
+.world-play .world-toolbar,.world-play .world-sidebar{background-color:#474747}
+.world-play .world-toolbar>b{font:inherit;color:#ddd}
+.classic-shortcuts{display:flex;gap:2px;margin-left:auto}
+.classic-shortcuts button{width:22px;height:22px;background-repeat:no-repeat;background-position:center;image-rendering:pixelated}
+.classic-shortcuts button[aria-pressed=true]{background-color:#33638b}
+.world-sidebar{grid-column:2;grid-row:2/4}
+.world-play .world-console{grid-column:1;min-width:0}
+.world-play .rpg-window{box-sizing:border-box;border:1px solid #242424;box-shadow:inset 0 0 0 1px #727272;background:#525252;color:#ddd}
+.world-play .rpg-window[hidden]{display:none}
+.world-play .rpg-window h2,.world-play .rpg-window summary{box-sizing:border-box;font:11px "Camp UI",Verdana,sans-serif;color:white;text-shadow:1px 1px #111;padding:3px 44px 2px 5px;min-height:20px;background:linear-gradient(#535353,#333);margin-bottom:2px}
+.rpg-window h2::before,.rpg-window summary::before{content:"";display:inline-block;width:15px;height:14px;margin-right:4px;vertical-align:middle;background:var(--window-icon) center/contain no-repeat;image-rendering:pixelated}
+.rpg-window .classic-window-tools button{font:10px Verdana,sans-serif;padding:0;min-width:13px;height:14px}
+.world-play .classic-meter{box-sizing:border-box;line-height:13px;text-align:center;height:16px;border:1px solid #111;box-shadow:inset 0 0 0 1px #777;color:white;text-shadow:1px 1px #000,-1px 0 #000;background:linear-gradient(180deg,#ffffff36,transparent 60%,#0005),linear-gradient(to right,var(--meter) var(--fill),#454545 var(--fill));margin:2px 0}
+[data-meter=Health]{--meter:#cc1d19}[data-meter=Mana]{--meter:#2727c5}[data-meter=Experience]{--meter:#86b515}
+.world-play .classic-fight-controls{display:flex;align-items:center;gap:3px;padding:2px 0}
+.classic-fight-controls button{width:20px;height:20px;min-width:20px;padding:0;font-size:0;background-position:0 0;background-size:20px 40px;border:none;image-rendering:pixelated}
+.classic-fight-controls button[aria-pressed=true]{background-position:0 -20px}
+.classic-fight-controls [data-chase-toggle]{margin-left:auto}
+.world-play .rpg-equipment{display:grid;grid-template-areas:"necklace head backpack" "left armor right" "ring legs ammo" ". feet .";grid-template-columns:repeat(3,34px);justify-content:center}
+.world-play .rpg-slot{background-position:center;background-repeat:no-repeat;image-rendering:pixelated}
+.world-play .rpg-slot>small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.world-play .rpg-battle-row button:first-child{position:relative;min-height:25px;text-align:left;padding-bottom:5px}
+.world-play .rpg-battle-row button:first-child::after{content:"";position:absolute;left:4px;right:4px;bottom:2px;height:3px;background:linear-gradient(to right,var(--health-color,#0b0) var(--health),#272727 var(--health));border:1px solid #151515}
+.world-server-log{min-height:0;overflow:auto;flex:1;background:#292929;color:#eee;padding:4px 7px}
+.world-status-text{position:absolute;z-index:5;left:5%;right:5%;bottom:5px;text-align:center;color:white;text-shadow:1px 1px black,-1px -1px black;font:11px "Camp Rounded",Verdana,sans-serif;pointer-events:none}
+.world-play .rpg-damage,.world-play .world-name{font:11px "Camp Rounded",Verdana,sans-serif;text-shadow:1px 1px #000,-1px -1px #000,1px -1px #000,-1px 1px #000}
+.world-play .world-name[data-health]::after{display:block;content:"";height:3px;width:28px;margin:1px auto 0;background:linear-gradient(to right,var(--health-color) var(--health),#191919 var(--health));border:1px solid #161616}
+@media(max-width:740px){.world-play{grid-template-columns:minmax(0,1fr) min(180px,36vw)}.world-play .world-toolbar{overflow-x:auto}.classic-shortcuts{margin-left:0}}
+.rpg-slot[data-slot="head"]{grid-area:head;background-image:url('/world/ui/skin/data/images/game/slots/head.png')}
+.rpg-slot[data-slot="necklace"]{grid-area:necklace;background-image:url('/world/ui/skin/data/images/game/slots/neck.png')}
+.rpg-slot[data-slot="armor"]{grid-area:armor;background-image:url('/world/ui/skin/data/images/game/slots/body.png')}
+.rpg-slot[data-slot="backpack"]{grid-area:backpack;background-image:url('/world/ui/skin/data/images/game/slots/back.png')}
+.rpg-slot[data-slot="left"]{grid-area:left;background-image:url('/world/ui/skin/data/images/game/slots/left-hand.png')}
+.rpg-slot[data-slot="right"]{grid-area:right;background-image:url('/world/ui/skin/data/images/game/slots/right-hand.png')}
+.rpg-slot[data-slot="feet"]{grid-area:feet;background-image:url('/world/ui/skin/data/images/game/slots/feet.png')}
+.rpg-slot[data-slot="legs"]{grid-area:legs;background-image:url('/world/ui/skin/data/images/game/slots/legs.png')}
+.rpg-slot[data-slot="ring"]{grid-area:ring;background-image:url('/world/ui/skin/data/images/game/slots/finger.png')}
+.rpg-slot[data-slot="ammo"]{grid-area:ammo;background-image:url('/world/ui/skin/data/images/game/slots/ammo.png')}
+.world-play .classic-fight-controls [data-stance=offensive]{background-image:url('/world/ui/skin/data/images/game/combatmodes/fightoffensive.png');font-size:0}
+.world-play .classic-fight-controls [data-stance=balanced]{background-image:url('/world/ui/skin/data/images/game/combatmodes/fightbalanced.png');font-size:0}
+.world-play .classic-fight-controls [data-stance=defensive]{background-image:url('/world/ui/skin/data/images/game/combatmodes/fightdefensive.png');font-size:0}
+.world-play .classic-fight-controls [data-chase-toggle]{background-image:url('/world/ui/skin/data/images/game/combatmodes/chasemode.png');font-size:0}
+.world-play .classic-fight-controls [data-pvp]{background-image:url('/world/ui/skin/data/images/game/combatmodes/safefight.png');font-size:0}
+.world-play.world-play{font-family:"Camp UI",Verdana,sans-serif}
+.world-play .world-name[data-health]{color:var(--health-color)}
+.world-play .rpg-combat-feedback{position:absolute;z-index:4;pointer-events:none}
+.rpg-hit-values{position:absolute;left:0;top:0}
+.rpg-combat-feedback canvas{position:absolute;transform:translate(-50%,-65%);image-rendering:pixelated}
+.world-play .rpg-combat-feedback .rpg-damage{position:absolute;left:0;transform:translateX(-50%);white-space:nowrap}
+.world-play .rpg-battle-row{position:relative}
+.world-play .rpg-battle-row:has(canvas) button:first-child{padding-left:27px}
+.rpg-battle-row canvas{position:absolute;left:1px;top:0;pointer-events:none;image-rendering:pixelated}
+.battle-order{display:flex;gap:2px}
+.battle-filters{display:flex;gap:3px}
+.world-play .battle-filters button{width:22px;height:20px;min-height:20px;padding:0;background-size:16px 16px;background-position:center;background-repeat:no-repeat;image-rendering:pixelated}
+.battle-filters button[aria-pressed=false]{filter:grayscale(1);opacity:.65}
+.world-play [data-skills]{max-height:120px;overflow-y:auto}
+.world-play .battle-order select{font:inherit;padding:1px;min-width:0}
+.world-play .world-selection{border:2px solid #2949bc;border-radius:0;filter:none}
+.world-play .world-selection.world-attacking{border-color:#e00000}
+.world-play .classic-shortcuts button{background-size:16px 16px;background-repeat:no-repeat;background-position:center}
+.world-play .rpg-window{position:relative;isolation:isolate}
+.world-play .rpg-window::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border:4px solid transparent;border-top-width:23px;border-image:url('/world/ui/skin/data/images/ui/miniwindow.png') 23 4 4 fill stretch;image-rendering:pixelated}
+.world-play .rpg-window h2,.world-play .rpg-window summary{background:transparent}
+.world-play .rpg-window.is-floating{position:fixed}

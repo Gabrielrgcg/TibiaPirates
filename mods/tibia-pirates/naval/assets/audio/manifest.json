@@ -1,0 +1,4622 @@
+{
+  "version": 6,
+  "author": "Tibia Pirates",
+  "license": "Original procedural audio. No imported recordings.",
+  "sources": {},
+  "recipe": "naval/scripts/generate-audio.mjs",
+  "sampleRate": 22050,
+  "format": "PCM16 WAV",
+  "bytes": 16520136,
+  "cues": {
+    "ui.hover": {
+      "id": "ui.hover",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Pointer enters an enabled control",
+      "trigger": "Pointer enters an enabled control",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.focus": {
+      "id": "ui.focus",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Keyboard focus enters a control",
+      "trigger": "Keyboard focus enters a control",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.click": {
+      "id": "ui.click",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Activate an enabled button",
+      "trigger": "Activate an enabled button",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.tab": {
+      "id": "ui.tab",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Navigate a tab or menu",
+      "trigger": "Navigate a tab or menu",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.toggle": {
+      "id": "ui.toggle",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Change a checkbox or select",
+      "trigger": "Change a checkbox or select",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.slider": {
+      "id": "ui.slider",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Adjust a range control",
+      "trigger": "Adjust a range control",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.open": {
+      "id": "ui.open",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Open a dialog or panel",
+      "trigger": "Open a dialog or panel",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.close": {
+      "id": "ui.close",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Close a dialog or panel",
+      "trigger": "Close a dialog or panel",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.confirm": {
+      "id": "ui.confirm",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Confirm an action",
+      "trigger": "Confirm an action",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.cancel": {
+      "id": "ui.cancel",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Cancel or return",
+      "trigger": "Cancel or return",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.invalid": {
+      "id": "ui.invalid",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Rejected or unavailable action",
+      "trigger": "Rejected or unavailable action",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.toast": {
+      "id": "ui.toast",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Informational notification",
+      "trigger": "Informational notification",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.error": {
+      "id": "ui.error",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Failed request or error notification",
+      "trigger": "Failed request or error notification",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.disconnect": {
+      "id": "ui.disconnect",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Connection lost",
+      "trigger": "Connection lost",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.reconnect": {
+      "id": "ui.reconnect",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Connection restored",
+      "trigger": "Connection restored",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.chart": {
+      "id": "ui.chart",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Open or close the sea chart",
+      "trigger": "Open or close the sea chart",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.select": {
+      "id": "ui.select",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Preview a hero, creature or destination",
+      "trigger": "Preview a hero, creature or destination",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.equip": {
+      "id": "ui.equip",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Change equipment",
+      "trigger": "Change equipment",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.place": {
+      "id": "ui.place",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Place a ship fitting",
+      "trigger": "Place a ship fitting",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.rotate": {
+      "id": "ui.rotate",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Rotate a fitting",
+      "trigger": "Rotate a fitting",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.remove": {
+      "id": "ui.remove",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Remove or store a fitting",
+      "trigger": "Remove or store a fitting",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.purchase": {
+      "id": "ui.purchase",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Purchase confirmed by host",
+      "trigger": "Purchase confirmed by host",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.reward": {
+      "id": "ui.reward",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Confirmed payout or reward",
+      "trigger": "Confirmed payout or reward",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.unlock": {
+      "id": "ui.unlock",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "New discovery or unlock",
+      "trigger": "New discovery or unlock",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.record": {
+      "id": "ui.record",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "New personal catch record",
+      "trigger": "New personal catch record",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.queue": {
+      "id": "ui.queue",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Enter or leave matchmaking",
+      "trigger": "Enter or leave matchmaking",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.match": {
+      "id": "ui.match",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Match found",
+      "trigger": "Match found",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.ready": {
+      "id": "ui.ready",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Accept or lock selection",
+      "trigger": "Accept or lock selection",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.decline": {
+      "id": "ui.decline",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Decline readiness",
+      "trigger": "Decline readiness",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.member": {
+      "id": "ui.member",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Another crew member becomes ready",
+      "trigger": "Another crew member becomes ready",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.countdown": {
+      "id": "ui.countdown",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Countdown second",
+      "trigger": "Countdown second",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.board": {
+      "id": "ui.board",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Board the ship",
+      "trigger": "Board the ship",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "ui.pause": {
+      "id": "ui.pause",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.28,
+      "recipe": "ui",
+      "description": "Pause or resume an Arcade voyage",
+      "trigger": "Pause or resume an Arcade voyage",
+      "variants": 3,
+      "priority": 75,
+      "cooldown": 90,
+      "loop": false,
+      "duration": 0.17,
+      "highpassHz": 0
+    },
+    "moment.departure": {
+      "id": "moment.departure",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.38,
+      "recipe": "stinger",
+      "description": "Confirmed voyage departure",
+      "trigger": "Confirmed voyage departure",
+      "variants": 3,
+      "priority": 85,
+      "cooldown": 800,
+      "loop": false,
+      "duration": 1.15,
+      "highpassHz": 0
+    },
+    "moment.victory": {
+      "id": "moment.victory",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.38,
+      "recipe": "stinger",
+      "description": "Victorious match result",
+      "trigger": "Victorious match result",
+      "variants": 3,
+      "priority": 85,
+      "cooldown": 800,
+      "loop": false,
+      "duration": 1.15,
+      "highpassHz": 0
+    },
+    "moment.defeat": {
+      "id": "moment.defeat",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.38,
+      "recipe": "stinger",
+      "description": "Failed voyage or lost match",
+      "trigger": "Failed voyage or lost match",
+      "variants": 3,
+      "priority": 85,
+      "cooldown": 800,
+      "loop": false,
+      "duration": 1.15,
+      "highpassHz": 0
+    },
+    "moment.results": {
+      "id": "moment.results",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.38,
+      "recipe": "stinger",
+      "description": "Expedition or competition results",
+      "trigger": "Expedition or competition results",
+      "variants": 3,
+      "priority": 85,
+      "cooldown": 800,
+      "loop": false,
+      "duration": 1.15,
+      "highpassHz": 0
+    },
+    "moment.bounty": {
+      "id": "moment.bounty",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.38,
+      "recipe": "stinger",
+      "description": "Bounty sighted or engaged",
+      "trigger": "Bounty sighted or engaged",
+      "variants": 3,
+      "priority": 85,
+      "cooldown": 800,
+      "loop": false,
+      "duration": 1.15,
+      "highpassHz": 0
+    },
+    "moment.beacon": {
+      "id": "moment.beacon",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.38,
+      "recipe": "stinger",
+      "description": "Reach a campaign beacon",
+      "trigger": "Reach a campaign beacon",
+      "variants": 3,
+      "priority": 85,
+      "cooldown": 800,
+      "loop": false,
+      "duration": 1.15,
+      "highpassHz": 0
+    },
+    "moment.boss": {
+      "id": "moment.boss",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.38,
+      "recipe": "stinger",
+      "description": "Boss introduction or phase transition",
+      "trigger": "Boss introduction or phase transition",
+      "variants": 3,
+      "priority": 85,
+      "cooldown": 800,
+      "loop": false,
+      "duration": 1.15,
+      "highpassHz": 0
+    },
+    "moment.act": {
+      "id": "moment.act",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.38,
+      "recipe": "stinger",
+      "description": "Clear a campaign act",
+      "trigger": "Clear a campaign act",
+      "variants": 3,
+      "priority": 85,
+      "cooldown": 800,
+      "loop": false,
+      "duration": 1.15,
+      "highpassHz": 0
+    },
+    "crew.step": {
+      "id": "crew.step",
+      "bus": "effects",
+      "radius": 12,
+      "near": 2,
+      "volume": 0.28,
+      "recipe": "wood",
+      "description": "Foot contact on wooden deck",
+      "trigger": "Foot contact on wooden deck",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 220,
+      "loop": false,
+      "duration": 0.32,
+      "highpassHz": 0
+    },
+    "crew.run": {
+      "id": "crew.run",
+      "bus": "effects",
+      "radius": 12,
+      "near": 2,
+      "volume": 0.28,
+      "recipe": "wood",
+      "description": "Running foot contact on wooden deck",
+      "trigger": "Running foot contact on wooden deck",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 220,
+      "loop": false,
+      "duration": 0.256,
+      "highpassHz": 0
+    },
+    "station.enter": {
+      "id": "station.enter",
+      "bus": "effects",
+      "radius": 12,
+      "near": 2,
+      "volume": 0.28,
+      "recipe": "wood",
+      "description": "Take control of a physical station",
+      "trigger": "Take control of a physical station",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 220,
+      "loop": false,
+      "duration": 0.2,
+      "highpassHz": 0
+    },
+    "station.leave": {
+      "id": "station.leave",
+      "bus": "effects",
+      "radius": 12,
+      "near": 2,
+      "volume": 0.28,
+      "recipe": "wood",
+      "description": "Leave a physical station",
+      "trigger": "Leave a physical station",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 220,
+      "loop": false,
+      "duration": 0.2,
+      "highpassHz": 0
+    },
+    "helm.turn": {
+      "id": "helm.turn",
+      "bus": "effects",
+      "radius": 12,
+      "near": 2,
+      "volume": 0.28,
+      "recipe": "wood",
+      "description": "Move the helm",
+      "trigger": "Move the helm",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 220,
+      "loop": false,
+      "duration": 0.2,
+      "highpassHz": 0
+    },
+    "repair.supply": {
+      "id": "repair.supply",
+      "bus": "effects",
+      "radius": 12,
+      "near": 2,
+      "volume": 0.28,
+      "recipe": "wood",
+      "description": "Take repair supplies",
+      "trigger": "Take repair supplies",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 220,
+      "loop": false,
+      "duration": 0.2,
+      "highpassHz": 0
+    },
+    "repair.hammer": {
+      "id": "repair.hammer",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Repair hammer makes confirmed contact",
+      "trigger": "Repair hammer makes confirmed contact",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 240,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "weapon.load": {
+      "id": "weapon.load",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Weapon reload begins",
+      "trigger": "Weapon reload begins",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 240,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "weapon.ram": {
+      "id": "weapon.ram",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Reload progress passes halfway",
+      "trigger": "Reload progress passes halfway",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 240,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "weapon.ready": {
+      "id": "weapon.ready",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Weapon finishes loading",
+      "trigger": "Weapon finishes loading",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 240,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "rigging.deploy": {
+      "id": "rigging.deploy",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Sail deployment changes",
+      "trigger": "Sail deployment changes",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 1000,
+      "loop": false,
+      "duration": 0.813,
+      "highpassHz": 0,
+      "exclusiveGroup": "sail-motion"
+    },
+    "rigging.fold": {
+      "id": "rigging.fold",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Sail folds",
+      "trigger": "Sail folds",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 1000,
+      "loop": false,
+      "duration": 0.813,
+      "highpassHz": 0,
+      "asset": "rigging.deploy",
+      "exclusiveGroup": "sail-motion"
+    },
+    "rigging.trim": {
+      "id": "rigging.trim",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.2,
+      "recipe": "wood",
+      "description": "Rigging trim changes",
+      "trigger": "Rigging trim changes",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 0,
+      "loop": true,
+      "duration": 1,
+      "highpassHz": 120
+    },
+    "rigging.creak": {
+      "id": "rigging.creak",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Loaded rigging creaks",
+      "trigger": "Loaded rigging creaks",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 240,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "anchor.contact": {
+      "id": "anchor.contact",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Anchor reaches the seabed",
+      "trigger": "Anchor reaches the seabed",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 240,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "anchor.replace": {
+      "id": "anchor.replace",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Replace a missing anchor",
+      "trigger": "Replace a missing anchor",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 240,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "anchor.cut": {
+      "id": "anchor.cut",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Cut an anchor line",
+      "trigger": "Cut an anchor line",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 240,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "harpoon.extract": {
+      "id": "harpoon.extract",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.34,
+      "recipe": "wood",
+      "description": "Finish extracting a harpoon",
+      "trigger": "Finish extracting a harpoon",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 240,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "anchor.lower": {
+      "id": "anchor.lower",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.3,
+      "recipe": "metal",
+      "description": "Anchor windlass lowers its line",
+      "trigger": "Anchor windlass lowers its line",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 100,
+      "loop": true,
+      "duration": 1.2,
+      "highpassHz": 120
+    },
+    "anchor.raise": {
+      "id": "anchor.raise",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.3,
+      "recipe": "metal",
+      "description": "Anchor windlass raises its line",
+      "trigger": "Anchor windlass raises its line",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 100,
+      "loop": true,
+      "duration": 1.2,
+      "highpassHz": 120
+    },
+    "winch.reel": {
+      "id": "winch.reel",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.3,
+      "recipe": "metal",
+      "description": "Winch reels under load",
+      "trigger": "Winch reels under load",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 100,
+      "loop": true,
+      "duration": 1.2,
+      "highpassHz": 120
+    },
+    "winch.payout": {
+      "id": "winch.payout",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.3,
+      "recipe": "metal",
+      "description": "Winch pays out cable",
+      "trigger": "Winch pays out cable",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 100,
+      "loop": true,
+      "duration": 1.2,
+      "highpassHz": 120
+    },
+    "cable.chain": {
+      "id": "cable.chain",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.3,
+      "recipe": "metal",
+      "description": "Chain strain under tension",
+      "trigger": "Chain strain under tension",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 100,
+      "loop": true,
+      "duration": 1.2,
+      "highpassHz": 120
+    },
+    "cable.rope": {
+      "id": "cable.rope",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.3,
+      "recipe": "metal",
+      "description": "Rope strain under tension",
+      "trigger": "Rope strain under tension",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 1800,
+      "loop": false,
+      "duration": 0.66,
+      "highpassHz": 0
+    },
+    "oar.stroke": {
+      "id": "oar.stroke",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Oar blade enters water",
+      "trigger": "Oar blade enters water",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "water.small": {
+      "id": "water.small",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Small object enters water",
+      "trigger": "Small object enters water",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "harpoon.fire": {
+      "id": "harpoon.fire",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Harpoon launcher fires",
+      "trigger": "Harpoon launcher fires",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "harpoon.hook": {
+      "id": "harpoon.hook",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Harpoon or tether attaches",
+      "trigger": "Harpoon or tether attaches",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "harpoon.cut": {
+      "id": "harpoon.cut",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Player cuts a harpoon line",
+      "trigger": "Player cuts a harpoon line",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "cable.break": {
+      "id": "cable.break",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Cable snaps under load",
+      "trigger": "Cable snaps under load",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "impact.wood": {
+      "id": "impact.wood",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Projectile strikes wooden structure",
+      "trigger": "Projectile strikes wooden structure",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "impact.metal": {
+      "id": "impact.metal",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Projectile strikes metal equipment",
+      "trigger": "Projectile strikes metal equipment",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.61,
+      "highpassHz": 0
+    },
+    "impact.flesh": {
+      "id": "impact.flesh",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Projectile strikes a creature or crew",
+      "trigger": "Projectile strikes a creature or crew",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "projectile.pass": {
+      "id": "projectile.pass",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Projectile passes close to the listener",
+      "trigger": "Projectile passes close to the listener",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "catch.secure": {
+      "id": "catch.secure",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Secure a creature in cargo or tow",
+      "trigger": "Secure a creature in cargo or tow",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "catch.release": {
+      "id": "catch.release",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Release a secured creature",
+      "trigger": "Release a secured creature",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "catch.lost": {
+      "id": "catch.lost",
+      "bus": "effects",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "water",
+      "description": "Lose a hooked or towed catch",
+      "trigger": "Lose a hooked or towed catch",
+      "variants": 3,
+      "priority": 60,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "water.breach": {
+      "id": "water.breach",
+      "bus": "effects",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.4,
+      "recipe": "water",
+      "description": "Medium body breaches or dives",
+      "trigger": "Medium body breaches or dives",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "creature.struggle": {
+      "id": "creature.struggle",
+      "bus": "effects",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.4,
+      "recipe": "water",
+      "description": "Hooked creature makes a forceful burst",
+      "trigger": "Hooked creature makes a forceful burst",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "crew.overboard": {
+      "id": "crew.overboard",
+      "bus": "effects",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.4,
+      "recipe": "water",
+      "description": "Crew body enters water",
+      "trigger": "Crew body enters water",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 1.32,
+      "highpassHz": 0,
+      "exclusiveGroup": "water-entry"
+    },
+    "crew.impact": {
+      "id": "crew.impact",
+      "bus": "effects",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.4,
+      "recipe": "water",
+      "description": "Thrown crew body strikes an object",
+      "trigger": "Thrown crew body strikes an object",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "crew.recover": {
+      "id": "crew.recover",
+      "bus": "effects",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.4,
+      "recipe": "water",
+      "description": "Crew member recovers from knockdown",
+      "trigger": "Crew member recovers from knockdown",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.38,
+      "highpassHz": 0
+    },
+    "hull.collision": {
+      "id": "hull.collision",
+      "bus": "effects",
+      "radius": 140,
+      "near": 2,
+      "volume": 0.42,
+      "recipe": "impact",
+      "description": "Ships or terrain collide",
+      "trigger": "Ships or terrain collide",
+      "variants": 3,
+      "priority": 70,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.85,
+      "highpassHz": 0
+    },
+    "hull.scrape": {
+      "id": "hull.scrape",
+      "bus": "effects",
+      "radius": 140,
+      "near": 2,
+      "volume": 0.42,
+      "recipe": "impact",
+      "description": "Hull slides against terrain",
+      "trigger": "Hull slides against terrain",
+      "variants": 3,
+      "priority": 70,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.85,
+      "highpassHz": 0
+    },
+    "hull.break": {
+      "id": "hull.break",
+      "bus": "effects",
+      "radius": 140,
+      "near": 2,
+      "volume": 0.42,
+      "recipe": "impact",
+      "description": "Structural component breaks",
+      "trigger": "Structural component breaks",
+      "variants": 3,
+      "priority": 70,
+      "cooldown": 350,
+      "loop": false,
+      "duration": 1.016,
+      "highpassHz": 0,
+      "cooldownGroup": "hull-fracture"
+    },
+    "hull.breach": {
+      "id": "hull.breach",
+      "bus": "effects",
+      "radius": 140,
+      "near": 2,
+      "volume": 0.42,
+      "recipe": "impact",
+      "description": "Deck tile opens into a breach",
+      "trigger": "Deck tile opens into a breach",
+      "variants": 3,
+      "priority": 70,
+      "cooldown": 350,
+      "loop": false,
+      "duration": 1.016,
+      "highpassHz": 0,
+      "asset": "hull.break",
+      "cooldownGroup": "hull-fracture"
+    },
+    "impact.explosion": {
+      "id": "impact.explosion",
+      "bus": "effects",
+      "radius": 140,
+      "near": 2,
+      "volume": 0.42,
+      "recipe": "impact",
+      "description": "Explosive projectile detonates",
+      "trigger": "Explosive projectile detonates",
+      "variants": 3,
+      "priority": 70,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 0.85,
+      "highpassHz": 0
+    },
+    "hull.flood": {
+      "id": "hull.flood",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.12,
+      "recipe": "water",
+      "description": "Open deck holes admit water",
+      "trigger": "Open deck holes admit water",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 1500,
+      "loop": true,
+      "duration": 2,
+      "highpassHz": 180
+    },
+    "hull.sink": {
+      "id": "hull.sink",
+      "bus": "effects",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.42,
+      "recipe": "impact",
+      "description": "Ship begins sinking",
+      "trigger": "Ship begins sinking",
+      "variants": 3,
+      "priority": 90,
+      "cooldown": 100,
+      "loop": false,
+      "duration": 2.539,
+      "highpassHz": 0
+    },
+    "crew.death": {
+      "id": "crew.death",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.34,
+      "recipe": "stinger",
+      "description": "Local pirate dies",
+      "trigger": "Local pirate dies",
+      "variants": 3,
+      "priority": 100,
+      "cooldown": 1000,
+      "loop": false,
+      "duration": 0.45,
+      "highpassHz": 0
+    },
+    "crew.respawn": {
+      "id": "crew.respawn",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.34,
+      "recipe": "stinger",
+      "description": "Local pirate respawns",
+      "trigger": "Local pirate respawns",
+      "variants": 3,
+      "priority": 100,
+      "cooldown": 1000,
+      "loop": false,
+      "duration": 0.45,
+      "highpassHz": 0
+    },
+    "warning.predator": {
+      "id": "warning.predator",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.34,
+      "recipe": "stinger",
+      "description": "Predator or creature attack telegraph",
+      "trigger": "Predator or creature attack telegraph",
+      "variants": 3,
+      "priority": 100,
+      "cooldown": 1000,
+      "loop": false,
+      "duration": 0.45,
+      "highpassHz": 0
+    },
+    "warning.tension": {
+      "id": "warning.tension",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.34,
+      "recipe": "stinger",
+      "description": "Cable tension crosses 70 percent",
+      "trigger": "Cable tension crosses 70 percent",
+      "variants": 3,
+      "priority": 100,
+      "cooldown": 1000,
+      "loop": false,
+      "duration": 0.45,
+      "highpassHz": 0
+    },
+    "warning.tension-critical": {
+      "id": "warning.tension-critical",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.34,
+      "recipe": "stinger",
+      "description": "Cable tension crosses 90 percent",
+      "trigger": "Cable tension crosses 90 percent",
+      "variants": 3,
+      "priority": 100,
+      "cooldown": 1000,
+      "loop": false,
+      "duration": 0.45,
+      "highpassHz": 0
+    },
+    "warning.timer": {
+      "id": "warning.timer",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.34,
+      "recipe": "stinger",
+      "description": "Expedition reaches its final minute",
+      "trigger": "Expedition reaches its final minute",
+      "variants": 3,
+      "priority": 100,
+      "cooldown": 1000,
+      "loop": false,
+      "duration": 0.45,
+      "highpassHz": 0
+    },
+    "warning.empty": {
+      "id": "warning.empty",
+      "bus": "ui",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.34,
+      "recipe": "stinger",
+      "description": "Local weapon is empty or unavailable",
+      "trigger": "Local weapon is empty or unavailable",
+      "variants": 3,
+      "priority": 100,
+      "cooldown": 1000,
+      "loop": false,
+      "duration": 0.45,
+      "highpassHz": 0
+    },
+    "weapon.cannon": {
+      "id": "weapon.cannon",
+      "bus": "effects",
+      "radius": 350,
+      "near": 6,
+      "volume": 0.38,
+      "recipe": "cannon",
+      "description": "Cannon discharge at its muzzle",
+      "trigger": "Cannon discharge at its muzzle",
+      "variants": 3,
+      "priority": 90,
+      "cooldown": 25,
+      "loop": false,
+      "duration": 1.65,
+      "highpassHz": 0,
+      "propagation": true
+    },
+    "weapon.mortar": {
+      "id": "weapon.mortar",
+      "bus": "effects",
+      "radius": 450,
+      "near": 6,
+      "volume": 0.4,
+      "recipe": "cannon",
+      "description": "Mortar discharge at its muzzle",
+      "trigger": "Mortar discharge at its muzzle",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 60,
+      "loop": false,
+      "duration": 2,
+      "highpassHz": 0,
+      "propagation": true
+    },
+    "weather.thunder": {
+      "id": "weather.thunder",
+      "bus": "effects",
+      "radius": 450,
+      "near": 6,
+      "volume": 0.4,
+      "recipe": "cannon",
+      "description": "Storm thunder at a world position",
+      "trigger": "Storm thunder at a world position",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 60,
+      "loop": false,
+      "duration": 2,
+      "highpassHz": 0,
+      "propagation": true
+    },
+    "creature.swim": {
+      "id": "creature.swim",
+      "bus": "creatures",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "water",
+      "description": "Water displacement from a nearby animal",
+      "trigger": "Water displacement from a nearby animal",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 0.65,
+      "highpassHz": 0
+    },
+    "creature.attack": {
+      "id": "creature.attack",
+      "bus": "creatures",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "water",
+      "description": "Nonvocal animal attacks",
+      "trigger": "Nonvocal animal attacks",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 0.65,
+      "highpassHz": 0
+    },
+    "creature.bite": {
+      "id": "creature.bite",
+      "bus": "creatures",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "water",
+      "description": "Predator bite or consumption",
+      "trigger": "Predator bite or consumption",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 0.65,
+      "highpassHz": 0
+    },
+    "creature.exhaust": {
+      "id": "creature.exhaust",
+      "bus": "creatures",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "water",
+      "description": "Creature becomes exhausted",
+      "trigger": "Creature becomes exhausted",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 0.65,
+      "highpassHz": 0
+    },
+    "creature.dive": {
+      "id": "creature.dive",
+      "bus": "creatures",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "water",
+      "description": "Creature crosses below the surface",
+      "trigger": "Creature crosses below the surface",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 0.65,
+      "highpassHz": 0
+    },
+    "whale.blow": {
+      "id": "whale.blow",
+      "bus": "creatures",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "water",
+      "description": "Surfacing cetacean exhales",
+      "trigger": "Surfacing cetacean exhales",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 0.65,
+      "highpassHz": 0
+    },
+    "whale.tail": {
+      "id": "whale.tail",
+      "bus": "creatures",
+      "radius": 100,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "water",
+      "description": "Large cetacean strikes water",
+      "trigger": "Large cetacean strikes water",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 0.65,
+      "highpassHz": 0
+    },
+    "call.humpback": {
+      "id": "call.humpback",
+      "bus": "creatures",
+      "radius": 220,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "call",
+      "description": "Humpback rising harmonic song",
+      "trigger": "Humpback rising harmonic song",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 30000,
+      "loop": false,
+      "duration": 4.061,
+      "highpassHz": 0,
+      "underwater": true,
+      "interval": 35,
+      "pitchVariation": 10
+    },
+    "call.sperm": {
+      "id": "call.sperm",
+      "bus": "creatures",
+      "radius": 220,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "call",
+      "description": "Sperm whale dry low click train",
+      "trigger": "Sperm whale dry low click train",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 20000,
+      "loop": false,
+      "duration": 2.336,
+      "highpassHz": 0,
+      "underwater": true,
+      "interval": 25,
+      "pitchVariation": 10
+    },
+    "call.blue": {
+      "id": "call.blue",
+      "bus": "creatures",
+      "radius": 220,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "call",
+      "description": "Blue whale slow deep rounded moan",
+      "trigger": "Blue whale slow deep rounded moan",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 7000,
+      "loop": false,
+      "duration": 2.1,
+      "highpassHz": 0,
+      "underwater": true
+    },
+    "call.moby": {
+      "id": "call.moby",
+      "bus": "creatures",
+      "radius": 220,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "call",
+      "description": "Moby Dick layered throaty mythic whale call",
+      "trigger": "Moby Dick layered throaty mythic whale call",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 7000,
+      "loop": false,
+      "duration": 2.1,
+      "highpassHz": 0,
+      "underwater": true
+    },
+    "call.dolphin": {
+      "id": "call.dolphin",
+      "bus": "creatures",
+      "radius": 220,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "call",
+      "description": "Dolphin bright short whistle",
+      "trigger": "Dolphin bright short whistle",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 7000,
+      "loop": false,
+      "duration": 2.1,
+      "highpassHz": 0,
+      "underwater": true
+    },
+    "call.orca": {
+      "id": "call.orca",
+      "bus": "creatures",
+      "radius": 220,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "call",
+      "description": "Orca nasal modulated call",
+      "trigger": "Orca nasal modulated call",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 7000,
+      "loop": false,
+      "duration": 2.1,
+      "highpassHz": 0,
+      "underwater": true
+    },
+    "call.narwhal": {
+      "id": "call.narwhal",
+      "bus": "creatures",
+      "radius": 220,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "call",
+      "description": "Narwhal delicate pulse and chirp",
+      "trigger": "Narwhal delicate pulse and chirp",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 7000,
+      "loop": false,
+      "duration": 2.1,
+      "highpassHz": 0,
+      "underwater": true
+    },
+    "whale.breach": {
+      "id": "whale.breach",
+      "bus": "creatures",
+      "radius": 220,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "water",
+      "description": "Large whale breaches and lands",
+      "trigger": "Large whale breaches and lands",
+      "variants": 3,
+      "priority": 40,
+      "cooldown": 7000,
+      "loop": false,
+      "duration": 1.4,
+      "highpassHz": 0,
+      "underwater": false
+    },
+    "kraken.emerge": {
+      "id": "kraken.emerge",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "mythic",
+      "description": "Kraken encounter emerges from dark water",
+      "trigger": "Kraken encounter emerges from dark water",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 4000,
+      "loop": false,
+      "duration": 2.031,
+      "highpassHz": 0,
+      "exclusiveGroup": "kraken-vocal",
+      "cooldownGroup": "kraken-vocal",
+      "cooldownPreempt": true,
+      "pitchVariation": 20
+    },
+    "kraken.arm": {
+      "id": "kraken.arm",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.24,
+      "recipe": "mythic",
+      "description": "Kraken arm sweeps or strikes",
+      "trigger": "Kraken arm sweeps or strikes",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 4000,
+      "loop": false,
+      "duration": 0.813,
+      "highpassHz": 0,
+      "exclusiveGroup": "kraken-vocal",
+      "cooldownGroup": "kraken-vocal",
+      "pitchVariation": 20
+    },
+    "kraken.grip": {
+      "id": "kraken.grip",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.24,
+      "recipe": "mythic",
+      "description": "Kraken grips a ship or pirate",
+      "trigger": "Kraken grips a ship or pirate",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 4000,
+      "loop": false,
+      "duration": 0.813,
+      "highpassHz": 0,
+      "asset": "kraken.arm",
+      "exclusiveGroup": "kraken-vocal",
+      "cooldownGroup": "kraken-vocal",
+      "pitchVariation": 20
+    },
+    "kraken.release": {
+      "id": "kraken.release",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "mythic",
+      "description": "A Kraken grip breaks or is rescued",
+      "trigger": "A Kraken grip breaks or is rescued",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 1.25,
+      "highpassHz": 0
+    },
+    "kraken.throw": {
+      "id": "kraken.throw",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "mythic",
+      "description": "Kraken launches a carried pirate",
+      "trigger": "Kraken launches a carried pirate",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 1.25,
+      "highpassHz": 0
+    },
+    "kraken.impact": {
+      "id": "kraken.impact",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "mythic",
+      "description": "Kraken attack impacts a target",
+      "trigger": "Kraken attack impacts a target",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 1.25,
+      "highpassHz": 0
+    },
+    "kraken.skip": {
+      "id": "kraken.skip",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "mythic",
+      "description": "Thrown pirate skips across water",
+      "trigger": "Thrown pirate skips across water",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 250,
+      "loop": false,
+      "duration": 1.32,
+      "highpassHz": 0,
+      "asset": "crew.overboard",
+      "exclusiveGroup": "water-entry"
+    },
+    "leviathan.call": {
+      "id": "leviathan.call",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.32,
+      "recipe": "mythic",
+      "description": "Leviathan supernatural resonant call",
+      "trigger": "Leviathan supernatural resonant call",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 2000,
+      "loop": false,
+      "duration": 2.031,
+      "highpassHz": 0,
+      "pitchVariation": 20,
+      "exclusiveGroup": "leviathan-vocal",
+      "cooldownGroup": "leviathan-announcement"
+    },
+    "leviathan.coil": {
+      "id": "leviathan.coil",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.3,
+      "recipe": "mythic",
+      "description": "Leviathan coils before attacking",
+      "trigger": "Leviathan coils before attacking",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 2000,
+      "loop": false,
+      "duration": 0.914,
+      "highpassHz": 0,
+      "pitchVariation": 20,
+      "exclusiveGroup": "leviathan-vocal",
+      "cooldownGroup": "leviathan-announcement"
+    },
+    "leviathan.breach": {
+      "id": "leviathan.breach",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "mythic",
+      "description": "Leviathan leaves the sea",
+      "trigger": "Leviathan leaves the sea",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 1.25,
+      "highpassHz": 0
+    },
+    "leviathan.land": {
+      "id": "leviathan.land",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "mythic",
+      "description": "Leviathan lands in the sea",
+      "trigger": "Leviathan lands in the sea",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 1.25,
+      "highpassHz": 0
+    },
+    "leviathan.dive": {
+      "id": "leviathan.dive",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "mythic",
+      "description": "Leviathan dives beneath the ship",
+      "trigger": "Leviathan dives beneath the ship",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 1.25,
+      "highpassHz": 0
+    },
+    "nature.call": {
+      "id": "nature.call",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "mythic",
+      "description": "Nature Call ability activates",
+      "trigger": "Nature Call ability activates",
+      "variants": 3,
+      "priority": 80,
+      "cooldown": 500,
+      "loop": false,
+      "duration": 1.25,
+      "highpassHz": 0
+    },
+    "ambient.ocean": {
+      "id": "ambient.ocean",
+      "bus": "ambience",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.08,
+      "recipe": "ambience",
+      "description": "Continuous open sea bed",
+      "trigger": "Continuous open sea bed",
+      "variants": 3,
+      "priority": 5,
+      "cooldown": 0,
+      "loop": true,
+      "duration": 3,
+      "highpassHz": 180
+    },
+    "ambient.wind": {
+      "id": "ambient.wind",
+      "bus": "ambience",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.1,
+      "recipe": "ambience",
+      "description": "Weather-dependent wind bed",
+      "trigger": "Weather-dependent wind bed",
+      "variants": 3,
+      "priority": 5,
+      "cooldown": 0,
+      "loop": true,
+      "duration": 3,
+      "highpassHz": 180
+    },
+    "ambient.rain": {
+      "id": "ambient.rain",
+      "bus": "ambience",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.2,
+      "recipe": "ambience",
+      "description": "Storm rain bed",
+      "trigger": "Storm rain bed",
+      "variants": 3,
+      "priority": 5,
+      "cooldown": 0,
+      "loop": true,
+      "duration": 3,
+      "highpassHz": 180
+    },
+    "ambient.port": {
+      "id": "ambient.port",
+      "bus": "ambience",
+      "radius": 0,
+      "near": 0,
+      "volume": 0.2,
+      "recipe": "ambience",
+      "description": "Quiet harbor and port bed",
+      "trigger": "Quiet harbor and port bed",
+      "variants": 3,
+      "priority": 5,
+      "cooldown": 0,
+      "loop": true,
+      "duration": 3,
+      "highpassHz": 180
+    },
+    "ambient.wake": {
+      "id": "ambient.wake",
+      "bus": "ambience",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.13,
+      "recipe": "ambience",
+      "description": "Ship-speed-dependent hull wash",
+      "trigger": "Ship-speed-dependent hull wash",
+      "variants": 3,
+      "priority": 10,
+      "cooldown": 0,
+      "loop": true,
+      "duration": 2,
+      "highpassHz": 180
+    },
+    "ambient.sail": {
+      "id": "ambient.sail",
+      "bus": "ambience",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.08,
+      "recipe": "ambience",
+      "description": "Wind-filled sail flapping",
+      "trigger": "Wind-filled sail flapping",
+      "variants": 3,
+      "priority": 10,
+      "cooldown": 0,
+      "loop": true,
+      "duration": 2,
+      "highpassHz": 180
+    },
+    "crew.bubbles": {
+      "id": "crew.bubbles",
+      "bus": "effects",
+      "radius": 12,
+      "near": 2,
+      "volume": 0.24,
+      "recipe": "water",
+      "description": "Living pirate struggles below the water surface",
+      "trigger": "Living pirate struggles below the water surface",
+      "variants": 3,
+      "priority": 65,
+      "cooldown": 100,
+      "loop": true,
+      "duration": 1.524,
+      "highpassHz": 120
+    },
+    "hull.strain": {
+      "id": "hull.strain",
+      "bus": "effects",
+      "radius": 140,
+      "near": 2,
+      "volume": 0.26,
+      "recipe": "wood",
+      "description": "Opposing loaded harpoons strain the hull",
+      "trigger": "Opposing loaded harpoons strain the hull",
+      "variants": 3,
+      "priority": 65,
+      "cooldown": 2800,
+      "loop": false,
+      "duration": 1.016,
+      "highpassHz": 0,
+      "asset": "hull.break",
+      "exclusiveGroup": "hull-strain"
+    },
+    "ambient.slow-wake": {
+      "id": "ambient.slow-wake",
+      "bus": "ambience",
+      "radius": 60,
+      "near": 2,
+      "volume": 0.1,
+      "recipe": "ambience",
+      "description": "Water wash while sailing slowly",
+      "trigger": "Water wash while sailing slowly",
+      "variants": 3,
+      "priority": 10,
+      "cooldown": 0,
+      "loop": true,
+      "duration": 2,
+      "highpassHz": 180
+    },
+    "weapon.rotate": {
+      "id": "weapon.rotate",
+      "bus": "effects",
+      "radius": 25,
+      "near": 2,
+      "volume": 0.14,
+      "recipe": "metal",
+      "description": "Physical artillery traverse/elevation movement",
+      "trigger": "Physical artillery traverse/elevation movement",
+      "variants": 3,
+      "priority": 35,
+      "cooldown": 0,
+      "loop": true,
+      "duration": 0.8,
+      "highpassHz": 120
+    },
+    "impact.metal-break": {
+      "id": "impact.metal-break",
+      "bus": "effects",
+      "radius": 140,
+      "near": 2,
+      "volume": 0.38,
+      "recipe": "metal",
+      "description": "Confirmed destruction of metal equipment",
+      "trigger": "Confirmed destruction of metal equipment",
+      "variants": 3,
+      "priority": 70,
+      "cooldown": 400,
+      "loop": false,
+      "duration": 0.61,
+      "highpassHz": 0,
+      "asset": "impact.metal"
+    },
+    "leviathan.pain": {
+      "id": "leviathan.pain",
+      "bus": "creatures",
+      "radius": 220,
+      "near": 2,
+      "volume": 0.24,
+      "recipe": "mythic",
+      "description": "Leviathan reacts to substantial confirmed damage",
+      "trigger": "Leviathan reacts to substantial confirmed damage",
+      "variants": 3,
+      "priority": 70,
+      "cooldown": 4000,
+      "loop": false,
+      "duration": 0.813,
+      "highpassHz": 0,
+      "exclusiveGroup": "leviathan-vocal",
+      "pitchVariation": 20
+    },
+    "leviathan.death": {
+      "id": "leviathan.death",
+      "bus": "creatures",
+      "radius": 280,
+      "near": 2,
+      "volume": 0.36,
+      "recipe": "mythic",
+      "description": "Confirmed Leviathan death",
+      "trigger": "Confirmed Leviathan death",
+      "variants": 3,
+      "priority": 85,
+      "cooldown": 4000,
+      "loop": false,
+      "duration": 1.219,
+      "highpassHz": 0,
+      "exclusiveGroup": "leviathan-vocal",
+      "pitchVariation": 10
+    }
+  },
+  "events": {
+    "cannon": "weapon.cannon",
+    "mortar": "weapon.mortar",
+    "hero": "ui.equip",
+    "anchor": "anchor.lower",
+    "player-death": "crew.death",
+    "player-respawn": "crew.respawn",
+    "reload": "weapon.ready",
+    "respawn": "crew.respawn",
+    "handheld-attack": "weapon.cannon",
+    "rpg-hit": "impact.flesh",
+    "harpoon": "harpoon.fire",
+    "tether": "harpoon.hook",
+    "harpoon-line-broken": "cable.break",
+    "sunk": "hull.sink",
+    "victory": "moment.victory",
+    "collision": "hull.collision",
+    "terrain-collision": "hull.collision",
+    "component-break": "hull.break",
+    "deck-breach": "hull.breach",
+    "harpoon-removed": "harpoon.extract",
+    "predator-body-bite": "creature.bite",
+    "predator-body-consumed": "creature.bite",
+    "predator-warning": "warning.predator",
+    "marine-killed": "impact.flesh",
+    "nature-call": "nature.call",
+    "boss-defeat-sinking": "hull.sink",
+    "bounty-engaged": "moment.bounty",
+    "boss-defeated": "moment.victory",
+    "bounty-cleared": "moment.act",
+    "beacon-reached": "moment.beacon",
+    "bounty-sighted": "moment.bounty",
+    "departure": "moment.departure",
+    "hooked": "harpoon.hook",
+    "cable-broken": "cable.break",
+    "catch-lost": "catch.lost",
+    "rig-warning": "ui.invalid",
+    "line-cleated": "harpoon.hook",
+    "creature-surge-warning": "warning.predator",
+    "return-warning": "warning.timer",
+    "stern-net-broken": "cable.break",
+    "stern-net-trapped": "harpoon.hook",
+    "hero-jump": "crew.step",
+    "hero-land": "crew.step",
+    "capture-failed": "cable.break",
+    "bullet-rain-warning": "warning.predator",
+    "attack-warning": "warning.predator",
+    "secured": "catch.secure",
+    "voyage-ended": "moment.results",
+    "catch-released": "catch.release",
+    "kraken-player-thrown": "kraken.throw",
+    "kraken-player-impact": "crew.impact",
+    "kraken-water-skip": "kraken.skip",
+    "abyss-warning": "warning.predator",
+    "kraken-emerged": "kraken.emerge",
+    "kraken-grab": "kraken.grip",
+    "kraken-grab-warning": "warning.predator",
+    "tentacles-rise": "kraken.emerge",
+    "tentacle-warning": "kraken.arm",
+    "tentacle-impact": "kraken.impact",
+    "leviathan-warning": "leviathan.coil",
+    "leviathan-impact": "leviathan.land",
+    "leviathan-body-hit": "impact.flesh"
+  },
+  "effects": {
+    "muzzle": null,
+    "explosion": "impact.explosion",
+    "impact": "impact.wood",
+    "splash": "water.small",
+    "sink": null
+  },
+  "controls": {
+    "chart": "ui.chart",
+    "close": "ui.close",
+    "cancel": "ui.cancel",
+    "exit": "ui.cancel",
+    "back": "ui.cancel",
+    "ready": "ui.ready",
+    "accept": "ui.ready",
+    "decline": "ui.decline",
+    "lock": "ui.ready",
+    "hero": "ui.select",
+    "select": "ui.select",
+    "destination": "ui.select",
+    "rotate": "ui.rotate",
+    "store": "ui.remove",
+    "remove": "ui.remove",
+    "place": "ui.place",
+    "equip": "ui.equip",
+    "pause": "ui.pause",
+    "resume": "ui.pause",
+    "queue": "ui.queue",
+    "buy": "ui.click",
+    "purchase": "ui.click",
+    "depart": "ui.click",
+    "sail": "ui.click"
+  },
+  "creatures": {
+    "sea-ocean-sunfish": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-bluefin-tuna": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-bottlenose-dolphin": {
+      "call": "call.dolphin",
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "whale.blow",
+      "breach": "whale.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-swordfish": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-manta-ray": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-hammerhead-shark": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-giant-pacific-octopus": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-tiger-shark": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-narwhal": {
+      "call": "call.narwhal",
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "whale.blow",
+      "breach": "whale.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-great-white-shark": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-giant-squid": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-orca": {
+      "call": "call.orca",
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "whale.blow",
+      "breach": "whale.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-whale-shark": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-humpback-whale": {
+      "call": "call.humpback",
+      "swim": "creature.swim",
+      "attack": "whale.tail",
+      "surface": "whale.blow",
+      "breach": "whale.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-megalodon": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "water.breach",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-sperm-whale": {
+      "call": "call.sperm",
+      "swim": "creature.swim",
+      "attack": "creature.attack",
+      "surface": "whale.blow",
+      "breach": "whale.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-blue-whale": {
+      "call": "call.blue",
+      "swim": "creature.swim",
+      "attack": "whale.tail",
+      "surface": "whale.blow",
+      "breach": "whale.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-moby-dick": {
+      "call": "call.moby",
+      "swim": "creature.swim",
+      "attack": "whale.breach",
+      "surface": "whale.blow",
+      "breach": "whale.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-kraken": {
+      "call": null,
+      "swim": "creature.swim",
+      "attack": "kraken.arm",
+      "surface": "kraken.emerge",
+      "breach": "water.breach",
+      "dive": "creature.dive",
+      "impact": "impact.flesh"
+    },
+    "sea-leviathan": {
+      "call": "leviathan.call",
+      "swim": "creature.swim",
+      "attack": "leviathan.coil",
+      "surface": "leviathan.breach",
+      "breach": "water.breach",
+      "dive": "leviathan.dive",
+      "impact": "impact.flesh"
+    }
+  },
+  "assets": [
+    {
+      "file": "ui.hover-0.wav",
+      "bytes": 7540,
+      "sha256": "deb7610f5889b4d83d445d7df186df69f282f3d720b672ca9a85fe8d4dbf5f3d"
+    },
+    {
+      "file": "ui.hover-1.wav",
+      "bytes": 7540,
+      "sha256": "cf9d61005d95fa6485e326e2af6b86fc8ba3548ada263e402d22275a470b0ba2"
+    },
+    {
+      "file": "ui.hover-2.wav",
+      "bytes": 7540,
+      "sha256": "20e2cfa0d711adc3151ba39a9721fddc8813f612ebfc6f58a80511d0c5af9b0e"
+    },
+    {
+      "file": "ui.focus-0.wav",
+      "bytes": 7540,
+      "sha256": "271d16062ec10fba5ec30f88d600a05c02b843210115d39fa6faa10012b318fa"
+    },
+    {
+      "file": "ui.focus-1.wav",
+      "bytes": 7540,
+      "sha256": "ff7f6782c04f8c40206d67a8b332d9888bf40c4ec736e90fa28574cc6d1e23e6"
+    },
+    {
+      "file": "ui.focus-2.wav",
+      "bytes": 7540,
+      "sha256": "8420ee230eaf3a82b7240c5afe4374bdadf7498c664124d92e0ff0493deb684d"
+    },
+    {
+      "file": "ui.click-0.wav",
+      "bytes": 7540,
+      "sha256": "7485e13f6ac88cce124614a4811575a80c8014176351eed924cad3aae8aab737"
+    },
+    {
+      "file": "ui.click-1.wav",
+      "bytes": 7540,
+      "sha256": "95ccba3e23db921a7ea9f880544ebdde8728fb30146bafe590b6a2f28d6a149b"
+    },
+    {
+      "file": "ui.click-2.wav",
+      "bytes": 7540,
+      "sha256": "50e91202fa2b721c79a13ed91f8f0a6bf53700b726dac35372e91edfe1fd95d5"
+    },
+    {
+      "file": "ui.tab-0.wav",
+      "bytes": 7540,
+      "sha256": "ef92ae7aaeeb250ff57a1cd181263e29caf6c6de9441d9b179a9b6d5bb859e9f"
+    },
+    {
+      "file": "ui.tab-1.wav",
+      "bytes": 7540,
+      "sha256": "7a0aab1656ff02b7d9e937a3fdf24ee7832fc85841b716eafffd7efa9c17b4e9"
+    },
+    {
+      "file": "ui.tab-2.wav",
+      "bytes": 7540,
+      "sha256": "b49f385080e13981b552aa6677d2d040d7f611d86b5a6fb9e00e16f6a45112bd"
+    },
+    {
+      "file": "ui.toggle-0.wav",
+      "bytes": 7540,
+      "sha256": "e9b269932b7a29f201c0ad9d86cce24e254824796e93d5cc57449c4e63208fa7"
+    },
+    {
+      "file": "ui.toggle-1.wav",
+      "bytes": 7540,
+      "sha256": "c6bd6d4360012d0b4446d12a42521126452bbbdb70f089f5de99493ffd821319"
+    },
+    {
+      "file": "ui.toggle-2.wav",
+      "bytes": 7540,
+      "sha256": "98a3f4faba6ccb6d65b6f26484e18b3b8dd57142a104ce5797d1b41de7e753a4"
+    },
+    {
+      "file": "ui.slider-0.wav",
+      "bytes": 7540,
+      "sha256": "5ad8046a28cac5ccd6aea6bd7b2d6266dae84575782d9e7a5ad31be771f374c6"
+    },
+    {
+      "file": "ui.slider-1.wav",
+      "bytes": 7540,
+      "sha256": "ba10528befd0f69833da1a6cb0a0031d5f609ea766675882c88b713efdce876b"
+    },
+    {
+      "file": "ui.slider-2.wav",
+      "bytes": 7540,
+      "sha256": "33fd4ea7045b65de35f94c799a740a7092b54fb5de4ca7c72db1d052f35dcb00"
+    },
+    {
+      "file": "ui.open-0.wav",
+      "bytes": 7540,
+      "sha256": "fe7b95e845c02bfd00c3f3c22d2dd367150e74c9f5ae32846dfd0941e559ebc7"
+    },
+    {
+      "file": "ui.open-1.wav",
+      "bytes": 7540,
+      "sha256": "493c374dd3ea8f692dc9031975b6915eb6846025555227626aa3b294b6040ca5"
+    },
+    {
+      "file": "ui.open-2.wav",
+      "bytes": 7540,
+      "sha256": "624ef9f5952c3ddf3a290bf4597391f669b038900e8c6a31c4c57dcde0f61af5"
+    },
+    {
+      "file": "ui.close-0.wav",
+      "bytes": 7540,
+      "sha256": "eb583a47cd4a9b325440752ac1be3e9b4cb3162a4959d18efca089fb19675623"
+    },
+    {
+      "file": "ui.close-1.wav",
+      "bytes": 7540,
+      "sha256": "4ae89cdf469637d1f75d2e43595e1fe26316e1557ed7a2920b35c10102dd5412"
+    },
+    {
+      "file": "ui.close-2.wav",
+      "bytes": 7540,
+      "sha256": "35ea2a251fd0cfbda326fb8391f37fd7ac7aaaed8a84c1e9c03b47aa54057ec2"
+    },
+    {
+      "file": "ui.confirm-0.wav",
+      "bytes": 7540,
+      "sha256": "1cd1398599a800e8e490d52d96fe0a955020acb5ed8a6367df08314d01059828"
+    },
+    {
+      "file": "ui.confirm-1.wav",
+      "bytes": 7540,
+      "sha256": "a9a23bf11c062b2b4ba0a8d26662fef3cc033050a659620528a44e98453550d8"
+    },
+    {
+      "file": "ui.confirm-2.wav",
+      "bytes": 7540,
+      "sha256": "9ded981b71b11da4806af68bff9cf9ba79fc42368916035e8c70d14c7c71081e"
+    },
+    {
+      "file": "ui.cancel-0.wav",
+      "bytes": 7540,
+      "sha256": "f68f94c101240cde2a93fc859109af249bd79c2c66b4e34531abaa9ad0071c14"
+    },
+    {
+      "file": "ui.cancel-1.wav",
+      "bytes": 7540,
+      "sha256": "fbe7c702ac7d3537fae3a738cd1cac1e306df05b8a29f31912c8c4419db1f35f"
+    },
+    {
+      "file": "ui.cancel-2.wav",
+      "bytes": 7540,
+      "sha256": "4dfa0e3361938f9de37bd9327983a2222e8877cd1cd6e4083e427640dd85b118"
+    },
+    {
+      "file": "ui.invalid-0.wav",
+      "bytes": 7540,
+      "sha256": "cd9df9fc33e34972b52e6747c7d1aeac602648c30493748c77297636aecc0a98"
+    },
+    {
+      "file": "ui.invalid-1.wav",
+      "bytes": 7540,
+      "sha256": "7bb4b03bdc12271998d9a555b7c9809069469e83f5810fdb2c546fac47fdf735"
+    },
+    {
+      "file": "ui.invalid-2.wav",
+      "bytes": 7540,
+      "sha256": "fe3070293135bdda01649e8ff6546312a085f16466ae8f4400b13e8e047aac1d"
+    },
+    {
+      "file": "ui.toast-0.wav",
+      "bytes": 7540,
+      "sha256": "17c120068b0bbd3200358fb97b34500981dbb267dc8594b6e50d516d65046fca"
+    },
+    {
+      "file": "ui.toast-1.wav",
+      "bytes": 7540,
+      "sha256": "af8bd45f9d7809d2ee8b6a16161f8f9a72f0c5f9c1630d2626d630d07f6992aa"
+    },
+    {
+      "file": "ui.toast-2.wav",
+      "bytes": 7540,
+      "sha256": "eb3d036d02c517d4bae122b97efab5e09b2a29d8ff97a20d12dbf46076ccf46a"
+    },
+    {
+      "file": "ui.error-0.wav",
+      "bytes": 7540,
+      "sha256": "a2b90c443990043932b772d12f001f402c21110256a7c9c81e0621850c576c95"
+    },
+    {
+      "file": "ui.error-1.wav",
+      "bytes": 7540,
+      "sha256": "cd39681acf583ca5d87260036cc963cc3d1da8f14d42e7b6338b5283ac4af0f5"
+    },
+    {
+      "file": "ui.error-2.wav",
+      "bytes": 7540,
+      "sha256": "8ead76597ddc55de969b26f5f81cc1e708c8de50dbb79ede597b1fa6f759cc95"
+    },
+    {
+      "file": "ui.disconnect-0.wav",
+      "bytes": 7540,
+      "sha256": "4595968fcd7ed883080efa422fdca70d4520006a812d17f4003cb8d6b2e8bd3e"
+    },
+    {
+      "file": "ui.disconnect-1.wav",
+      "bytes": 7540,
+      "sha256": "7633ddb9b1674da3058ae9840cadacca21030989d3a34425954b01312b26905f"
+    },
+    {
+      "file": "ui.disconnect-2.wav",
+      "bytes": 7540,
+      "sha256": "7673b217cb563858bbbbf0478b0c292a212d87ef84260be195c4863ea8da16ae"
+    },
+    {
+      "file": "ui.reconnect-0.wav",
+      "bytes": 7540,
+      "sha256": "3106bca9f5004a2a5714bb58fc5d624d628f87438371e0e420c07e40e6a29d55"
+    },
+    {
+      "file": "ui.reconnect-1.wav",
+      "bytes": 7540,
+      "sha256": "d733d6163426e56af685b5a1e189330f83669a3c3f440d00a50d2b396b67f54c"
+    },
+    {
+      "file": "ui.reconnect-2.wav",
+      "bytes": 7540,
+      "sha256": "1c8cc3c57066eb95f6a63334ea939c6c494ff67746427918d3f031d51b644b8d"
+    },
+    {
+      "file": "ui.chart-0.wav",
+      "bytes": 7540,
+      "sha256": "00029bed2ec776e17f80c6febae7463dc4f7f62f6e73e885fadc7806d290c751"
+    },
+    {
+      "file": "ui.chart-1.wav",
+      "bytes": 7540,
+      "sha256": "4b182b161e3ef33cb97a2522aadf32d5742ec160e7a3c39828adef8f7d6ead91"
+    },
+    {
+      "file": "ui.chart-2.wav",
+      "bytes": 7540,
+      "sha256": "cd2886997ebb49ce5b0f0944f185750f1f51b2de4548ebcaf54ebc4aaa8634a1"
+    },
+    {
+      "file": "ui.select-0.wav",
+      "bytes": 7540,
+      "sha256": "d2ad6cc9b9f7ce8d21d0a3bb26b53f459d95fbc086e6996dab095be7c4cd777f"
+    },
+    {
+      "file": "ui.select-1.wav",
+      "bytes": 7540,
+      "sha256": "7b20034a8b51ea355b72df3af77be9b26baed584bff33acf3695792f5b143e41"
+    },
+    {
+      "file": "ui.select-2.wav",
+      "bytes": 7540,
+      "sha256": "fc8dcda3342c85778772c97848b9f4ebf559502f96f90d9f65283033b17de07b"
+    },
+    {
+      "file": "ui.equip-0.wav",
+      "bytes": 7540,
+      "sha256": "b85480caac5a01fd127598e2dae4c54387f41a612033370e9ea670c41231266b"
+    },
+    {
+      "file": "ui.equip-1.wav",
+      "bytes": 7540,
+      "sha256": "6954dbff4c6c11dd2e994c1e70ed0def4cfbf6041a4d1a32812dfc344dd9c07e"
+    },
+    {
+      "file": "ui.equip-2.wav",
+      "bytes": 7540,
+      "sha256": "1e3f15b59e6bb075d6128965845ea1fc2963e8af84f767c9e658b745670e7428"
+    },
+    {
+      "file": "ui.place-0.wav",
+      "bytes": 7540,
+      "sha256": "e5d8011aaab3e0b0fab9549acbee6143b57fd25b33db8dc8e540314ef8b66aab"
+    },
+    {
+      "file": "ui.place-1.wav",
+      "bytes": 7540,
+      "sha256": "40c2951695b1df98bc89edab7d55608a8a541ea95e68e21e2a7151de98174309"
+    },
+    {
+      "file": "ui.place-2.wav",
+      "bytes": 7540,
+      "sha256": "dc6456b590791da73a70c689e027a777630a4a86395cb8d0a5bbad293f119dd3"
+    },
+    {
+      "file": "ui.rotate-0.wav",
+      "bytes": 7540,
+      "sha256": "478aa57d66ab944c8622674fdd0a9bcc823e4d1b0bea49725df91ed4a64e6c4c"
+    },
+    {
+      "file": "ui.rotate-1.wav",
+      "bytes": 7540,
+      "sha256": "f787cc6a0c533776c05246629aa89594ec90056f5f1e280262842f03cebb1cd9"
+    },
+    {
+      "file": "ui.rotate-2.wav",
+      "bytes": 7540,
+      "sha256": "171b9e0795cc7bf1f28de8dc9be53da6bd273d75182f3270880b9921703b3651"
+    },
+    {
+      "file": "ui.remove-0.wav",
+      "bytes": 7540,
+      "sha256": "71559ea4384b5fc6f2cc84a5fc873198fd3fd20a830f8825c35c2a4dd02398e8"
+    },
+    {
+      "file": "ui.remove-1.wav",
+      "bytes": 7540,
+      "sha256": "c246f507374471d3ed4252b6d268ebffb2b5f9241d8e4b967bd81e1d8e0565c8"
+    },
+    {
+      "file": "ui.remove-2.wav",
+      "bytes": 7540,
+      "sha256": "906ca5337a6753c118c22b192ce81843b4731264718de40641cc86ba1876f5d5"
+    },
+    {
+      "file": "ui.purchase-0.wav",
+      "bytes": 7540,
+      "sha256": "9ebcffff39968aaebf9dfae509b816445bfdca60b422e91dcd4df3479e4a30b9"
+    },
+    {
+      "file": "ui.purchase-1.wav",
+      "bytes": 7540,
+      "sha256": "744231669061e4b3c5e5ec8b39d901d424c4f91ff010144f31790fc58c0cf0df"
+    },
+    {
+      "file": "ui.purchase-2.wav",
+      "bytes": 7540,
+      "sha256": "f80a11471687624e49d434cb46c126250ed905c0081e546b9532216d5e77f963"
+    },
+    {
+      "file": "ui.reward-0.wav",
+      "bytes": 7540,
+      "sha256": "ca3878f961ea4ceef5892badd719d7d11472b671d082efde46133e511334f7e2"
+    },
+    {
+      "file": "ui.reward-1.wav",
+      "bytes": 7540,
+      "sha256": "9cc11a642f539faa2b875f5cddf4e2ea66ee41994667bb85cc0d026bec7f22ff"
+    },
+    {
+      "file": "ui.reward-2.wav",
+      "bytes": 7540,
+      "sha256": "9922fcd40d52f26cb0722385ac57d07d878e428e5988e58138be99e589bc904e"
+    },
+    {
+      "file": "ui.unlock-0.wav",
+      "bytes": 7540,
+      "sha256": "9fe261084337b60a6769172617b635c87ce76675eb22e1146a23e1fe36a5f025"
+    },
+    {
+      "file": "ui.unlock-1.wav",
+      "bytes": 7540,
+      "sha256": "7587fa3fe163c5415b99c620bb4d733e9b3b4da8cdeb439aabd69fae174db065"
+    },
+    {
+      "file": "ui.unlock-2.wav",
+      "bytes": 7540,
+      "sha256": "31d089bd0368abec10388974a81e3b214eb90ba5b67d5dc5fa5d5783e22290a9"
+    },
+    {
+      "file": "ui.record-0.wav",
+      "bytes": 7540,
+      "sha256": "f26e0f0a1412f456312cbfb132e22f473951b112fbdcfd35fbe951282af4222b"
+    },
+    {
+      "file": "ui.record-1.wav",
+      "bytes": 7540,
+      "sha256": "4c2ba38c7efe15a1ece4f1dac4608c0df9241c93f88c460177823dd289edc47f"
+    },
+    {
+      "file": "ui.record-2.wav",
+      "bytes": 7540,
+      "sha256": "4ebe6e87d538dbce6287136cecdb506d0b5f6c767094ffd336aec58edc2f689e"
+    },
+    {
+      "file": "ui.queue-0.wav",
+      "bytes": 7540,
+      "sha256": "d816eb008d3e372fd395e6157b4309215cd780658f1959ce5c74540c0e4d7887"
+    },
+    {
+      "file": "ui.queue-1.wav",
+      "bytes": 7540,
+      "sha256": "cd59ded976c4c28b3fc04de15f39550323435012677a4779b48e2884a8c47040"
+    },
+    {
+      "file": "ui.queue-2.wav",
+      "bytes": 7540,
+      "sha256": "930ad8930008bb59edf91490d295afe9d8463650b3c5b49d7d366096286108ad"
+    },
+    {
+      "file": "ui.match-0.wav",
+      "bytes": 7540,
+      "sha256": "112a523d00738dc71c62a21340a28e19f260cc9c45a4535886a19f35f8eb37d9"
+    },
+    {
+      "file": "ui.match-1.wav",
+      "bytes": 7540,
+      "sha256": "027a8e95ed7ef76735babb20c764166acc6431fddf611679b02d108cad13fca6"
+    },
+    {
+      "file": "ui.match-2.wav",
+      "bytes": 7540,
+      "sha256": "d191dd087339b553a08e46cddab80c5b9c914781412c2d681bd976601c8fabb7"
+    },
+    {
+      "file": "ui.ready-0.wav",
+      "bytes": 7540,
+      "sha256": "ed51f13dc21a39c473dd6c96178dbe1306ed8daad1ae8bc74b9b272982a672ce"
+    },
+    {
+      "file": "ui.ready-1.wav",
+      "bytes": 7540,
+      "sha256": "f9fcc006b3f04c52417ccf35a5664b41852f70d35e84db943f7543dd3051ae65"
+    },
+    {
+      "file": "ui.ready-2.wav",
+      "bytes": 7540,
+      "sha256": "82e503f6607b4692e1abdd41b1e52c943359b005547c93688193ee9467811956"
+    },
+    {
+      "file": "ui.decline-0.wav",
+      "bytes": 7540,
+      "sha256": "bdd0fd12ca360586a244b80a762423dc9fff3006ae7960f6c798b175776814a6"
+    },
+    {
+      "file": "ui.decline-1.wav",
+      "bytes": 7540,
+      "sha256": "84e543b7ac6d23d449ad2eeb3690cc4bb24feebd6a278acfc0b92483ba3e1038"
+    },
+    {
+      "file": "ui.decline-2.wav",
+      "bytes": 7540,
+      "sha256": "72957921152548a3bbf3e711733aa12a5143461658e130be0f679b578efcfa74"
+    },
+    {
+      "file": "ui.member-0.wav",
+      "bytes": 7540,
+      "sha256": "12a39793f37a4ddf9bb84a6aaac6dcfa00eef3ada0f0d490940b1bc4b3dbaaed"
+    },
+    {
+      "file": "ui.member-1.wav",
+      "bytes": 7540,
+      "sha256": "756cb6e4ecb0593eef133a8ed8f0fcf4758df7d6f55ba1064556d35a29695e64"
+    },
+    {
+      "file": "ui.member-2.wav",
+      "bytes": 7540,
+      "sha256": "dc7221981d0c77bafc675ebf3816c832ccecaf3da88bd5a0ab986f2f223f6ac5"
+    },
+    {
+      "file": "ui.countdown-0.wav",
+      "bytes": 7540,
+      "sha256": "29d8650a5cc9bd907107ad665eb772839b3f95c5ac5ee01a782f570f1e9f2b55"
+    },
+    {
+      "file": "ui.countdown-1.wav",
+      "bytes": 7540,
+      "sha256": "2414e3725f7b018c70793ad4d0fdc462eff3486e46a3d659ca835bdbdf823b94"
+    },
+    {
+      "file": "ui.countdown-2.wav",
+      "bytes": 7540,
+      "sha256": "e07f2951c228dc78eff4fe6e30ccb70456218758c879f282831b4310a6aca3af"
+    },
+    {
+      "file": "ui.board-0.wav",
+      "bytes": 7540,
+      "sha256": "50ab9327c14f68fa03fdb164eaba31c7e222f85c75e58d65bbb449e722776e26"
+    },
+    {
+      "file": "ui.board-1.wav",
+      "bytes": 7540,
+      "sha256": "ec179acce9299599773b11603525dfc149b490a776e3955e3202ff91a9aebce0"
+    },
+    {
+      "file": "ui.board-2.wav",
+      "bytes": 7540,
+      "sha256": "77b542d6e0012e60035478cbebe4be59bd2e1f4039fefc5ef194e0f81e3fb022"
+    },
+    {
+      "file": "ui.pause-0.wav",
+      "bytes": 7540,
+      "sha256": "e7ec2be4cb5e4e9ba2c58bd7f40e3177619a5a1e571b4311a86e301f92b5916b"
+    },
+    {
+      "file": "ui.pause-1.wav",
+      "bytes": 7540,
+      "sha256": "394d6c217d679395e0f5ec2f5e5b775fea95ae446647d7d4001004532301d486"
+    },
+    {
+      "file": "ui.pause-2.wav",
+      "bytes": 7540,
+      "sha256": "1eba748e9063e7c0fdecfd355903a4cc4bb8cce44d26c04e233912a82c0dc4cc"
+    },
+    {
+      "file": "moment.departure-0.wav",
+      "bytes": 50758,
+      "sha256": "f7dca3896e9e839e0241978de2bd21198b5966c0f574f8c288ef4c9b5b09d88f"
+    },
+    {
+      "file": "moment.departure-1.wav",
+      "bytes": 50758,
+      "sha256": "158b40cee5212d93bcf368f7a7c4dafb93282c662251457032af796001cae83f"
+    },
+    {
+      "file": "moment.departure-2.wav",
+      "bytes": 50758,
+      "sha256": "eb647d1e5971db07b03e5119b261ee8b9efe2e0f710ac76c6bd7895ba768f1b2"
+    },
+    {
+      "file": "moment.victory-0.wav",
+      "bytes": 50758,
+      "sha256": "0d809ae1a48a7af88feaf27b9894b91f597a55ce55cef126f210c1e7f8910838"
+    },
+    {
+      "file": "moment.victory-1.wav",
+      "bytes": 50758,
+      "sha256": "b91716e5b8fb2f223ae1c9480c8486584726077b4a6a305a679cb316ab8b5062"
+    },
+    {
+      "file": "moment.victory-2.wav",
+      "bytes": 50758,
+      "sha256": "9c80a7bb7b97ba24b27d2d8a3899c32597a0a9704ece52c59563a2050eaa9e3b"
+    },
+    {
+      "file": "moment.defeat-0.wav",
+      "bytes": 50758,
+      "sha256": "de33536e2c1abb49b2e369e1ee1084bc787806d8a753eae0871fc7e5014adaae"
+    },
+    {
+      "file": "moment.defeat-1.wav",
+      "bytes": 50758,
+      "sha256": "ecf705436572914663c5220051f46e7213327565712da202b030837e1b860dfa"
+    },
+    {
+      "file": "moment.defeat-2.wav",
+      "bytes": 50758,
+      "sha256": "ab7db353dbb31fa968cdc854f6472dd62021971109ebabb63dd6f2f99119b602"
+    },
+    {
+      "file": "moment.results-0.wav",
+      "bytes": 50758,
+      "sha256": "20e752dcb384126084879d0d92233fde8614923a34703d65f4718106ec863f1a"
+    },
+    {
+      "file": "moment.results-1.wav",
+      "bytes": 50758,
+      "sha256": "33654f4a96dce06a4bbb4009021371900b6593b731912293f814a4a12a81f8e7"
+    },
+    {
+      "file": "moment.results-2.wav",
+      "bytes": 50758,
+      "sha256": "42a362570d688bdd8699291ac4a8330057bb3acfed32c3a157a654c97f073974"
+    },
+    {
+      "file": "moment.bounty-0.wav",
+      "bytes": 50758,
+      "sha256": "8dda747eddb5c50bec43c658ae11aa4f2509f69073e1e2cafb5a2fb7549a16cf"
+    },
+    {
+      "file": "moment.bounty-1.wav",
+      "bytes": 50758,
+      "sha256": "6cf2fa66315c0c9fc85e3f0ca419521cd7d10a0dcf424480f9e1628d482d8df2"
+    },
+    {
+      "file": "moment.bounty-2.wav",
+      "bytes": 50758,
+      "sha256": "7b7eece9c5f1b649a498a8b8af5efad1198641b756c328f3b6ac6d7caef5ae05"
+    },
+    {
+      "file": "moment.beacon-0.wav",
+      "bytes": 50758,
+      "sha256": "c6862c461b509e851e210466963b0db7d649bec11362b08185c6f2fb661e545c"
+    },
+    {
+      "file": "moment.beacon-1.wav",
+      "bytes": 50758,
+      "sha256": "5c9e680ef29b6a82541a987895060b76f8b02cc3014b63b9516bd60d3dbfdcc3"
+    },
+    {
+      "file": "moment.beacon-2.wav",
+      "bytes": 50758,
+      "sha256": "3932e10d7eaf6adb42f91d7d7a1bad596d596531ab362aaaed999ab3023002f3"
+    },
+    {
+      "file": "moment.boss-0.wav",
+      "bytes": 50758,
+      "sha256": "48ed4b7ba555173175075b92a76452342f7f68e4abae04d43f0b1b5b31171830"
+    },
+    {
+      "file": "moment.boss-1.wav",
+      "bytes": 50758,
+      "sha256": "39d668da48ce5d605ba44ed6bbc501d878b041de7c8349081496a9e6b2715387"
+    },
+    {
+      "file": "moment.boss-2.wav",
+      "bytes": 50758,
+      "sha256": "0c4583fa36c8a697c70e3db1f54dacd48e67da3aaca9701258a315e0122ef005"
+    },
+    {
+      "file": "moment.act-0.wav",
+      "bytes": 50758,
+      "sha256": "490a9b1cb4f50594765e3264b269cf9ce09ee3ea1634b061d367d945718657ec"
+    },
+    {
+      "file": "moment.act-1.wav",
+      "bytes": 50758,
+      "sha256": "d4e1b6495b39dea38c8cb8c2b40bffb8e7752e786f4fe248feac2211e7283505"
+    },
+    {
+      "file": "moment.act-2.wav",
+      "bytes": 50758,
+      "sha256": "dd0473a9f8b872ff1f696246fb9ad99d9e9e72ca72a6322bdec4c3d2f0baa575"
+    },
+    {
+      "file": "crew.step-0.wav",
+      "bytes": 14156,
+      "sha256": "545e61aba8fcd8e69d6c47fb11a1a053dd73ad4fcb7347c2ece3b4f076746bd8"
+    },
+    {
+      "file": "crew.step-1.wav",
+      "bytes": 14156,
+      "sha256": "64cf3a264175a9b3d1e29b909c525f625d6c8f82f8c872ddef06a4710c4153e0"
+    },
+    {
+      "file": "crew.step-2.wav",
+      "bytes": 14156,
+      "sha256": "3ac4fb19d29b0917eaf53ec1358da3cc5983b2d4481a2c44609b6ec33c3eed7f"
+    },
+    {
+      "file": "crew.run-0.wav",
+      "bytes": 11332,
+      "sha256": "a0fab60092b5cd071bee060d8d9b044afd4a1310911d328a2addd3ddb11bef25"
+    },
+    {
+      "file": "crew.run-1.wav",
+      "bytes": 11332,
+      "sha256": "f65884700943f24f521e8076934d83e0f7c94a54234a92d8b4957669ea6eebbe"
+    },
+    {
+      "file": "crew.run-2.wav",
+      "bytes": 11332,
+      "sha256": "8d753da4868c6d8c366fb570efe6c787b371bc8b96df1eaf98b163d26a7737c5"
+    },
+    {
+      "file": "station.enter-0.wav",
+      "bytes": 8864,
+      "sha256": "0f9a302e1230479d5159693e5766c9379541f7114c25de2c947aef6209610b31"
+    },
+    {
+      "file": "station.enter-1.wav",
+      "bytes": 8864,
+      "sha256": "244f88f9484066ccd5c86edd28882f487f8f1b7027c15799ce4489bc5f2b925a"
+    },
+    {
+      "file": "station.enter-2.wav",
+      "bytes": 8864,
+      "sha256": "7afea5c3c2a1f0c5d7b8ca8b7717c5c783fb8a1a6f328de60d1b4365d9268f70"
+    },
+    {
+      "file": "station.leave-0.wav",
+      "bytes": 8864,
+      "sha256": "42f3d89f8671cc77862e6800d44e6030620781004675d4d389f52594a517ae8a"
+    },
+    {
+      "file": "station.leave-1.wav",
+      "bytes": 8864,
+      "sha256": "09029fa01c2173a110d35e3b406a21d81f59c3616a66642d199305e16230c08b"
+    },
+    {
+      "file": "station.leave-2.wav",
+      "bytes": 8864,
+      "sha256": "395658764b495fcbf8c38661a932f23f83064d8b15e483ef065d131e4b0a0b58"
+    },
+    {
+      "file": "helm.turn-0.wav",
+      "bytes": 8864,
+      "sha256": "d907480f87b6bb83d0545ce76347f2b7142c293c63509087c6e2c4fcba1edec0"
+    },
+    {
+      "file": "helm.turn-1.wav",
+      "bytes": 8864,
+      "sha256": "8cca8f1d160c064478dfca36c101ca4696b2ba86029c2dca4f31b43b9f21aa2a"
+    },
+    {
+      "file": "helm.turn-2.wav",
+      "bytes": 8864,
+      "sha256": "b216d625f62d0090ad3cf93691669799cdd8c3a3710a299c4588e140c05ba8e8"
+    },
+    {
+      "file": "repair.supply-0.wav",
+      "bytes": 8864,
+      "sha256": "fdf2f09f95af63e4c1c6937a7d86eb39c52f598a74a3df37536b4307859d8970"
+    },
+    {
+      "file": "repair.supply-1.wav",
+      "bytes": 8864,
+      "sha256": "3ab579a44f3bb1e83c3578417dfd3a026a405d45fe67e73b2fbe850cf98f878d"
+    },
+    {
+      "file": "repair.supply-2.wav",
+      "bytes": 8864,
+      "sha256": "d125a10f8ac0372acea6beef1ef83f0de3dad79020c262b22397d83e68dce3b9"
+    },
+    {
+      "file": "repair.hammer-0.wav",
+      "bytes": 16802,
+      "sha256": "20a684ad0ca0c18c9b8caf8fe7ed2443eee651adbc2a8c00ad5756f04bd592ec"
+    },
+    {
+      "file": "repair.hammer-1.wav",
+      "bytes": 16802,
+      "sha256": "67d6941bfb4e935842dda2cdb2df7c15a4fe403f2d4d890d7badf5aa795c051b"
+    },
+    {
+      "file": "repair.hammer-2.wav",
+      "bytes": 16802,
+      "sha256": "ac06eb2851138d36586d8e620da3372dfa34324ae3463ff54be906db67f118f1"
+    },
+    {
+      "file": "weapon.load-0.wav",
+      "bytes": 16802,
+      "sha256": "0d63a6b3c5a247bd6045a0305528bc3918eb34a0d44b901782eeb626b94b0492"
+    },
+    {
+      "file": "weapon.load-1.wav",
+      "bytes": 16802,
+      "sha256": "1d0aeab0f1ea134173ad85db5a5e740328d5bba7429158ce586482c686b76ef7"
+    },
+    {
+      "file": "weapon.load-2.wav",
+      "bytes": 16802,
+      "sha256": "35ccc7ed740ba31bcdbd3fa8cc495f572c507935d4c80612b5e67aa6ca7c4705"
+    },
+    {
+      "file": "weapon.ram-0.wav",
+      "bytes": 16802,
+      "sha256": "d3a6584816f4f581c7a866bf14104ef1a04937013444c32510cf4e7d9796bda6"
+    },
+    {
+      "file": "weapon.ram-1.wav",
+      "bytes": 16802,
+      "sha256": "d091f5f36f8f3b781644c59be141ecdc3a0fc7d10fb2c4c27397e69b33bd2d92"
+    },
+    {
+      "file": "weapon.ram-2.wav",
+      "bytes": 16802,
+      "sha256": "c54bae8d0503f10bcaae4d932e07e2e637f6b08660ce2c8579bae2ab5f1404bf"
+    },
+    {
+      "file": "weapon.ready-0.wav",
+      "bytes": 16802,
+      "sha256": "d1296bfc0ec1036a22501da26c153f3fd14d2bd08b8874681a5a1fb1aad850ef"
+    },
+    {
+      "file": "weapon.ready-1.wav",
+      "bytes": 16802,
+      "sha256": "d95e631f2bcd6b77ab96fedb15b366f002cbd1ee590768ed8e2fcd5628e65e0b"
+    },
+    {
+      "file": "weapon.ready-2.wav",
+      "bytes": 16802,
+      "sha256": "436ebdd08e4b3b519826d852ab0aa3403418e3f4e1ed542b3a18e3a1bbe097ce"
+    },
+    {
+      "file": "rigging.deploy-0.wav",
+      "bytes": 35896,
+      "sha256": "b0a326c0ef89b13ed76b0f78a9e4ad6fb056b3dba76e5bff7c58dea412562108"
+    },
+    {
+      "file": "rigging.deploy-1.wav",
+      "bytes": 35896,
+      "sha256": "cf7f6c6468f50fe34bfa250dc3473826baa4247ab835e606f1385fcefcc92fd8"
+    },
+    {
+      "file": "rigging.deploy-2.wav",
+      "bytes": 35896,
+      "sha256": "8296b9b676576b51f75191947468ba79a851816cedcaa3c501433d0af5d3839c"
+    },
+    {
+      "file": "rigging.trim-0.wav",
+      "bytes": 44144,
+      "sha256": "dc000f746aacff4022886a97b729ac41bedb2e6eb81deb69e82dfe259cdb5dd6"
+    },
+    {
+      "file": "rigging.trim-1.wav",
+      "bytes": 44144,
+      "sha256": "6bd02af9bf61271c83971230c22c93dbdb998c9e7a6c8a99f5ce0a45f20e688b"
+    },
+    {
+      "file": "rigging.trim-2.wav",
+      "bytes": 44144,
+      "sha256": "4941b3d25a34b0a8216eb8b2ad1f43e5597a203059acf6be888371a25d9ce7dc"
+    },
+    {
+      "file": "rigging.creak-0.wav",
+      "bytes": 16802,
+      "sha256": "899bc044afe8f6986376916b01bc21ebdeb03361dd359c338cb41d2cba8e13ff"
+    },
+    {
+      "file": "rigging.creak-1.wav",
+      "bytes": 16802,
+      "sha256": "c56300177bd9a39d3a909918da6d27efb19c3630fa9ab0efe3ed1441647d73ce"
+    },
+    {
+      "file": "rigging.creak-2.wav",
+      "bytes": 16802,
+      "sha256": "1ee6c11e21414ae917308a4a893b26125cf5aeabdbf1210dccd53e98047e9d75"
+    },
+    {
+      "file": "anchor.contact-0.wav",
+      "bytes": 16802,
+      "sha256": "dd0768f6b84c09aa106167ec7918a8c39886c3cf3aa3ccee36e2bc092e026055"
+    },
+    {
+      "file": "anchor.contact-1.wav",
+      "bytes": 16802,
+      "sha256": "fb5f2ec0bd304f6b358e26d7cedbef3f9af840e744fc913d5af61c0f3ef72f3d"
+    },
+    {
+      "file": "anchor.contact-2.wav",
+      "bytes": 16802,
+      "sha256": "26a8655b8b6c3421031edd1bba7e6c865635f62f04ff8deb4558ced7ff31f1fc"
+    },
+    {
+      "file": "anchor.replace-0.wav",
+      "bytes": 16802,
+      "sha256": "d9b80d113a17c63e683c4d38eb894010b62198ad5ee2a15cb3608fc33996187f"
+    },
+    {
+      "file": "anchor.replace-1.wav",
+      "bytes": 16802,
+      "sha256": "0e13b3f7fcecbf468a73903f22a95e9bb06fd87997ebb0bffae3b1d71a2599f9"
+    },
+    {
+      "file": "anchor.replace-2.wav",
+      "bytes": 16802,
+      "sha256": "78b45794bf2f4dc4a4adcf1c2efe21744bac68d39bae006db36e5c04cf16ff70"
+    },
+    {
+      "file": "anchor.cut-0.wav",
+      "bytes": 16802,
+      "sha256": "ba634e700bb701051e0445ca0a5c2968aa6786eda4fcf78b9a668766789321fa"
+    },
+    {
+      "file": "anchor.cut-1.wav",
+      "bytes": 16802,
+      "sha256": "7736d9c92105178e8c27893fb90efaeadb2656d2a1ae9a196c503e1a2555a6fa"
+    },
+    {
+      "file": "anchor.cut-2.wav",
+      "bytes": 16802,
+      "sha256": "4ef126944b17d0aacb7588ede25b8fa0398dd5634ad8ad41232a0c22a97e87c8"
+    },
+    {
+      "file": "harpoon.extract-0.wav",
+      "bytes": 16802,
+      "sha256": "2954da2d956649bdc8eabfbbb5714410d2f5b10d0b3d29e1516138dc351af666"
+    },
+    {
+      "file": "harpoon.extract-1.wav",
+      "bytes": 16802,
+      "sha256": "0007d687adc78bc78fd8cece008e6c0cc2b1291249cd25fa8fa7f7ddf1060a54"
+    },
+    {
+      "file": "harpoon.extract-2.wav",
+      "bytes": 16802,
+      "sha256": "58f0f3832a8ed27065c4b9954cd2489919733aab2524a1d814dc84b745d335e0"
+    },
+    {
+      "file": "anchor.lower-0.wav",
+      "bytes": 52964,
+      "sha256": "3729ecf3e262714b819b8c27de579cf9ee8b9a338ba2f87d28b05e5589cb38ef"
+    },
+    {
+      "file": "anchor.lower-1.wav",
+      "bytes": 52964,
+      "sha256": "d04957781eda13540ee0fba488462fc52391c89f80d8a0fcfe75e258d0cbc9d7"
+    },
+    {
+      "file": "anchor.lower-2.wav",
+      "bytes": 52964,
+      "sha256": "f1d1120b9a2544653d9b20a1afdb0128176902059b7677f628c07698d6d30b35"
+    },
+    {
+      "file": "anchor.raise-0.wav",
+      "bytes": 52964,
+      "sha256": "1466f4a9fdd64d2f5c2b56ea3a6965dc6cece44051a913e9021df76fc6758575"
+    },
+    {
+      "file": "anchor.raise-1.wav",
+      "bytes": 52964,
+      "sha256": "c1646869b2f8c10531cbd0f82d036c437349cf6f42493c643190a19475dbb721"
+    },
+    {
+      "file": "anchor.raise-2.wav",
+      "bytes": 52964,
+      "sha256": "62c3eab6a13bb0b56478b60cea68c1626b60eaf9261426c21ea59d921a59c0ec"
+    },
+    {
+      "file": "winch.reel-0.wav",
+      "bytes": 52964,
+      "sha256": "5c017934dfb03df648372e0671d77c4f310af4d21f51e047f29dc9eab1cc86c3"
+    },
+    {
+      "file": "winch.reel-1.wav",
+      "bytes": 52964,
+      "sha256": "ec919f9ec4b373da076f2a5e5c39f9fbc3a8807979c6451f9f87d39a5e7d8027"
+    },
+    {
+      "file": "winch.reel-2.wav",
+      "bytes": 52964,
+      "sha256": "ec2ee3232b35fe45b9d7c960a99c5c25750d0667cf6d952d082e461e4c5369b1"
+    },
+    {
+      "file": "winch.payout-0.wav",
+      "bytes": 52964,
+      "sha256": "1ce032a67239e6b3b4bbf463f9e93a5b6571212fbc0de940c8c21001ab20c18e"
+    },
+    {
+      "file": "winch.payout-1.wav",
+      "bytes": 52964,
+      "sha256": "3a4e1d468245095418ef349bdce2d73228127328481c44006165d8cc386035af"
+    },
+    {
+      "file": "winch.payout-2.wav",
+      "bytes": 52964,
+      "sha256": "4ae6e58688f6406c29e786924d786d771c0d2520fa521701b54a3ae7136c0e07"
+    },
+    {
+      "file": "cable.chain-0.wav",
+      "bytes": 52964,
+      "sha256": "a0d66cf294a8c64ead70bdba95609fbe8b1cc5ba8294bc7a46a99c2b19ce6111"
+    },
+    {
+      "file": "cable.chain-1.wav",
+      "bytes": 52964,
+      "sha256": "dd74213db253e1d4a5ec78c8be93b9718da05a4520ac753ed116cf2422ce7791"
+    },
+    {
+      "file": "cable.chain-2.wav",
+      "bytes": 52964,
+      "sha256": "60de81fb151b96ed7728401230b9f4da4d1b964b5f5d8659a2b027cb0579bc90"
+    },
+    {
+      "file": "cable.rope-0.wav",
+      "bytes": 29150,
+      "sha256": "a36df22460792a6ba388e17bf4a925030d7336e2f45eb08a066ad298bb7093e4"
+    },
+    {
+      "file": "cable.rope-1.wav",
+      "bytes": 29150,
+      "sha256": "8e39806970f072a5ef2fb09ed4a206b1853aaac8760d2b8741e020da433ae33e"
+    },
+    {
+      "file": "cable.rope-2.wav",
+      "bytes": 29150,
+      "sha256": "bd21a53db5b1df80d6829fed11d8b146f7abee2707eccb76f6ae62a51c05d551"
+    },
+    {
+      "file": "oar.stroke-0.wav",
+      "bytes": 16802,
+      "sha256": "2462cd8e78e4270ed09602d46d25ed965c7e265bb3930c6cb0004f369bb0af9e"
+    },
+    {
+      "file": "oar.stroke-1.wav",
+      "bytes": 16802,
+      "sha256": "45784871502954538fbb69361a9da2cf2ca26a4816f49acdd90a4e7d7737344d"
+    },
+    {
+      "file": "oar.stroke-2.wav",
+      "bytes": 16802,
+      "sha256": "12c2d5033e91799ac9aac3d089a262b9a1e10cd05a2914343bf045821b987407"
+    },
+    {
+      "file": "water.small-0.wav",
+      "bytes": 16802,
+      "sha256": "3a8107a84b73fa8b45941c48ced9812711cf4bc7c476d4042b2b3aa2d488f4d3"
+    },
+    {
+      "file": "water.small-1.wav",
+      "bytes": 16802,
+      "sha256": "807dc578634aa9e95d7516bcb9cb437d6e5e0e704060f96065ef10206bcd1369"
+    },
+    {
+      "file": "water.small-2.wav",
+      "bytes": 16802,
+      "sha256": "1cfca97c4355f00a28cdaacba1206b70f5194463837e5351a9d5248ec0db11b2"
+    },
+    {
+      "file": "harpoon.fire-0.wav",
+      "bytes": 16802,
+      "sha256": "d8c0e873e895c38496fa4854390d7403cd4e807162cae9ebebb923fa456d9f8e"
+    },
+    {
+      "file": "harpoon.fire-1.wav",
+      "bytes": 16802,
+      "sha256": "9ab125b0a8b6068e4966125664c8e25c5abda1e82e89f4df71139731b4d86889"
+    },
+    {
+      "file": "harpoon.fire-2.wav",
+      "bytes": 16802,
+      "sha256": "6e968bc8375f6be1f50d303ab85a975dd2fa1ea3d463ad68bfc1cdb27c7b4efe"
+    },
+    {
+      "file": "harpoon.hook-0.wav",
+      "bytes": 16802,
+      "sha256": "91be5ab0b9203d6e05110577016f5aadf40374d04d1722911f0ba927e31ba736"
+    },
+    {
+      "file": "harpoon.hook-1.wav",
+      "bytes": 16802,
+      "sha256": "90d8d095ad93080ba56b7921e487e510a4d9c04ceafe2c98e0a4dc8d5e8f20ae"
+    },
+    {
+      "file": "harpoon.hook-2.wav",
+      "bytes": 16802,
+      "sha256": "8b48d712b627c49060a063631f821dbf31eff2e5ad0b226dfddeb926d1158697"
+    },
+    {
+      "file": "harpoon.cut-0.wav",
+      "bytes": 16802,
+      "sha256": "567df37c3d4ebe1ead5d04033141895fcdd3f825b9c2b78a6510e36fa1b9203f"
+    },
+    {
+      "file": "harpoon.cut-1.wav",
+      "bytes": 16802,
+      "sha256": "2aa1f6aa6fbb7796228b2734fb630d50b87668b062ec59058c7f22c64d59ee1b"
+    },
+    {
+      "file": "harpoon.cut-2.wav",
+      "bytes": 16802,
+      "sha256": "51741071400b3e100af7adefff8c5568e1d48feaf6dada851a7a0c358259ffd7"
+    },
+    {
+      "file": "cable.break-0.wav",
+      "bytes": 16802,
+      "sha256": "8cba82180e17728aa51fbd023b07de3220d82798fd9467024501bfd1aafe0a47"
+    },
+    {
+      "file": "cable.break-1.wav",
+      "bytes": 16802,
+      "sha256": "e2b1e7ee49b9eb02cce059e96693f79e8e3133190de7be12c197de1161bb9789"
+    },
+    {
+      "file": "cable.break-2.wav",
+      "bytes": 16802,
+      "sha256": "7bef19c17a186416754cc578cf754a01670ab70dae7c4b8aa5d9bfc3974cafa8"
+    },
+    {
+      "file": "impact.wood-0.wav",
+      "bytes": 16802,
+      "sha256": "5f89989acb3739a0776a529b2c0a6d887a2f6b4c101cff748c3811ad22ae6375"
+    },
+    {
+      "file": "impact.wood-1.wav",
+      "bytes": 16802,
+      "sha256": "cd86f51388b896c40fcd178e9a283fa8882460673b39308fd17e1f90adb3a2e9"
+    },
+    {
+      "file": "impact.wood-2.wav",
+      "bytes": 16802,
+      "sha256": "ba095f165adde2dd32a9c8740d9a457e8f73cb130a937fb28c7fed7643ee9f57"
+    },
+    {
+      "file": "impact.metal-0.wav",
+      "bytes": 26944,
+      "sha256": "5f7ceace8517dbf7f69a53bd1175690b557965895a70520337dab73db226bcf1"
+    },
+    {
+      "file": "impact.metal-1.wav",
+      "bytes": 26944,
+      "sha256": "415fb29b1e4de8a629a0c7d53d0c0bccf482d7c0f14ffc0f4e388bcb229fbdab"
+    },
+    {
+      "file": "impact.metal-2.wav",
+      "bytes": 26944,
+      "sha256": "b77503d8407e9400eb286a3bf1ffb4d1819043badab1febb08892a4153d464a3"
+    },
+    {
+      "file": "impact.flesh-0.wav",
+      "bytes": 16802,
+      "sha256": "2e4d45a6f41c71a791f26b2834193bca19bd576862348cc9c7587bf6d5561963"
+    },
+    {
+      "file": "impact.flesh-1.wav",
+      "bytes": 16802,
+      "sha256": "e52dae8a9202ccc3bb0d0f5512d242c45946b66d93c3ac3c43a057d00191ab55"
+    },
+    {
+      "file": "impact.flesh-2.wav",
+      "bytes": 16802,
+      "sha256": "6848005811b06ac87eed24d556287805f95337fb506d260eaf7050c659908693"
+    },
+    {
+      "file": "projectile.pass-0.wav",
+      "bytes": 16802,
+      "sha256": "fdf12c0afdeee63b8f5c8b5fc0d899bf9098a6e295dd8b4e5bbd5df66c1f34fa"
+    },
+    {
+      "file": "projectile.pass-1.wav",
+      "bytes": 16802,
+      "sha256": "dd8a16ba919ee27a7771184ef87fad6241ebadba3e6d3096d6ac615be3498595"
+    },
+    {
+      "file": "projectile.pass-2.wav",
+      "bytes": 16802,
+      "sha256": "fcacc03aaac5b7a61750d61046b1338d36b81dc5f81ac6972a175e8259eb1ca9"
+    },
+    {
+      "file": "catch.secure-0.wav",
+      "bytes": 16802,
+      "sha256": "bb6cf71236c3b0cc16a648cd581c9e14efe4b3845cfb414b3c3aa9fb3fe01ea5"
+    },
+    {
+      "file": "catch.secure-1.wav",
+      "bytes": 16802,
+      "sha256": "ef0fd7aaff1b8e80b15885c1e5cd5812b944d52e218d2e543dcb90c36bfb4e19"
+    },
+    {
+      "file": "catch.secure-2.wav",
+      "bytes": 16802,
+      "sha256": "5a0578ca4ce675b819f80ba38e0e9f0bb6dd0eb095e1180bb6a7cc90fdd6a8d7"
+    },
+    {
+      "file": "catch.release-0.wav",
+      "bytes": 16802,
+      "sha256": "d31ee64b2ff281ee86b501065015bc114f78fb50bebdc960a8b551760e4b04a2"
+    },
+    {
+      "file": "catch.release-1.wav",
+      "bytes": 16802,
+      "sha256": "3776d519d5216a1bb68c984a5cd35a7b4e78d01bbda916b3d48fc7175909aa39"
+    },
+    {
+      "file": "catch.release-2.wav",
+      "bytes": 16802,
+      "sha256": "e62636acfff4d7b72294057b881028383db009a93d39c3b88d758ea9b4e1b2eb"
+    },
+    {
+      "file": "catch.lost-0.wav",
+      "bytes": 16802,
+      "sha256": "fa32558aaa8f5f2aa7ee27f171c0aa41b287d9bb422cb1cd4b467d77f4e3f8ff"
+    },
+    {
+      "file": "catch.lost-1.wav",
+      "bytes": 16802,
+      "sha256": "fa74f1e8c2cfb97609fb7f034ae94933d3503420b9e747f10a2f1d1ad92767ac"
+    },
+    {
+      "file": "catch.lost-2.wav",
+      "bytes": 16802,
+      "sha256": "747b29500139a3a103b542f7dc8197385ff12e4640ba780f72a565be74ef6f9e"
+    },
+    {
+      "file": "water.breach-0.wav",
+      "bytes": 16802,
+      "sha256": "fa6ffabcc369e573600e0777127510ac7c064377ff73625f85dd48c8f8d4ab95"
+    },
+    {
+      "file": "water.breach-1.wav",
+      "bytes": 16802,
+      "sha256": "364ee8c45b3012fdb4be5f37facf0075943cee3d13301b1cdd05368b3b6abc30"
+    },
+    {
+      "file": "water.breach-2.wav",
+      "bytes": 16802,
+      "sha256": "81507a4b0e07b72e277e816c03e290de87abd0345a9527f7ea6817874f9ff58a"
+    },
+    {
+      "file": "creature.struggle-0.wav",
+      "bytes": 16802,
+      "sha256": "e0a6184469ae55fe16224aec0ee347a229f4ba545a370319679449b2e2159bbb"
+    },
+    {
+      "file": "creature.struggle-1.wav",
+      "bytes": 16802,
+      "sha256": "460302e9d228f21b70b0930230c60472236b0103767434a7cee1926316805690"
+    },
+    {
+      "file": "creature.struggle-2.wav",
+      "bytes": 16802,
+      "sha256": "7e0bcfae15fe7bf1e26c9d059ded8c6f5df88dfdf0c49cef4f0c288d336d5f3d"
+    },
+    {
+      "file": "crew.overboard-0.wav",
+      "bytes": 58256,
+      "sha256": "fd7ca2e9ae2bae1b0e6346cda5744343b201e2a20adc6cc098562df5a9de06a9"
+    },
+    {
+      "file": "crew.overboard-1.wav",
+      "bytes": 58256,
+      "sha256": "fda55e5537f1f94df277e70088b9a048a343a97fed944fbb43673a3f90d83d47"
+    },
+    {
+      "file": "crew.overboard-2.wav",
+      "bytes": 58256,
+      "sha256": "b259bb0a8e394150e279828964b7d3eb8e7327cb675e9d00e84fae86058408d6"
+    },
+    {
+      "file": "crew.impact-0.wav",
+      "bytes": 16802,
+      "sha256": "472c411f2db9b4c309dd997d3e063286a4637f2a01cb56bbaf2f39e7f30b98b9"
+    },
+    {
+      "file": "crew.impact-1.wav",
+      "bytes": 16802,
+      "sha256": "8506b99ad0894117a8cc689f19f69f65826b9282a66fdace98d9303a0747b125"
+    },
+    {
+      "file": "crew.impact-2.wav",
+      "bytes": 16802,
+      "sha256": "7f257da5369fc5663710960290488edd684da07b99b0d79785e4834c5dcc6b26"
+    },
+    {
+      "file": "crew.recover-0.wav",
+      "bytes": 16802,
+      "sha256": "5f27cd583cffc1ecde506f9ec45007165f9465011a668c2609489e2a340ed078"
+    },
+    {
+      "file": "crew.recover-1.wav",
+      "bytes": 16802,
+      "sha256": "9ef42adbb8de25abfeadaebdb8efdff8335662b81c6c76e868965098d3b53e4f"
+    },
+    {
+      "file": "crew.recover-2.wav",
+      "bytes": 16802,
+      "sha256": "6bd48e4dc035bdd8d378e2c6ac7573ecc02768b1b775a04f235cfbc8774f5ac3"
+    },
+    {
+      "file": "hull.collision-0.wav",
+      "bytes": 37528,
+      "sha256": "9901327d24f59a77b93d53fd89c1ad682388685a5032f44a42d1c1b3ee528e4e"
+    },
+    {
+      "file": "hull.collision-1.wav",
+      "bytes": 37528,
+      "sha256": "773fe954b481e7ef71fedaf630aff54bc2837b22d4f3732e75c21881ba2aaf6c"
+    },
+    {
+      "file": "hull.collision-2.wav",
+      "bytes": 37528,
+      "sha256": "a9ff4e24c6f99564fe288f588c42d2a3ebabaa6f49835113d1ffe111b1b986b7"
+    },
+    {
+      "file": "hull.scrape-0.wav",
+      "bytes": 37528,
+      "sha256": "be48d91e890702f0e041282bd6f7a79960f68c6c8b9816e8fb143b76203de107"
+    },
+    {
+      "file": "hull.scrape-1.wav",
+      "bytes": 37528,
+      "sha256": "1c7972f7a39961f49aa993f79e44576683b9d0c2bdd76056f37ff9cf32e456b1"
+    },
+    {
+      "file": "hull.scrape-2.wav",
+      "bytes": 37528,
+      "sha256": "c825ab1be902b3f7d2174cd8a1093cd350156957518c75286c49aad4c67b74f0"
+    },
+    {
+      "file": "hull.break-0.wav",
+      "bytes": 44848,
+      "sha256": "e044df671588ccf237eccee96a487ad037696ef7a21533423c02c9564bf45f1a"
+    },
+    {
+      "file": "hull.break-1.wav",
+      "bytes": 44848,
+      "sha256": "e610c723c267cf2b767ea971ba0f7cb5672a6bbabaac0c3d46460e5bfa0bc739"
+    },
+    {
+      "file": "hull.break-2.wav",
+      "bytes": 44848,
+      "sha256": "a72b2287b895a4977c48a9e357d6b65dcd6ba860f951a80d465d695d97477f65"
+    },
+    {
+      "file": "impact.explosion-0.wav",
+      "bytes": 37528,
+      "sha256": "6be76c87f7fed269be13942a4db73026de9b8e3754507234625d473937820ad2"
+    },
+    {
+      "file": "impact.explosion-1.wav",
+      "bytes": 37528,
+      "sha256": "042ca83ca69e095f0da473958e90ad06f5f7c77180be33734661071d9a3c6c26"
+    },
+    {
+      "file": "impact.explosion-2.wav",
+      "bytes": 37528,
+      "sha256": "df0782aef3ffe314caaa3e900802d41e924044d8d7feede40c69db7ae4db5a2e"
+    },
+    {
+      "file": "hull.flood-0.wav",
+      "bytes": 88244,
+      "sha256": "4d43d3b42eab86d01f8f37b206f01c7340024c471520980d75f4abab23d86b28"
+    },
+    {
+      "file": "hull.flood-1.wav",
+      "bytes": 88244,
+      "sha256": "f83e6e4d88b0da87198929d2a663254633d74c3228e1c4ecee4a96c715137d46"
+    },
+    {
+      "file": "hull.flood-2.wav",
+      "bytes": 88244,
+      "sha256": "472f3ce2c29bcedbb10b83c3ac052e019adbdd6b250d77f62a9d4b3a5d71732b"
+    },
+    {
+      "file": "hull.sink-0.wav",
+      "bytes": 112012,
+      "sha256": "0f96805c7ce320d3b199cf4758f99ca5bb487da3426f003c0f7c923d9427dfb7"
+    },
+    {
+      "file": "hull.sink-1.wav",
+      "bytes": 112012,
+      "sha256": "406e762e1dce2055d081771bba38be78a93bf45df73147579f811a2e15397ed8"
+    },
+    {
+      "file": "hull.sink-2.wav",
+      "bytes": 112012,
+      "sha256": "df39f6d7a40d4bb1b4109adf58296e7cb7c8b5bf592a89990b8de684ab163dfb"
+    },
+    {
+      "file": "crew.death-0.wav",
+      "bytes": 19888,
+      "sha256": "f36ef40d97ce9f93d108bbfe69f587634a2586b86423fbb113ebeb16139a1c6d"
+    },
+    {
+      "file": "crew.death-1.wav",
+      "bytes": 19888,
+      "sha256": "363ee73a98a8fc3cbf84236037032dcdfbf4dcf01f127a83064c2a169749952a"
+    },
+    {
+      "file": "crew.death-2.wav",
+      "bytes": 19888,
+      "sha256": "7f7399970d683bcb82b785c922b1dbe8dc28be288bf6e677079b0d8326e78cfa"
+    },
+    {
+      "file": "crew.respawn-0.wav",
+      "bytes": 19888,
+      "sha256": "27c9325a16c9e6320622b59806ee657c3c4be5bdce98ebb59376ff2566139105"
+    },
+    {
+      "file": "crew.respawn-1.wav",
+      "bytes": 19888,
+      "sha256": "7d1d6737b10afdaf1e68852e02bf7f61b8beaaf65c13eceb36bd660e5702dae4"
+    },
+    {
+      "file": "crew.respawn-2.wav",
+      "bytes": 19888,
+      "sha256": "7f07f052b6ef04b4c2384e83ce23cc07eaccffbb87508a6c59e14ea4d1c302ac"
+    },
+    {
+      "file": "warning.predator-0.wav",
+      "bytes": 19888,
+      "sha256": "13282dba8d1d580b81e09d8701353dbf0f0f5af4cb731e828e7326480e8e08d4"
+    },
+    {
+      "file": "warning.predator-1.wav",
+      "bytes": 19888,
+      "sha256": "1f13a03fc632aa7abd3f4fd635ec74deab64aeeb2a815407f35db6805ce2ffb6"
+    },
+    {
+      "file": "warning.predator-2.wav",
+      "bytes": 19888,
+      "sha256": "506b48ca6355d5b65455ea3aa0138cb7576026c91bf635fe16e15d4d19783bad"
+    },
+    {
+      "file": "warning.tension-0.wav",
+      "bytes": 19888,
+      "sha256": "ed8d8fe4b6d058b3bc31d4cf1cd7fc99e96ccf62b885dac88bea7632ab8f54c4"
+    },
+    {
+      "file": "warning.tension-1.wav",
+      "bytes": 19888,
+      "sha256": "bac8fd671bb9dff60ab8e419fda370d693caf812e877a0503e84e3a1ea321d7e"
+    },
+    {
+      "file": "warning.tension-2.wav",
+      "bytes": 19888,
+      "sha256": "e416bc1f289486fb7b38defe0a6b2e6a8b11b13d786f59de7c4f72fc89ea810a"
+    },
+    {
+      "file": "warning.tension-critical-0.wav",
+      "bytes": 19888,
+      "sha256": "73b20fc8bb7bf201ceb2d28944b3d06ff2dfacc0f204b570dbfebdaa1767333a"
+    },
+    {
+      "file": "warning.tension-critical-1.wav",
+      "bytes": 19888,
+      "sha256": "d0f32bb6ddf089b25c83e3c6fc5c81762324fa0c3c925d1dcf75020c87724b2f"
+    },
+    {
+      "file": "warning.tension-critical-2.wav",
+      "bytes": 19888,
+      "sha256": "6abba47411bc0a4736b199949c9f2988e5139330210dbf7d9b51666c6d755d3e"
+    },
+    {
+      "file": "warning.timer-0.wav",
+      "bytes": 19888,
+      "sha256": "c8b5314ed493e829262ea4000e1db041a8cb87200da7e64dd31d5a92b7418aa8"
+    },
+    {
+      "file": "warning.timer-1.wav",
+      "bytes": 19888,
+      "sha256": "4ac14b64e78c97a2a68fb36766c673534822eae4a381bd5a3fc52d0bf7b2e993"
+    },
+    {
+      "file": "warning.timer-2.wav",
+      "bytes": 19888,
+      "sha256": "0c5362bc4e95ec71d8d88da8a5f95f51452f083189105b34d4bdf6ca65a497a2"
+    },
+    {
+      "file": "warning.empty-0.wav",
+      "bytes": 19888,
+      "sha256": "d064ce4d54eeb4e59fc0be455f3d237704c7b758110e9d7db935c50d5067133a"
+    },
+    {
+      "file": "warning.empty-1.wav",
+      "bytes": 19888,
+      "sha256": "b5c361eedabe3bf1a6971f9703cab3f235cc23a452fb007effb1c7eefa093b23"
+    },
+    {
+      "file": "warning.empty-2.wav",
+      "bytes": 19888,
+      "sha256": "77c2cc5eba1b93d4ee999966cfd3f6bf810323b6d70f4d38de1379409d7c9c55"
+    },
+    {
+      "file": "weapon.cannon-0.wav",
+      "bytes": 72808,
+      "sha256": "c00c88b43e710ce19f674f6efa04a1baf4e091dd90bb789ba6fd9719a28a3980"
+    },
+    {
+      "file": "weapon.cannon-1.wav",
+      "bytes": 72808,
+      "sha256": "e5aef5b4d214974ad58c6998dd17408063d096c5c9789174b5c5532b24cfda54"
+    },
+    {
+      "file": "weapon.cannon-2.wav",
+      "bytes": 72808,
+      "sha256": "fb1d663646b47769ea29e9c83dd4794cc493225bec6b2a578dbf6b626cf0c943"
+    },
+    {
+      "file": "weapon.mortar-0.wav",
+      "bytes": 88244,
+      "sha256": "b2eb744856c281b4d5c902f123caa900624fca7950e020d21ca398da8ce89652"
+    },
+    {
+      "file": "weapon.mortar-1.wav",
+      "bytes": 88244,
+      "sha256": "dfba505645203f9a7c6c712fb6595b99473f7afa015b4e8ae46511d7df83be46"
+    },
+    {
+      "file": "weapon.mortar-2.wav",
+      "bytes": 88244,
+      "sha256": "17aed6e0625e1ae802765b91ef122fda4a63b659d9262c0ad8bedc9c4d6a5317"
+    },
+    {
+      "file": "weather.thunder-0.wav",
+      "bytes": 88244,
+      "sha256": "64fc5f44b0c54b61e1f441b49eb1fc0d5f70c684b5ac3deb16a886322090b443"
+    },
+    {
+      "file": "weather.thunder-1.wav",
+      "bytes": 88244,
+      "sha256": "3adb01ba68ffbfc759bc1d4d74190be5e3adf1fe0c283a1c174972e95ca9b1bb"
+    },
+    {
+      "file": "weather.thunder-2.wav",
+      "bytes": 88244,
+      "sha256": "50c032cf22dd7cf2573ed53a5b4d828091ca9143242c9805879af260ddb27dd3"
+    },
+    {
+      "file": "creature.swim-0.wav",
+      "bytes": 28708,
+      "sha256": "61f2b074556ad08c179dbbd287166088e65ffe61c3cddebf88a3c1040f780485"
+    },
+    {
+      "file": "creature.swim-1.wav",
+      "bytes": 28708,
+      "sha256": "fba745dab40c89e1c8a7064e2a1155b81b7cd98eb9c2acdd010cfdd11ab867bc"
+    },
+    {
+      "file": "creature.swim-2.wav",
+      "bytes": 28708,
+      "sha256": "35c383ebb1816f7f6d8949acb6697294821abeb482db9de4ae958db954cf7273"
+    },
+    {
+      "file": "creature.attack-0.wav",
+      "bytes": 28708,
+      "sha256": "8f992042c4bd5d49aaa580e3170026ba91cf6de9f48d1f525e436253cd66d4b1"
+    },
+    {
+      "file": "creature.attack-1.wav",
+      "bytes": 28708,
+      "sha256": "0f5dbd9ff9646f29efd17451b03614840fc9ebc75c5c75a64991f21aeb2a588a"
+    },
+    {
+      "file": "creature.attack-2.wav",
+      "bytes": 28708,
+      "sha256": "0412691dd9e130f0e81c9ef216031a85a7b0c2f377ca7d839250873810932c83"
+    },
+    {
+      "file": "creature.bite-0.wav",
+      "bytes": 28708,
+      "sha256": "4f0ad44c4092e4c86823a4741e90639f2815e5d49c2cae4bb7187fb023a5ce1a"
+    },
+    {
+      "file": "creature.bite-1.wav",
+      "bytes": 28708,
+      "sha256": "ad6ef272650cc00d284f31e7fbd8db51b9420ffe37e7c61a4f41db21ecc376b3"
+    },
+    {
+      "file": "creature.bite-2.wav",
+      "bytes": 28708,
+      "sha256": "d058c06311a8eaba9853fc0adb9b51b7795ed064d19d6c1a5a5fdeb75e0e5a70"
+    },
+    {
+      "file": "creature.exhaust-0.wav",
+      "bytes": 28708,
+      "sha256": "9fb5c2d5fc0071a0bb79660349ce3aac749d1727862eda60bbeec5d7cfafb2c1"
+    },
+    {
+      "file": "creature.exhaust-1.wav",
+      "bytes": 28708,
+      "sha256": "4169882833c1f743fb76301f79ff15628b7011ada47ba6b89a05e977ec35fe5e"
+    },
+    {
+      "file": "creature.exhaust-2.wav",
+      "bytes": 28708,
+      "sha256": "04968be429704a547cb325cc5a64c1a754e2dbbd211ca535beef40f5e98a352d"
+    },
+    {
+      "file": "creature.dive-0.wav",
+      "bytes": 28708,
+      "sha256": "011ef1285dcc9f75dd71a582920f737efeabaa4b0a3506873d6a409cb802fe86"
+    },
+    {
+      "file": "creature.dive-1.wav",
+      "bytes": 28708,
+      "sha256": "b1b12039e9c8bc525e997d81295a022fc8dd2b672eb438af73f7d9ee7d8b7423"
+    },
+    {
+      "file": "creature.dive-2.wav",
+      "bytes": 28708,
+      "sha256": "0f06b7283c13c9acf40c880efa5193a455e4c884c3db30b92aa33b9f5fbb616d"
+    },
+    {
+      "file": "whale.blow-0.wav",
+      "bytes": 28708,
+      "sha256": "cf30782bd7eaa71c5d9c3ff948ac7905fb15fa67bc38a1bb372a730a9fdeae34"
+    },
+    {
+      "file": "whale.blow-1.wav",
+      "bytes": 28708,
+      "sha256": "55cd84a8b8a18c4e5a3d3697894360fe473d5ab9e4e9843fa07c7c8beea51ba4"
+    },
+    {
+      "file": "whale.blow-2.wav",
+      "bytes": 28708,
+      "sha256": "a8583f0e4475cfb4ecfa23b18d941dd438f11a22e1382e4d2439859082e217ff"
+    },
+    {
+      "file": "whale.tail-0.wav",
+      "bytes": 28708,
+      "sha256": "fbb7f6ceed3a66754f1ef833126bbc716dcd9c935c10e57503a17c8290ae7757"
+    },
+    {
+      "file": "whale.tail-1.wav",
+      "bytes": 28708,
+      "sha256": "0290b7bd86401d09598f5d5da68ff6e0878df521a3de78555a28e010957089a1"
+    },
+    {
+      "file": "whale.tail-2.wav",
+      "bytes": 28708,
+      "sha256": "0260b14304183d3482353394543616c030c1a8f20e8bc03e00a6f36aedeb06c5"
+    },
+    {
+      "file": "call.humpback-0.wav",
+      "bytes": 179134,
+      "sha256": "f80298736962532406aaf48e37ca8786f4d5cc97485c820e5ccbb6efd721098e"
+    },
+    {
+      "file": "call.humpback-1.wav",
+      "bytes": 179134,
+      "sha256": "d2e9d05b6388991b3d6e8b9c788233e22741eb7261574998c44a5334101c99fc"
+    },
+    {
+      "file": "call.humpback-2.wav",
+      "bytes": 179134,
+      "sha256": "a655c0749550d8a71e78b002eb878fab472904d37e262c7966630e12f3843fb4"
+    },
+    {
+      "file": "call.sperm-0.wav",
+      "bytes": 103060,
+      "sha256": "3f2fab3e965b1e0b614b25c4f67ab87aadadf40ddb183393148f08b645b1e1a6"
+    },
+    {
+      "file": "call.sperm-1.wav",
+      "bytes": 103060,
+      "sha256": "025f7bacf10b6938a51286cf2cd1cff28072202a84945f76c9e4c6bee0854c9f"
+    },
+    {
+      "file": "call.sperm-2.wav",
+      "bytes": 103060,
+      "sha256": "b18a8a96436d206ec06aca20170aa51dc174c5e3e43d9105bc340d67c604c7c4"
+    },
+    {
+      "file": "call.blue-0.wav",
+      "bytes": 92654,
+      "sha256": "f2c9e3021c45161f9fef874527c0caa9071aeb17566131cab1335a5695577786"
+    },
+    {
+      "file": "call.blue-1.wav",
+      "bytes": 92654,
+      "sha256": "de2cce9208545aa96001ed306bfe355fcc83a5a89b46038d64bea473243d5536"
+    },
+    {
+      "file": "call.blue-2.wav",
+      "bytes": 92654,
+      "sha256": "ab5e5d0476de7ebbafa7fd2cbe7b56ea60be00ba783d19368e2d4138bf59e661"
+    },
+    {
+      "file": "call.moby-0.wav",
+      "bytes": 92654,
+      "sha256": "f8fd92c7450c7609221239a5b6d6748f7ee6501abd4adb89b4f0273d644b435d"
+    },
+    {
+      "file": "call.moby-1.wav",
+      "bytes": 92654,
+      "sha256": "dc88649ecfac95c5d1663432ca683a1e27a2529ba9653ff6b886c834e8bc0ee3"
+    },
+    {
+      "file": "call.moby-2.wav",
+      "bytes": 92654,
+      "sha256": "68545d75a4499498d81f4497b1a7c35751d934efb7f9a21b8433a8c92ae0d087"
+    },
+    {
+      "file": "call.dolphin-0.wav",
+      "bytes": 92654,
+      "sha256": "e8f3764236fa104930ef48050526fc1847fbb88f881c75000d3370643219c9ee"
+    },
+    {
+      "file": "call.dolphin-1.wav",
+      "bytes": 92654,
+      "sha256": "e6614c18cd629c2f555d8774ff8df79da9f86f4052c04f02bc1fb7c0ffdfb4e8"
+    },
+    {
+      "file": "call.dolphin-2.wav",
+      "bytes": 92654,
+      "sha256": "5c3f28d3b9b6ae09e5ce0f60c4ab05631ed622e24bc16c89ebc3e0d3f15a8347"
+    },
+    {
+      "file": "call.orca-0.wav",
+      "bytes": 92654,
+      "sha256": "e77ee14ff5330b88a09f7d83bfeb17cbff55f39ec6bd36e93bfb5b5f8c32d78c"
+    },
+    {
+      "file": "call.orca-1.wav",
+      "bytes": 92654,
+      "sha256": "3af201bd306a0c93e9f5f97e4c1570155cf6e8180a469bfc5064335654317b9a"
+    },
+    {
+      "file": "call.orca-2.wav",
+      "bytes": 92654,
+      "sha256": "d3ca4466445e9a76b8f46f8f81b026e1aa954c1d87765f4dfdbcbc7cc15c6560"
+    },
+    {
+      "file": "call.narwhal-0.wav",
+      "bytes": 92654,
+      "sha256": "8fc77fd4237f25ff0a0eb6d2c240e7db8b3d709a564744b67d0f18c2bbdf2201"
+    },
+    {
+      "file": "call.narwhal-1.wav",
+      "bytes": 92654,
+      "sha256": "9bfb70feb3d7b72dd0243adf8f223bd365afe86023dde90f0046176551bd317b"
+    },
+    {
+      "file": "call.narwhal-2.wav",
+      "bytes": 92654,
+      "sha256": "39ad658f711c94527e17fda69bc43b156ae6db4c5ce02c36b83d5159e5f00c35"
+    },
+    {
+      "file": "whale.breach-0.wav",
+      "bytes": 61782,
+      "sha256": "2468b411d6ab32a3ec2834ddf8b3f2c0dd011c1f94cbff5ae1e1706088d602ec"
+    },
+    {
+      "file": "whale.breach-1.wav",
+      "bytes": 61782,
+      "sha256": "679e658ec0a5487a960a365b3b647574552371692c516288885508f6d434c23e"
+    },
+    {
+      "file": "whale.breach-2.wav",
+      "bytes": 61782,
+      "sha256": "461355154a351e2de0eb611468a23c5b56ded6fc9bda88daba22dd099b676f72"
+    },
+    {
+      "file": "kraken.emerge-0.wav",
+      "bytes": 89610,
+      "sha256": "ae1b26d70d264b76f83a40dba974cc90be11546002291732c5ae9b46be8d114e"
+    },
+    {
+      "file": "kraken.emerge-1.wav",
+      "bytes": 89610,
+      "sha256": "9500ea9d3a636ae4dcec3931ecb7d9db09d3102d56e3852f897f61b159341cac"
+    },
+    {
+      "file": "kraken.emerge-2.wav",
+      "bytes": 89610,
+      "sha256": "cb937db8c82d874092713f33881c4e176683b5896abdd4a74c48df212262a124"
+    },
+    {
+      "file": "kraken.arm-0.wav",
+      "bytes": 35896,
+      "sha256": "c1df055d8074221e364a06ad81b827b2c2755c77a6f31990643d25640ac287ff"
+    },
+    {
+      "file": "kraken.arm-1.wav",
+      "bytes": 35896,
+      "sha256": "24d25138dbf1fe37799f91bfce782b0d0d0cce1fc51a579752564ed890219ab5"
+    },
+    {
+      "file": "kraken.arm-2.wav",
+      "bytes": 35896,
+      "sha256": "9fee01c972e23e89d5400ab4b619fcb80c1dd79c89335bd885b5a8b88191278e"
+    },
+    {
+      "file": "kraken.release-0.wav",
+      "bytes": 55168,
+      "sha256": "cb4f3d7a5ca6fdb4dbf69bc6353bb8de597edc56530dce53a316196537323388"
+    },
+    {
+      "file": "kraken.release-1.wav",
+      "bytes": 55168,
+      "sha256": "8ac0b90f703c885cb20c29d4b9d7094ce56e8e9270eff19f288fb527bec29ff1"
+    },
+    {
+      "file": "kraken.release-2.wav",
+      "bytes": 55168,
+      "sha256": "715a624b99992439d807ff723f2eec19b6748ebcba30741f879f0be0929f80b0"
+    },
+    {
+      "file": "kraken.throw-0.wav",
+      "bytes": 55168,
+      "sha256": "2c29b09faa032c2e0f2becf87c17d79a142f81abd6c3f0475641cedd4655d23b"
+    },
+    {
+      "file": "kraken.throw-1.wav",
+      "bytes": 55168,
+      "sha256": "f91362a1b349d9c3a6ab8aaa1d5229f94fb39779d12c91d9f4db3e01cfa48fa7"
+    },
+    {
+      "file": "kraken.throw-2.wav",
+      "bytes": 55168,
+      "sha256": "4148f91774521b3862bc88c7a05ab5fe7d9380c842f727a553c1d0c0dad74dc0"
+    },
+    {
+      "file": "kraken.impact-0.wav",
+      "bytes": 55168,
+      "sha256": "d20365270d6fb12ed54f151d76578ba050061ed0a5a929e4400601923b07e524"
+    },
+    {
+      "file": "kraken.impact-1.wav",
+      "bytes": 55168,
+      "sha256": "671e9a45168929dd8fa90f17ea241ccf2f8a1465a36053812d64ea090d73d8dc"
+    },
+    {
+      "file": "kraken.impact-2.wav",
+      "bytes": 55168,
+      "sha256": "19bad5c8f6944c35317c16a69d3f69275ebac9af7eb715abcec603c38aae5bb9"
+    },
+    {
+      "file": "leviathan.call-0.wav",
+      "bytes": 89610,
+      "sha256": "ca2cf93c865dcea2e2ca259dedaaf19618a082ad6c60206e0d5b8ba2bf6801d0"
+    },
+    {
+      "file": "leviathan.call-1.wav",
+      "bytes": 89610,
+      "sha256": "5d363a9473d933de28a2137817042780ac04aed702ccde6f17a966688566808c"
+    },
+    {
+      "file": "leviathan.call-2.wav",
+      "bytes": 89610,
+      "sha256": "e58ca250a8572e5c4bc14e2d4f833949fb211e707ccf71b39ae62009b478d27d"
+    },
+    {
+      "file": "leviathan.coil-0.wav",
+      "bytes": 40350,
+      "sha256": "3dda67d52da9e023351c4b9296e92f4e1d61099961886eb0a932bc74fd3219db"
+    },
+    {
+      "file": "leviathan.coil-1.wav",
+      "bytes": 40350,
+      "sha256": "c6602ef50faa76c66c0c1dfce3daa965b230a51cdd64489e7d00eea1cb631fbd"
+    },
+    {
+      "file": "leviathan.coil-2.wav",
+      "bytes": 40350,
+      "sha256": "e50426110604f8f2e346ed7920a03ea633fdd3d3c618c19a7b12acaefe5e7e20"
+    },
+    {
+      "file": "leviathan.breach-0.wav",
+      "bytes": 55168,
+      "sha256": "52b1c1d6386336da8ad9e9dd90310844b8b46275b34e9b1ed0487d51dcc2fe7a"
+    },
+    {
+      "file": "leviathan.breach-1.wav",
+      "bytes": 55168,
+      "sha256": "e91fce89eb3019b7b233d0bfc3e8437a81ad9ffb3252c1df64a2381ec41bdaf8"
+    },
+    {
+      "file": "leviathan.breach-2.wav",
+      "bytes": 55168,
+      "sha256": "00d9682d3fb5ce60b1950eb19abddaa555f5629183d68ebfa6feb5feea07b83b"
+    },
+    {
+      "file": "leviathan.land-0.wav",
+      "bytes": 55168,
+      "sha256": "72883f28d5dbfa61b238603555645588df74dfa1fdbf7088b43fd9bc1e1d9a2f"
+    },
+    {
+      "file": "leviathan.land-1.wav",
+      "bytes": 55168,
+      "sha256": "62275b8ed4d87d4ca59eb552c4c3e2629d88cdbbea11bfa8fa572a704c51c6ab"
+    },
+    {
+      "file": "leviathan.land-2.wav",
+      "bytes": 55168,
+      "sha256": "f55849332ebc6c65716ccfbf4461df76e600317da5daf49b456c0be38b17c9c2"
+    },
+    {
+      "file": "leviathan.dive-0.wav",
+      "bytes": 55168,
+      "sha256": "7e857b86a5eaf45739a9e9549886c1a8d232736c8dfe037ac33f2c71d1f8f4ba"
+    },
+    {
+      "file": "leviathan.dive-1.wav",
+      "bytes": 55168,
+      "sha256": "a8bbbc74532e6858566b526026e2f59aa05336f9bcb56e3ab341b82a86ce599a"
+    },
+    {
+      "file": "leviathan.dive-2.wav",
+      "bytes": 55168,
+      "sha256": "883eac0fd6c614ec1006c32fdc9d39827f193f1d031ea311c9482c063e171c61"
+    },
+    {
+      "file": "nature.call-0.wav",
+      "bytes": 55168,
+      "sha256": "9d5d15d141f4942236d42ece0f453b92a51cb05365cc650a0eaae54fb3c99d76"
+    },
+    {
+      "file": "nature.call-1.wav",
+      "bytes": 55168,
+      "sha256": "efbabe57067095a81956480235b2d6474798ec3a92df511e1313b8ef495c8150"
+    },
+    {
+      "file": "nature.call-2.wav",
+      "bytes": 55168,
+      "sha256": "821a41835e95b31f50b7a53731f150082836e996d58f870439ff9cddea599690"
+    },
+    {
+      "file": "ambient.ocean-0.wav",
+      "bytes": 264644,
+      "sha256": "43331377ed6a92747661125e467da41eb2ced171d9d975d5c4e9eefdcc09ae1a"
+    },
+    {
+      "file": "ambient.ocean-1.wav",
+      "bytes": 264644,
+      "sha256": "aff8a33755acff5bd8e115738076008510afa34717e7f683099bc5f569af0560"
+    },
+    {
+      "file": "ambient.ocean-2.wav",
+      "bytes": 264644,
+      "sha256": "5b81f28d9cf5cac48d6044bd5c05292239114a7e4040438dd32fe17cd0b0fd0e"
+    },
+    {
+      "file": "ambient.wind-0.wav",
+      "bytes": 264644,
+      "sha256": "d61fcfc6652f64d099ed09e07418260a817d77a2d17889b18cc402aa556bd1b8"
+    },
+    {
+      "file": "ambient.wind-1.wav",
+      "bytes": 264644,
+      "sha256": "a17c5e18b43a7709e23b7946adb9ec31859bd26d005217075787f7899deda5b2"
+    },
+    {
+      "file": "ambient.wind-2.wav",
+      "bytes": 264644,
+      "sha256": "fd57b45245ddda17b196c642ac28c963b4e5cb2fa6edb63aec176e3e77e11841"
+    },
+    {
+      "file": "ambient.rain-0.wav",
+      "bytes": 264644,
+      "sha256": "207541db801bfca228375197c90027abf4a1d327899122c523fd84b7b7292118"
+    },
+    {
+      "file": "ambient.rain-1.wav",
+      "bytes": 264644,
+      "sha256": "745cf35e031a9aa5c8ca79e47cafd0ff3b7477b6acaa4103676bf305bf802bcc"
+    },
+    {
+      "file": "ambient.rain-2.wav",
+      "bytes": 264644,
+      "sha256": "cf5378fab42ea7439ddedf705f2a5803676cecc25c0d9687baa4beb350a1e45b"
+    },
+    {
+      "file": "ambient.port-0.wav",
+      "bytes": 264644,
+      "sha256": "82077bbcea3e49b05031db96d49286b415ef7b6a0b08affb8ba619253ed8faec"
+    },
+    {
+      "file": "ambient.port-1.wav",
+      "bytes": 264644,
+      "sha256": "7b5bbfe739186de46e1f1d545e92f3f569534252ce6e70b8b9e3c4f9f0f799dd"
+    },
+    {
+      "file": "ambient.port-2.wav",
+      "bytes": 264644,
+      "sha256": "5b21c1719fc80fdf44b298dcbe3f3d1b0ff7c51a6678679e61975a49ee10faac"
+    },
+    {
+      "file": "ambient.wake-0.wav",
+      "bytes": 88244,
+      "sha256": "c628f2974414614968c0a4ea84a70e3d96c5520a58adf1bab2cc053171f5bf81"
+    },
+    {
+      "file": "ambient.wake-1.wav",
+      "bytes": 88244,
+      "sha256": "07e48071f424ea8828ab1c00b06f2b877cb4218f10d383bf777a22691ddb562c"
+    },
+    {
+      "file": "ambient.wake-2.wav",
+      "bytes": 88244,
+      "sha256": "09d6f6185e9878cbf64c589c139ce376488f23f24c53c680b9dce71e7e4ea51c"
+    },
+    {
+      "file": "ambient.sail-0.wav",
+      "bytes": 88244,
+      "sha256": "9109caa2886697d652ecb499b21ac2856f849a94b7b091387e76ea5fea6ae12c"
+    },
+    {
+      "file": "ambient.sail-1.wav",
+      "bytes": 88244,
+      "sha256": "c1d8af95c9138853900e6365f15f62da3e37c96557e12998dd25c076017e72ce"
+    },
+    {
+      "file": "ambient.sail-2.wav",
+      "bytes": 88244,
+      "sha256": "395fd1ac4140f9bdc3140929ce3a4fe876888ba51930dd0310a8bc3299de4f15"
+    },
+    {
+      "file": "crew.bubbles-0.wav",
+      "bytes": 67252,
+      "sha256": "d033294fa7f8ce280a7cd22f98d176c63467583a810ac953efc9ca23a6473d45"
+    },
+    {
+      "file": "crew.bubbles-1.wav",
+      "bytes": 67252,
+      "sha256": "076e1d5fa508833e5590b9ab0f19056780d6937f9e9013160881b54b99f9ea1f"
+    },
+    {
+      "file": "crew.bubbles-2.wav",
+      "bytes": 67252,
+      "sha256": "f1a3d3d15d0b5a3de63fd73f3c06faa5fc671966cc1570e59ae68b92db7c2960"
+    },
+    {
+      "file": "ambient.slow-wake-0.wav",
+      "bytes": 88244,
+      "sha256": "8937c12eb9fd28a12034684ae3c939091c9d0dc4a1c595402057695b5ee5554a"
+    },
+    {
+      "file": "ambient.slow-wake-1.wav",
+      "bytes": 88244,
+      "sha256": "1ae2406b473773a9c01dcd508e79e37727a6766cdd7bb1fafbba8ce30d937256"
+    },
+    {
+      "file": "ambient.slow-wake-2.wav",
+      "bytes": 88244,
+      "sha256": "4cf97da57948e6338429265d57da208f6c871f9a2966f0d7a02267d8bd05c627"
+    },
+    {
+      "file": "weapon.rotate-0.wav",
+      "bytes": 35324,
+      "sha256": "5e65a0e8416e6256d9ce55fb6cad5bc13dd0a69bfe0faf296b9ae0e02896701e"
+    },
+    {
+      "file": "weapon.rotate-1.wav",
+      "bytes": 35324,
+      "sha256": "c95c9319920919519513c870c0c379f4ac4ffe0fc9bf58be8c830b1f051ace02"
+    },
+    {
+      "file": "weapon.rotate-2.wav",
+      "bytes": 35324,
+      "sha256": "dea078374903f429e0d595a7ababe0a244fc0b0604172f52745a436d32a006a6"
+    },
+    {
+      "file": "leviathan.pain-0.wav",
+      "bytes": 35896,
+      "sha256": "0823131758a951065cde350683f529ed1eacd830c2a28494ca761d7da7c62f98"
+    },
+    {
+      "file": "leviathan.pain-1.wav",
+      "bytes": 35896,
+      "sha256": "e8dc3023f664e0ed04e7540af0ba920e9d3680a5c616dd36f0fdb190d2858dcb"
+    },
+    {
+      "file": "leviathan.pain-2.wav",
+      "bytes": 35896,
+      "sha256": "e3c05d5e71f5934ae02786e221006adc3b5e8d21b3780b8eda50322267dc1aa8"
+    },
+    {
+      "file": "leviathan.death-0.wav",
+      "bytes": 53800,
+      "sha256": "50e4249a3ecbea9282244f525771437d91aaea5701624e8e7b93bb1797050d2a"
+    },
+    {
+      "file": "leviathan.death-1.wav",
+      "bytes": 53800,
+      "sha256": "b4b08a9aa99fae10ffec0fd250fd765991a69526cd45525436cca3ac75f3e14f"
+    },
+    {
+      "file": "leviathan.death-2.wav",
+      "bytes": 53800,
+      "sha256": "5965a7d139615c0b272421d13653e345e83cf0fdc664b25661b83c28a206777f"
+    }
+  ]
+}

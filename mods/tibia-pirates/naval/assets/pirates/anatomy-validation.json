@@ -1,0 +1,116 @@
+{
+  "models": [
+    {
+      "model": "cutthroat",
+      "parts": 65,
+      "mirroredAnatomyPairs": 18,
+      "mirroredSkeletonJointPairs": 8,
+      "hands": 2,
+      "fingersPerHand": 4,
+      "thumbsPerHand": 1,
+      "outfitGeometryVerified": [
+        "Large round clothed pot belly",
+        "Leather shoulder pad",
+        "Silver harness stud",
+        "Gray reinforced knee panel"
+      ],
+      "bindP45VisiblePixels": [
+        38,
+        30
+      ],
+      "referenceSHA256": "2ebc5953e3141056bfae4af939a12530748eac53c8ae5dd23e0c24576a949344",
+      "explicitBoneBindings": 65
+    },
+    {
+      "model": "corsair",
+      "parts": 81,
+      "mirroredAnatomyPairs": 17,
+      "mirroredSkeletonJointPairs": 8,
+      "hands": 2,
+      "fingersPerHand": 4,
+      "thumbsPerHand": 1,
+      "outfitGeometryVerified": [
+        "Short white captain feather",
+        "Gold epaulette",
+        "Red epaulette top",
+        "Red coat hem",
+        "Brass coat fastener"
+      ],
+      "bindP45VisiblePixels": [
+        42,
+        29
+      ],
+      "referenceSHA256": "55c8bf335046df9ca6c61ac3860b11de47bf3e5350540e7b9b734ae3784fe458",
+      "explicitBoneBindings": 81
+    },
+    {
+      "model": "buccaneer",
+      "parts": 84,
+      "mirroredAnatomyPairs": 30,
+      "mirroredSkeletonJointPairs": 8,
+      "hands": 2,
+      "fingersPerHand": 4,
+      "thumbsPerHand": 1,
+      "outfitGeometryVerified": [
+        "Green short sleeve",
+        "Off-white neck cloth",
+        "Diagonal brown baldric",
+        "Puffy striped breeches thigh",
+        "Red breeches stripe top"
+      ],
+      "bindP45VisiblePixels": [
+        36,
+        29
+      ],
+      "referenceSHA256": "4898b266571922743208465844b03afb2416f8e8a00fc666c7fc0baaf26b42d4",
+      "explicitBoneBindings": 84
+    },
+    {
+      "model": "marauder",
+      "parts": 60,
+      "mirroredAnatomyPairs": 17,
+      "mirroredSkeletonJointPairs": 8,
+      "hands": 2,
+      "fingersPerHand": 4,
+      "thumbsPerHand": 1,
+      "outfitGeometryVerified": [
+        "Wrapped bandana",
+        "Gray reinforced hip panel",
+        "Small gray back fitting",
+        "Narrow hooked pick head"
+      ],
+      "bindP45VisiblePixels": [
+        36,
+        28
+      ],
+      "referenceSHA256": "63139e02850221e5a2db2fe484b5b19f4a7f61a8a787736a834cbcfa68926b49",
+      "explicitBoneBindings": 60
+    },
+    {
+      "model": "quartermaster",
+      "parts": 78,
+      "mirroredAnatomyPairs": 17,
+      "mirroredSkeletonJointPairs": 8,
+      "hands": 2,
+      "fingersPerHand": 4,
+      "thumbsPerHand": 1,
+      "outfitGeometryVerified": [
+        "Open green vest front",
+        "Exposed rib",
+        "Visible spine",
+        "Red sash",
+        "Torn red breeches leg",
+        "Turquoise skull band"
+      ],
+      "bindP45VisiblePixels": [
+        38,
+        29
+      ],
+      "referenceSHA256": "ad58ab68c92f96dca765a6653206e11c1a78f24a2e2e80f8e860d1b9e8b0ef74",
+      "explicitBoneBindings": 78
+    }
+  ],
+  "leftRightPlane": "X=0",
+  "nativePixelScale": 1,
+  "symmetry": "Mirrored anatomy in neutral bind pose; handed equipment and source motion may be asymmetric."
+}

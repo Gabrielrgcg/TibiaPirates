@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict';
+import {mkdir,writeFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {createFishingServer} from '../server.mjs';
+import {krakenReviewExpedition} from './preview-kraken-encounter.mjs';
+import {setupKrakenReview} from '../src/development-kraken.mjs';
+import {reviewBrowser} from '../../naval/scripts/review-browser.mjs';
+const output=resolve(process.argv[2]??'build/kraken-carry-review');await mkdir(output,{recursive:true});
+const app=createFishingServer({dataPath:':memory:'}),browser=await reviewBrowser(output,{profileDirectory:process.env.NAVAL_REVIEW_PROFILE}),report=[];
+const handler=app.server.listeners('request')[0];app.server.removeAllListeners('request');
+app.server.on('request',(req,res)=>{if(req.url!=='/__carry')return handler(req,res);res.setHeader('Content-Type','text/html');res.end(`<!doctype html><html><link rel="icon" href="data:,"><style>html,body{margin:0;overflow:hidden}canvas{width:100vw;height:100vh}.dw-perspective{position:fixed;inset:0;pointer-events:none}</style><canvas></canvas><script type="module">import {FishingRenderer} from '/modules/fishing/src/renderer.mjs';import {loadShipModels} from '/modules/naval/src/renderer.mjs';import {loadHeroAppearances} from '/modules/naval/src/hero-appearance.mjs';try{const [ships,creatures,painter]=await Promise.all([loadShipModels(),fetch('/modules/fishing/assets/creatures.json').then(r=>r.json()),loadHeroAppearances()]);window.view=new FishingRenderer(document.querySelector('canvas'),ships,creatures,{outfitPainter:painter});await view.water.ready;await view.loadEquipment();await view.enableCameras(message=>{throw Error(message)});view.configurePresentation({quality:'low',adaptive:false});window.ready=true;}catch(error){window.failure=error.stack;}</script></html>`);});
+try{
+ const address=await app.listen(0,'127.0.0.1');await browser.navigate(`http://127.0.0.1:${address.port}/__carry`);await browser.wait(()=>browser.evaluate('Boolean(window.ready||window.failure)'));assert.equal(await browser.evaluate('window.failure'),undefined);
+ for(const mode of ['opening','linked']){
+  const world=krakenReviewExpedition(),actor=world.join('review');world.start();setupKrakenReview(world,mode);setupKrakenReview(world,'grabs');const before=world.snapshot();for(let i=0;i<3;i++){world.time+=1/30;world.stepEncounters(1/30);}const after=world.snapshot(),authority=JSON.stringify(after);
+  await browser.evaluate(`window.packet=${JSON.stringify({before,after,id:actor.id})};window.alpha=0;view.update(packet.after,packet.id,performance.now());view.snapshots.sample=()=>({state:packet.after,before:packet.before,alpha,time:packet.before.time+(packet.after.time-packet.before.time)*alpha});`);
+  await browser.evaluate('window.draw=async()=>{await new Promise(requestAnimationFrame);view.frame(performance.now(),1/60)};');for(let i=0;i<45;i++)await browser.evaluate('draw()');
+  const samples=[];for(let i=0;i<12;i++)samples.push(await browser.evaluate(`(async()=>{alpha=${(i+1)/13};await draw();const actor=view.viewState.crew.find(a=>a.id===packet.id),ship=view.viewShips.find(s=>s.team===actor.team),arm=view.viewArms.find(a=>a.target?.actorId===actor.id),render=view.tentaclePose(arm,{smooth:true}),point=view.crewPosition(actor,ship,alpha),camera=view.perspective.camera.position;return{alpha,point,revision:render.pose.revision,camera:{x:camera.x,y:camera.y,z:camera.z},mode:view.cameraPose.mode};})()`));
+  assert.equal(new Set(samples.map(s=>s.revision)).size,samples.length);assert.ok(samples.every(s=>s.mode==='third'));
+  const steps=samples.slice(1).map((s,i)=>Math.hypot(...['x','y','z'].map(k=>s.point[k]-samples[i].point[k])));assert.ok(steps.every(s=>s>.0001&&s<.5),JSON.stringify(steps));const cameraSteps=samples.slice(1).map((s,i)=>Math.hypot(...['x','y','z'].map(k=>s.camera[k]-samples[i].camera[k])));assert.ok(cameraSteps.every(s=>s>.0001&&s<.5),JSON.stringify(cameraSteps));assert.equal(JSON.stringify(world.snapshot()),authority);
+  await browser.screenshot(mode+'-smooth-carry');report.push({mode,renderSamples:samples.length,uniqueArmPoses:new Set(samples.map(s=>s.revision)).size,maxBodyStep:Math.max(...steps),minBodyStep:Math.min(...steps),maxCameraStep:Math.max(...cameraSteps),minCameraStep:Math.min(...cameraSteps),samples});
+ }
+ const errors=browser.events.filter(e=>e.method==='Runtime.exceptionThrown').map(e=>e.params.exceptionDetails);assert.deepEqual(errors,[]);report.push({errors});await browser.evaluate('view.dispose()');console.log(JSON.stringify(report.map(({samples,...r})=>r),null,2));
+}catch(error){report.push({failure:error.stack,ui:await browser.evaluate('document.body.textContent.slice(-500)').catch(()=>null),pageErrors:browser.events.filter(e=>e.method==='Runtime.exceptionThrown').map(e=>e.params.exceptionDetails)});await browser.screenshot('failure').catch(()=>{});throw error;}
+finally{await writeFile(resolve(output,'report.json'),JSON.stringify(report,null,2));await browser.close();await app.close();}

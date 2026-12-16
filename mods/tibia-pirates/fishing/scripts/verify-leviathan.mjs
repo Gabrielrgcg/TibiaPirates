@@ -1,0 +1,24 @@
+import assert from 'node:assert/strict';import {mkdir,writeFile} from 'node:fs/promises';import {resolve} from 'node:path';import {pathToFileURL} from 'node:url';
+import {createFishingServer} from '../server.mjs';import {leviathanReviewExpedition} from './preview-leviathan.mjs';
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE?pathToFileURL(process.env.PLAYWRIGHT_MODULE).href:'playwright'),output=resolve(process.argv[2]??'build/kraken-rig/leviathan');await mkdir(output,{recursive:true});
+const app=createFishingServer({development:true,expeditionFactory:leviathanReviewExpedition}),address=await app.listen(0),browser=await chromium.launch({channel:process.env.BROWSER_CHANNEL??'chrome',headless:true});
+const summary=values=>{const a=values.sort((a,b)=>a-b);return Object.fromEntries([['p50',.5],['p95',.95],['p99',.99]].map(([k,p])=>[k,a[Math.min(a.length-1,Math.floor(a.length*p))]??null]));};
+try{
+ const page=await browser.newPage({viewport:{width:1500,height:1000}}),errors=[],stages=[];page.on('pageerror',e=>errors.push(e.message));page.on('console',m=>{if(m.type()==='error')errors.push(m.text());});
+ await page.goto(`http://127.0.0.1:${address.port}/?encounter-review=1`);await page.getByRole('button',{name:'Ready to sail',exact:true}).click();await page.getByRole('button',{name:'Cast off →',exact:true}).click();
+ await page.evaluate(async()=>{const prototype=(await import('/modules/fishing/src/renderer.mjs')).FishingRenderer.prototype,frame=prototype.frame;globalThis.__leviathanStats={cpu:[],intervals:[],raster:[],last:null};prototype.frame=function(now,...args){globalThis.__leviathanRenderer=this;const s=globalThis.__leviathanStats,start=performance.now();if(s.last!==null)s.intervals.push(now-s.last);s.last=now;this.painter.onRaster=ms=>s.raster.push(ms);const result=frame.call(this,now,...args);s.cpu.push(performance.now()-start);return result;};});
+ const world=[...app.rooms.values()][0].match,c=world.creatures[0],ship=world.ships[0];let warned=false,airborne=false,headFirst=false;const end=Date.now()+26000;
+ while(Date.now()<end&&ship.hp===ship.maxHp){await page.waitForTimeout(100);warned ||=c.breach?.phase==='warning';airborne ||=c.z>5;headFirst ||=c.breach?.phase==='leaping'&&c.vz< -5&&c.bodyPath.some(p=>p.z>c.z+1);}
+ assert.ok(warned&&airborne&&headFirst,'ordinary voyage must breach and descend');assert.ok(ship.hp<ship.maxHp,'impact must damage ship');assert.ok(world.crew.some(a=>a.hp<100));
+ for(const [button,name]of [['Reset Leviathan','swimming'],['Deep dive','diving'],['Impact warning','warning'],['Airborne','airborne'],['Head-first descent','landing'],['Impact','impact']]){
+  await page.getByRole('button',{name:button,exact:true}).click();
+  let ready=false;const until=Date.now()+10000;while(Date.now()<until){await page.waitForTimeout(80);ready=await page.evaluate(epoch=>{const r=globalThis.__leviathanRenderer,c=r?.viewCreatures.find(c=>c.serpentine),key=c&&r.waterBodies.latest.get('creature:'+c.id),frame=r?.waterBodies.frames.get(key);return frame&&key.includes(':revision:'+c.id+':'+epoch+':')&&frame.pixels.some((n,i)=>i%4===3&&n>0);},c.pathEpoch);if(ready)break;}assert.ok(ready,'real skin must be ready for '+name);
+  if(['airborne','landing'].includes(name))assert.equal(await page.evaluate(()=>{const r=globalThis.__leviathanRenderer;return r.waterBodies.hasAbove([...r.waterInstances.values()][0]);}),true);
+  await page.waitForTimeout(200);await page.screenshot({path:resolve(output,name+'.jpg'),type:'jpeg',quality:85});
+  stages.push({name,time:world.time,z:c.z,vz:c.vz,phase:c.breach?.phase,hull:ship.hp,bodyPoints:c.bodyPath.length,history:world.leviathans.get(c.id).trail.length});
+ }
+ const gpu=await page.evaluate(()=>globalThis.__leviathanRenderer.waterBodies.stats());assert.ok(gpu.active===1&&gpu.frames>0,'real water material must contain the visible skin');assert.ok(gpu.textureBytes<=32*2**20&&gpu.atlasBytes<=16*2**20);
+ await page.evaluate(()=>globalThis.__leviathanRenderer.waterBodies.gpu?.gl.getExtension('WEBGL_lose_context')?.loseContext());await page.waitForTimeout(500);await page.screenshot({path:resolve(output,'fallback.jpg'),type:'jpeg',quality:85});assert.equal(await page.evaluate(()=>globalThis.__leviathanRenderer.waterBodies.stats().gpu),false);
+ const stats=await page.evaluate(()=>globalThis.__leviathanStats),results={passed:true,errors,normal:{warned,airborne,headFirst},stages,gpu,cpuMs:summary(stats.cpu.slice(30)),displayIntervalsMs:summary(stats.intervals.slice(30)),rasterMs:summary(stats.raster.slice(10)),samples:{frames:stats.cpu.length,rasters:stats.raster.length}};
+ await writeFile(resolve(output,'browser-results.json'),JSON.stringify(results,null,2)+'\n');console.log(JSON.stringify(results,null,2));assert.deepEqual(errors,[]);
+}finally{await browser.close();await app.close();}

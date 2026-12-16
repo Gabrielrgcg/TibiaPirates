@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Last Broadside — Ship Wars</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./sinking.css"></head>
+<body><canvas id="ocean" aria-label="Interactive ship sinking preview"></canvas>
+<header><a href="/">TIBIAWEB <span>SHIP WARS</span></a><p>THE LAST BROADSIDE</p></header>
+<main><small>THE SEA TAKES EVERYTHING</small><h1>One last hit.</h1><p>The breach pulls her under. The opposite side rises.<br>Every timber, sail and cannon follows her down.</p>
+<label>VESSEL<select id="ship"><option value="caravel">Caravel</option><option value="wooden-boat">Wooden Boat</option><option value="galleon">Galleon</option></select></label>
+<label>FATAL IMPACT<select id="impact"><option value="bow-port">Port bow</option><option value="bow-starboard">Starboard bow</option><option value="stern-port">Port stern</option><option value="stern-starboard">Starboard stern</option><option value="port">Port broadside</option><option value="starboard">Starboard broadside</option></select></label>
+<button id="strike">FIRE THE FINAL SHOT <span>↗</span></button>
+<div class="transport"><button id="pause">PAUSE</button><button id="reset">RESET SHIP</button></div>
+<label class="timeline">DESCENT <output id="time">0.0 s</output><input id="scrub" type="range" min="0" max="9" step=".01" value="0" aria-label="Sinking timeline"></label>
+<p id="status" role="status">Choose the impact point, then fire.</p><p class="hint">Drag the ocean to rotate the ship. Scroll to zoom.</p></main>
+<footer><span>FULL MODEL · DIRECTIONAL FLOODING · SEABED CONTACT</span><a href="/">RETURN TO SHIP WARS ↗</a></footer>
+<script type="module" src="./sinking.mjs"></script></body></html>

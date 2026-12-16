@@ -1,0 +1,19 @@
+import http from 'node:http';
+import {LAND_VERTICAL_LAYOUT} from '../src/land-surfaces.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import {mkdtemp,writeFile,rm} from 'node:fs/promises';import {join} from 'node:path';import {tmpdir} from 'node:os';import {loadMainland} from '../mainland.mjs';import {coastProfile} from './helpers/mainland.mjs';
+import {readFileSync} from 'node:fs';
+test('standalone package includes shared modules and the local mainland loader',()=>{
+ for(const file of ['profile.mjs','naval/mainland.mjs','fishing/server.mjs','local/authority.mjs','data/world-placements.json'])assert.ok(readFileSync(new URL('../../'+file,import.meta.url)).length>0);
+});
+test('mainland loading is opt-in, validates prefixes and refuses missing private exports',()=>{
+ assert.equal(loadMainland({directory:'missing-map',enabled:false}),null);assert.throws(()=>loadMainland({directory:'missing-map',enabled:true}),/Mainland map unavailable/);assert.throws(()=>loadMainland({enabled:true,publicPrefix:'https://example.com'}),/prefix/);
+});
+test('hosted mainland profiles resolve scenery through the owning service route',async()=>{
+ const directory=await mkdtemp(join(tmpdir(),'mainland-config-'));try{
+  const manifest={version:2,chunkSize:256,pixelsPerTile:32,tileSize:1,worldHeight:512,origin:{x:64,y:448},floors:[0,7],commandBytes:6,sectors:[[0,6]],chunks:[[0,0,0,0,1]],atlas:{filename:'atlas.png',width:1024,height:32,sprites:1,revision:'a'.repeat(64)},water:{filename:'water.png',width:32,height:32},overview:{filename:'overview.png',x:0,y:0,width:256,height:256,stride:32}};
+  const revision='b'.repeat(64),sector=JSON.stringify({surfaces:[],solids:[],doors:[]});await writeFile(join(directory,'land-index.json'),JSON.stringify({version:1,vertical:LAND_VERTICAL_LAYOUT,revision,size:32,width:600,height:500,chunks:[[0,0,0,sector.length]]}));await writeFile(join(directory,'land-sectors.bin'),sector);
+  await writeFile(join(directory,'profile.json'),JSON.stringify({...coastProfile,land:{url:'/coastal-native/mainland/land-index.json',revision,layout:LAND_VERTICAL_LAYOUT.version},raster:{url:'/coastal-native/mainland/manifest.json',stream:true}}));await writeFile(join(directory,'manifest.json'),JSON.stringify(manifest));for(const f of ['atlas.png','water.png','overview.png','sectors.bin'])await writeFile(join(directory,f),Buffer.alloc(f==='sectors.bin'?6:1));
+  for(const publicPrefix of ['','/pirates','/fishing']){const map=loadMainland({enabled:true,directory,publicPrefix});assert.equal(map.profile.raster.url,publicPrefix+'/coastal-native/mainland/manifest.json');assert.equal(Object.isFrozen(map.profile),true);assert.equal(typeof map.serve,'function');assert.equal(map.profile.land.surfaceModels,1);}
+  const map=loadMainland({enabled:true,directory}),server=http.createServer((req,res)=>void map.serve(req,res));await new Promise(ok=>server.listen(0,'127.0.0.1',ok));try{const base='http://127.0.0.1:'+server.address().port+'/coastal-native/mainland/land-sector.json?key=0%3A0&v=';const r=await fetch(base+revision+'&models='+map.profile.land.surfaceRevision);assert.equal(r.status,200);const data=await r.json();assert.equal(data.revision,revision);assert.equal(data.surfaceRevision,map.profile.land.surfaceRevision);assert.equal((await fetch(base+revision+'&models='+'d'.repeat(64))).status,409);assert.deepEqual(data.data.surfaceItems,[]);assert.equal((await fetch(base+'c'.repeat(64)+'&models='+map.profile.land.surfaceRevision)).status,404);assert.equal((await fetch(base+revision+'&models='+map.profile.land.surfaceRevision,{headers:{Origin:'https://example.com'}})).status,403);assert.equal((await fetch(base+revision+'&models='+map.profile.land.surfaceRevision,{method:'POST'})).status,405);}finally{server.closeAllConnections();await new Promise(ok=>server.close(ok));}
+ }finally{await rm(directory,{recursive:true,force:true});}
+});

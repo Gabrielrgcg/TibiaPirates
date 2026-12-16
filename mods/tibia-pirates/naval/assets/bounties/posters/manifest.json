@@ -1,0 +1,137 @@
+{
+  "recipe": "Live bountyPoster DOM + generated parchment + unchanged source concept sheets; Chromium Page.captureScreenshot WebP quality 96, 1536 x 2048. Runtime uses live text for other difficulties.",
+  "entries": [
+    {
+      "id": "nix",
+      "width": 1536,
+      "height": 2048,
+      "quote": {
+        "version": 1,
+        "actId": "nix",
+        "difficulty": "standard",
+        "hullHp": 450,
+        "crewHp": 180,
+        "reloadRate": 1,
+        "risk": 363,
+        "gold": 4400,
+        "breakdown": {
+          "hull": 36,
+          "crew": 81,
+          "gunPressure": 126,
+          "coordination": 75,
+          "sea": 45
+        }
+      }
+    },
+    {
+      "id": "sile",
+      "width": 1536,
+      "height": 2048,
+      "quote": {
+        "version": 1,
+        "actId": "sile",
+        "difficulty": "standard",
+        "hullHp": 700,
+        "crewHp": 260,
+        "reloadRate": 1,
+        "risk": 478,
+        "gold": 5750,
+        "breakdown": {
+          "hull": 56,
+          "crew": 117,
+          "gunPressure": 140,
+          "coordination": 75,
+          "sea": 90
+        }
+      }
+    },
+    {
+      "id": "rask",
+      "width": 1536,
+      "height": 2048,
+      "quote": {
+        "version": 1,
+        "actId": "rask",
+        "difficulty": "standard",
+        "hullHp": 1000,
+        "crewHp": 440,
+        "reloadRate": 1,
+        "risk": 656,
+        "gold": 7900,
+        "breakdown": {
+          "hull": 80,
+          "crew": 198,
+          "gunPressure": 168,
+          "coordination": 75,
+          "sea": 135
+        }
+      }
+    },
+    {
+      "id": "brakka",
+      "width": 1536,
+      "height": 2048,
+      "quote": {
+        "version": 1,
+        "actId": "brakka",
+        "difficulty": "standard",
+        "hullHp": 1550,
+        "crewHp": 620,
+        "reloadRate": 1,
+        "risk": 840,
+        "gold": 10100,
+        "breakdown": {
+          "hull": 124,
+          "crew": 279,
+          "gunPressure": 182,
+          "coordination": 75,
+          "sea": 180
+        }
+      }
+    },
+    {
+      "id": "captain-veyr",
+      "width": 1536,
+      "height": 2048,
+      "quote": {
+        "version": 1,
+        "actId": "captain-veyr",
+        "difficulty": "standard",
+        "hullHp": 1900,
+        "crewHp": 700,
+        "reloadRate": 1,
+        "risk": 977,
+        "gold": 11750,
+        "breakdown": {
+          "hull": 152,
+          "crew": 315,
+          "gunPressure": 210,
+          "coordination": 75,
+          "sea": 225
+        }
+      }
+    },
+    {
+      "id": "ghost-crew",
+      "width": 1536,
+      "height": 2048,
+      "quote": {
+        "version": 1,
+        "actId": "ghost-crew",
+        "difficulty": "standard",
+        "hullHp": 4800,
+        "crewHp": 2200,
+        "reloadRate": 1,
+        "risk": 2624,
+        "gold": 31500,
+        "breakdown": {
+          "hull": 384,
+          "crew": 990,
+          "gunPressure": 560,
+          "coordination": 375,
+          "sea": 315
+        }
+      }
+    }
+  ]
+}

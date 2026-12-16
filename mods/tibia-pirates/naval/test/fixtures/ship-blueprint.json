@@ -1,0 +1,746 @@
+{
+  "blueprint": {
+    "version": 2,
+    "classId": "custom",
+    "structures": [
+      {
+        "kind": "deck",
+        "x": -4,
+        "y": -3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -4,
+        "y": -3.5,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -4.5,
+        "y": -3,
+        "z": 0,
+        "rotation": 270
+      },
+      {
+        "kind": "deck",
+        "x": -4,
+        "y": -2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -4.5,
+        "y": -2,
+        "z": 0,
+        "rotation": 270
+      },
+      {
+        "kind": "deck",
+        "x": -4,
+        "y": -1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -4.5,
+        "y": -1,
+        "z": 0,
+        "rotation": 270
+      },
+      {
+        "kind": "deck",
+        "x": -4,
+        "y": 0,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -4.5,
+        "y": 0,
+        "z": 0,
+        "rotation": 270
+      },
+      {
+        "kind": "deck",
+        "x": -4,
+        "y": 1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -4.5,
+        "y": 1,
+        "z": 0,
+        "rotation": 270
+      },
+      {
+        "kind": "deck",
+        "x": -4,
+        "y": 2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -4.5,
+        "y": 2,
+        "z": 0,
+        "rotation": 270
+      },
+      {
+        "kind": "deck",
+        "x": -4,
+        "y": 3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -4,
+        "y": 3.5,
+        "z": 0,
+        "rotation": 180
+      },
+      {
+        "kind": "caravel-side",
+        "x": -4.5,
+        "y": 3,
+        "z": 0,
+        "rotation": 270
+      },
+      {
+        "kind": "deck",
+        "x": -3,
+        "y": -3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -3,
+        "y": -3.5,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -3,
+        "y": -2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -3,
+        "y": -1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -3,
+        "y": 0,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -3,
+        "y": 1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -3,
+        "y": 2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -3,
+        "y": 3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -3,
+        "y": 3.5,
+        "z": 0,
+        "rotation": 180
+      },
+      {
+        "kind": "deck",
+        "x": -2,
+        "y": -3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -2,
+        "y": -3.5,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -2,
+        "y": -2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -2,
+        "y": -1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -2,
+        "y": 0,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -2,
+        "y": 1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -2,
+        "y": 2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -2,
+        "y": 3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -2,
+        "y": 3.5,
+        "z": 0,
+        "rotation": 180
+      },
+      {
+        "kind": "deck",
+        "x": -1,
+        "y": -3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -1,
+        "y": -3.5,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -1,
+        "y": -2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -1,
+        "y": -1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -1,
+        "y": 0,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -1,
+        "y": 1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -1,
+        "y": 2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": -1,
+        "y": 3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": -1,
+        "y": 3.5,
+        "z": 0,
+        "rotation": 180
+      },
+      {
+        "kind": "deck",
+        "x": 0,
+        "y": -3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 0,
+        "y": -3.5,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 0,
+        "y": -2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 0,
+        "y": -1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 0,
+        "y": 0,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 0,
+        "y": 1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 0,
+        "y": 2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 0,
+        "y": 3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 0,
+        "y": 3.5,
+        "z": 0,
+        "rotation": 180
+      },
+      {
+        "kind": "deck",
+        "x": 1,
+        "y": -3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 1,
+        "y": -3.5,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 1,
+        "y": -2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 1,
+        "y": -1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 1,
+        "y": 0,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 1,
+        "y": 1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 1,
+        "y": 2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 1,
+        "y": 3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 1,
+        "y": 3.5,
+        "z": 0,
+        "rotation": 180
+      },
+      {
+        "kind": "deck",
+        "x": 2,
+        "y": -3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 2,
+        "y": -3.5,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 2,
+        "y": -2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 2,
+        "y": -1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 2,
+        "y": 0,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 2,
+        "y": 1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 2,
+        "y": 2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 2,
+        "y": 3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 2,
+        "y": 3.5,
+        "z": 0,
+        "rotation": 180
+      },
+      {
+        "kind": "deck",
+        "x": 3,
+        "y": -3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 3,
+        "y": -3.5,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 3,
+        "y": -2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 3,
+        "y": -1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 3,
+        "y": 0,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 3,
+        "y": 1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 3,
+        "y": 2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "deck",
+        "x": 3,
+        "y": 3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 3,
+        "y": 3.5,
+        "z": 0,
+        "rotation": 180
+      },
+      {
+        "kind": "deck",
+        "x": 4,
+        "y": -3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 4,
+        "y": -3.5,
+        "z": 0,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 4.5,
+        "y": -3,
+        "z": 0,
+        "rotation": 90
+      },
+      {
+        "kind": "deck",
+        "x": 4,
+        "y": -2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 4.5,
+        "y": -2,
+        "z": 0,
+        "rotation": 90
+      },
+      {
+        "kind": "deck",
+        "x": 4,
+        "y": -1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 4.5,
+        "y": -1,
+        "z": 0,
+        "rotation": 90
+      },
+      {
+        "kind": "deck",
+        "x": 4,
+        "y": 0,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 4.5,
+        "y": 0,
+        "z": 0,
+        "rotation": 90
+      },
+      {
+        "kind": "deck",
+        "x": 4,
+        "y": 1,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 4.5,
+        "y": 1,
+        "z": 0,
+        "rotation": 90
+      },
+      {
+        "kind": "deck",
+        "x": 4,
+        "y": 2,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 4.5,
+        "y": 2,
+        "z": 0,
+        "rotation": 90
+      },
+      {
+        "kind": "deck",
+        "x": 4,
+        "y": 3,
+        "z": 0.85,
+        "rotation": 0
+      },
+      {
+        "kind": "caravel-side",
+        "x": 4.5,
+        "y": 3,
+        "z": 0,
+        "rotation": 90
+      },
+      {
+        "kind": "caravel-side",
+        "x": 4,
+        "y": 3.5,
+        "z": 0,
+        "rotation": 180
+      }
+    ],
+    "fittings": [
+      {
+        "id": "helm",
+        "model": "boat-steering-wheel",
+        "x": -3,
+        "y": 0,
+        "rotation": 0
+      },
+      {
+        "id": "rudder",
+        "model": "rudder",
+        "x": -5,
+        "y": 0,
+        "rotation": 0
+      },
+      {
+        "id": "rigging",
+        "model": "lateen-tall",
+        "x": 1,
+        "y": 0,
+        "rotation": 0
+      },
+      {
+        "id": "repair",
+        "model": "repair-chest",
+        "x": -3,
+        "y": 2,
+        "rotation": 0
+      },
+      {
+        "id": "anchor-port",
+        "model": "anchor-rope",
+        "x": -3,
+        "y": -3,
+        "rotation": 0
+      },
+      {
+        "id": "port-0",
+        "model": "cannon-small",
+        "x": 0,
+        "y": -3,
+        "rotation": 0
+      },
+      {
+        "id": "starboard-0",
+        "model": "cannon-small",
+        "x": 0,
+        "y": 3,
+        "rotation": 0
+      }
+    ]
+  },
+  "spawns": [
+    {
+      "x": -4,
+      "y": -3
+    },
+    {
+      "x": -3.5,
+      "y": -3
+    },
+    {
+      "x": -4,
+      "y": -2.5
+    },
+    {
+      "x": -3.5,
+      "y": -2.5
+    },
+    {
+      "x": -4,
+      "y": -2
+    }
+  ]
+}

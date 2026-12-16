@@ -1,0 +1,93 @@
+{
+  "pack": "TibiaPirates solo gameplay",
+  "status": "complete",
+  "generationMode": "built-in image_gen",
+  "selectedAssets": 36,
+  "counts": {
+    "brand": 1,
+    "portraits": 5,
+    "warnings": 8,
+    "repairs": 8,
+    "introduction": 3,
+    "tutorial": 11
+  },
+  "exports": {
+    "dimensions": "pass",
+    "transparentPngs": 22,
+    "alpha": "pass: transparent and opaque pixels, clear corners",
+    "distinctImageHashes": 36,
+    "totalImageBytes": 12247504,
+    "scaling": "nearest-neighbor; transparent padding; centered 16:9 fit for opaque scenes",
+    "sources": "original source PNGs untouched"
+  },
+  "gallery": {
+    "linksChecked": 76,
+    "missingLinks": 0,
+    "promptManifestReceiptIds": "36 matching IDs",
+    "tutorialCopySteps": 11,
+    "sketchReferenceSha256": "verified"
+  },
+  "visualReview": {
+    "contactSheet": "reviewed, all 36 visible without clipping",
+    "icons": "reviewed at 96, 48 and 32 pixels; leakage, dry damage and repair cues distinct",
+    "logo": "TibiaPirates text, crow's-nest T, sail P and continuous hull reviewed",
+    "portraits": "five differentiated original costume identities; consistent bust framing and lighting",
+    "scenes": "overhead reference and stable stern-left/bow-right ship layout reviewed",
+    "refinements": [
+      "Replaced low-camera departure draft",
+      "Corrected stern/wheel and bow/launcher positions",
+      "Removed mopping/bucket implication from chest-repair lesson"
+    ]
+  },
+  "repositoryChecks": {
+    "command": "bash scripts/test-all",
+    "exitCode": 0,
+    "passedSuites": {
+      "root": {
+        "passed": 747,
+        "skipped": 2,
+        "seconds": 89
+      },
+      "bot": {
+        "passed": 237,
+        "seconds": 22
+      },
+      "otbm": {
+        "passed": 192,
+        "skipped": 2,
+        "seconds": 12
+      },
+      "lobby": {
+        "passed": 646,
+        "seconds": 55
+      },
+      "account": {
+        "passed": 82,
+        "seconds": 12
+      },
+      "tactics": {
+        "passed": 225,
+        "seconds": 97
+      }
+    },
+    "skippedSuites": {
+      "maps": "Master map not available",
+      "bridge": "Docker engine not reachable",
+      "lua": "Docker engine not reachable",
+      "client-lua": "Docker engine not reachable",
+      "client-cpp": "Docker engine not reachable"
+    }
+  },
+  "leakGuard": {
+    "trackedRepository": {
+      "result": "pass",
+      "files": 2690,
+      "command": "node tools/leak-guard/cli.mjs --all"
+    },
+    "newPack": {
+      "result": "pass",
+      "method": "Recursively inspect every pack file with tools/leak-guard/lib.mjs inspectFile; rerun after saving this record"
+    }
+  },
+  "scope": "Asset pack, gallery, prompts, tutorial copy and export recipe. Runtime integration remains a separate task."
+}

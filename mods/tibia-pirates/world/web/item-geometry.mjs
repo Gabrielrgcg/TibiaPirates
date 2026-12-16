@@ -1,0 +1,11 @@
+/** Per-world overlay; the original collision chunks and other games remain immutable. */
+export class ItemGeometry{
+ constructor(base,{limit=4096}={}){this.limit=limit;this.base=base;this.bound=new Map();this.state={revision:0,suppressed:[],solids:[]};this.sectors=new Map();this.suppressed=new Set();const query=(...args)=>this.query(...args);
+  this.geometry=new Proxy(base,{get:(target,key)=>{if(key==='query')return query;if(key==='itemCollisionState')return this.state;if(key==='placementEpoch')return String(base.placementEpoch??0)+':items:'+this.state.revision;const value=Reflect.get(target,key,target);if(typeof value!=='function')return value;let cached=this.bound.get(key);if(cached?.value!==value){cached={value,bound:value.bind(target)};this.bound.set(key,cached);}return cached.bound;}});
+ }
+ apply(state){
+  if(!state||!Number.isSafeInteger(state.revision)||state.revision<0||!Array.isArray(state.suppressed)||state.suppressed.length>this.limit*2||state.suppressed.some(s=>typeof s!=='string'||s.length>200)||!Array.isArray(state.solids)||state.solids.length>this.limit||state.solids.some(r=>!Array.isArray(r)||r.length!==8||!r.slice(0,7).every(Number.isFinite)||r[2]<=0||r[3]<=0||r[5]<=r[4]||r[6]!==0||typeof r[7]!=='string'))throw Error('Invalid item collision overlay.');
+  if(this.state===state)return;this.state=state;this.suppressed=new Set(state.suppressed);this.sectors.clear();for(const r of state.solids)for(let x=Math.floor(r[0]/32);x<=Math.floor((r[0]+r[2])/32);x++)for(let y=Math.floor(r[1]/32);y<=Math.floor((r[1]+r[3])/32);y++){const key=x+':'+y;if(!this.sectors.has(key))this.sectors.set(key,[]);this.sectors.get(key).push(r);}
+ }
+ query(left,bottom,right,top,minZ=-Infinity,maxZ=Infinity,viewFloor,bankFootprint){const data=this.base.query(left,bottom,right,top,minZ,maxZ,viewFloor,bankFootprint);if(!this.suppressed.size&&!this.state.solids.length)return data;data.solids=data.solids.filter(r=>!this.suppressed.has(r[7]));const found=new Set();for(let x=Math.floor(left/32);x<=Math.floor(right/32);x++)for(let y=Math.floor(bottom/32);y<=Math.floor(top/32);y++)for(const r of this.sectors.get(x+':'+y)??[])found.add(r);for(const r of found)if(r[0]<=right&&r[0]+r[2]>=left&&r[1]<=top&&r[1]+r[3]>=bottom&&r[4]<=maxZ&&r[5]>=minZ)data.solids.push(r);return data;}
+}

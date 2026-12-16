@@ -1,0 +1,104 @@
+{
+  "tool": "Installed LigAse Model Editor / Surface Creator",
+  "source": "../../src/iceberg-models.mjs",
+  "brief": "Five original iceberg shapes, two flat plates and a horizontal ice-path slab. Actual union-volume calibration exposes approximately 10% at rest; native P45 projection, editable solids, no external assets or generation API.",
+  "surfaceSha256": "491d9bb52ff95dc92b590943d533983bea35b5c4bf28ffa7b7f27d56956ed376",
+  "files": {
+    "iceberg-1-model.json": {
+      "bytes": 2673,
+      "sha256": "f6eda9ec9f07f83e5e8d83fb2bd673b5bc00a1d47bcc3c73454540e5329d9a0d"
+    },
+    "iceberg-1.png": {
+      "bytes": 3256,
+      "sha256": "2c04d345d349a3b6fd406d7e0c068ad173afe1d4553c53978e8488d3d372eda2"
+    },
+    "iceberg-1.aseprite": {
+      "bytes": 3058,
+      "sha256": "7680d33fadf20d2282bf83646b32d354d9cc45320b2fb456ffcc813329097ec0"
+    },
+    "iceberg-2-model.json": {
+      "bytes": 2663,
+      "sha256": "7fca9580a39dce9bcf68c5e908a746539e4976fda9dc41f3a72bcb4fa2f47ed5"
+    },
+    "iceberg-2.png": {
+      "bytes": 3113,
+      "sha256": "e98f0931375dfd59856aa852166f729c9059ce7a202f34d2ba99870b817118c8"
+    },
+    "iceberg-2.aseprite": {
+      "bytes": 2950,
+      "sha256": "82220a104c9e4dfd95d1e39b4ca88bad97bb85bd78482c23b6a2497d0d73af12"
+    },
+    "iceberg-3-model.json": {
+      "bytes": 3452,
+      "sha256": "8e9c84c39ee731458bb0daa6fa2fdf768167ab0c2d42f9b8f25969b7005b0828"
+    },
+    "iceberg-3.png": {
+      "bytes": 3177,
+      "sha256": "719556c2a22539f29e8a5e348ee2a4efbd382d85a6a42046528f80c1c74c6560"
+    },
+    "iceberg-3.aseprite": {
+      "bytes": 3064,
+      "sha256": "117f6df1e8e23c95bc093a71bb9bf4c37001feac756d3d81e9799aff24d0f8c9"
+    },
+    "iceberg-4-model.json": {
+      "bytes": 2676,
+      "sha256": "051d03b791b170905371305f55090780ccfb0fb359e3ddc6519381f756af417c"
+    },
+    "iceberg-4.png": {
+      "bytes": 3127,
+      "sha256": "db3f1c1a02252ab8a7c13e21996fad80eb59cd9eb4305d0342586f8047efa526"
+    },
+    "iceberg-4.aseprite": {
+      "bytes": 2966,
+      "sha256": "23d17d67e4d49cf24cec3d59dba90653e9d1819e897d5b10e0be50b69217bfae"
+    },
+    "iceberg-5-model.json": {
+      "bytes": 3490,
+      "sha256": "0a574f40cf19574fa6635d45b3f91b1504c0e857953ad3bae2bafed7634f40e6"
+    },
+    "iceberg-5.png": {
+      "bytes": 3430,
+      "sha256": "ecbf84be0a775fd5ae47d71f4f80665606f5e89731061bb6470531602ad0d9ad"
+    },
+    "iceberg-5.aseprite": {
+      "bytes": 3096,
+      "sha256": "03c9146c09f27e706bdd3da7f55b38a1416033d863032390d09e9e7d6429f83c"
+    },
+    "ice-plate-1-model.json": {
+      "bytes": 1335,
+      "sha256": "d89548a9a9149b58cd38adeeefa14cbfa0b038463c22e935b6cf9a0c4f3edd43"
+    },
+    "ice-plate-1.png": {
+      "bytes": 755,
+      "sha256": "823b1cb9c565327a78cb03bc4183c37732c5631b28f2a180814cb5f2d3016fd3"
+    },
+    "ice-plate-1.aseprite": {
+      "bytes": 1665,
+      "sha256": "7fd3dbba3ea0b4e2895c24e777767b26cd9fb20b90fd274f37ba2e169c6f3972"
+    },
+    "ice-plate-2-model.json": {
+      "bytes": 2213,
+      "sha256": "5d6ebb0d967f6510157dbf732e07127374168e291a65ebdad32d74c65ace1f5f"
+    },
+    "ice-plate-2.png": {
+      "bytes": 1268,
+      "sha256": "f6bb363b083000b06d7f0d80e969523fb182e3921fba1fe24ab9765ebd510bab"
+    },
+    "ice-plate-2.aseprite": {
+      "bytes": 1934,
+      "sha256": "c2f58746ba0d3eb3ee24b699fc33e220c08f1cd9ac2ac4ed8434a731f216fc13"
+    },
+    "ice-path-1-model.json": {
+      "bytes": 2165,
+      "sha256": "914ea4d50ca90039d13054b1aede78720723205664e46d308026387357d30588"
+    },
+    "ice-path-1.png": {
+      "bytes": 722,
+      "sha256": "8846dfc5c339b0a7a28c9ccea68d8b6bd763d4d049aa833c2d82ab73584596e4"
+    },
+    "ice-path-1.aseprite": {
+      "bytes": 1634,
+      "sha256": "e579536657f5811b77e4e5a4e4065747129ce0462949ae4f0f4ad69e2dfd3fcb"
+    }
+  }
+}

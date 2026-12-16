@@ -1,0 +1,71 @@
+{
+  "language": "en",
+  "steps": [
+    {
+      "id": "tutorial-deck-interaction",
+      "image": "tutorial/tutorial-deck-interaction.webp",
+      "title": "Walk to stations and physically operate them",
+      "text": "Walk with WASD; hold Shift to run. Click a station to approach, or press E nearby to operate. Press E to release."
+    },
+    {
+      "id": "tutorial-helm",
+      "image": "tutorial/tutorial-helm.webp",
+      "title": "Operate the wheel to steer and set throttle",
+      "text": "At the wheel, Up/Down changes throttle and Left/Right steers. E releases; movement leaves the station."
+    },
+    {
+      "id": "tutorial-sails",
+      "image": "tutorial/tutorial-sails.webp",
+      "title": "Deploy, trim and fold sails to work with wind",
+      "text": "At rigging, Up/Down changes sail area and Left/Right trims. Space auto-trims; F folds or restores the sail."
+    },
+    {
+      "id": "tutorial-chart-crew",
+      "image": "tutorial/tutorial-chart-crew.webp",
+      "title": "Set a chart destination and give an AI crew member a job",
+      "text": "Open M to choose a chart destination. G opens crew orders: select a bot, job and target. Sailing needs a destination; repair needs a chest and supplies."
+    },
+    {
+      "id": "tutorial-anchor",
+      "image": "tutorial/tutorial-anchor.webp",
+      "title": "Lower and retrieve a physical anchor using its windlass",
+      "text": "Operate the windlass with E. Space lowers or retrieves; X cuts; R replaces a lost anchor. Retrieval takes time."
+    },
+    {
+      "id": "tutorial-oars",
+      "image": "tutorial/tutorial-oars.webp",
+      "title": "Row from the inboard handle",
+      "text": "Approach the inboard oar handle. Hold Space to row; E releases and WASD walks away."
+    },
+    {
+      "id": "tutorial-harpoon",
+      "image": "tutorial/tutorial-harpoon.webp",
+      "title": "Aim, fire and reload at the launcher",
+      "text": "Operate a launcher, aim with the mouse and click or Space to cast. Reload at the launcher using R or the available reload action."
+    },
+    {
+      "id": "tutorial-line-tension",
+      "image": "tutorial/tutorial-line-tension.webp",
+      "title": "Reel, pay out, hold or cut a strained cable",
+      "text": "Hold Space to reel, C to pay out, and release both to hold length. X cuts. Yellow load starts at 70%, red at 90%; excessive load snaps the cable."
+    },
+    {
+      "id": "tutorial-secure-catch",
+      "image": "tutorial/tutorial-secure-catch.webp",
+      "title": "Secure a tired creature close to the rail and tow a large catch",
+      "text": "Bring a creature to at most 10% stamina, within 3 m of the operating rail, moving below 1.5 m/s. Hold F for 2 seconds at its launcher. Large catches use stern towing lines."
+    },
+    {
+      "id": "tutorial-leaks-repairs",
+      "image": "tutorial/tutorial-leaks-repairs.webp",
+      "title": "Recognize a breach and operate the chest to repair it",
+      "text": "Water entering a breach damages the vessel. Operate the repair chest and hold Space. Supplies repair breaches and damaged parts; restore broken supports before dependent fittings."
+    },
+    {
+      "id": "tutorial-voyage-results",
+      "image": "tutorial/tutorial-voyage-results.webp",
+      "title": "Retain secured catches and avoid losing the voyage by sinking",
+      "text": "Only secured cargo and surviving tows count when the ten-minute voyage ends. Sinking ends the voyage immediately and loses this voyage's catch."
+    }
+  ]
+}

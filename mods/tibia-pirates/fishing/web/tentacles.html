@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kraken Tentacle Studio · Deepwater</title><link rel="icon" href="data:,"><link rel="stylesheet" href="tentacles.css"></head>
+<body>
+<header><a class="brand" href="/">DEEPWATER <span>/ ART WORKSHOP</span></a><span class="badge">SURFACE CREATOR · TIBIA P45</span></header>
+<main>
+<section class="intro"><div><p class="eyebrow">BEFORE THE BEAST</p><h1>A warning from the deep.</h1><p>Three articulated tentacles. One restless sea.</p></div><div class="palette"><i></i><span>Original Kraken palette<br><b>#633e77</b> muscle · <b>#cc8294</b> suckers</span></div></section>
+<div class="workbench">
+<section class="stage-panel" aria-label="Tentacle animation preview">
+<div class="stage-toolbar"><div class="modes" aria-label="Animation"><button data-mode="idle" aria-pressed="true">Idle rattle</button><button data-mode="attack" aria-pressed="false">Snap attack</button><button data-mode="entrance" aria-pressed="false">Tentacles → Kraken</button></div><span id="phase" aria-live="polite">Loading models…</span></div>
+<div class="sea"><canvas id="stage" width="1100" height="600" aria-label="Rotatable purple tentacles above the water. Click to aim a strike." tabindex="0"></canvas><div class="sea-caption"><span>CLICK THE WATER TO AIM</span><span id="heading-label">Facing east · 0°</span></div></div>
+<div class="transport"><button id="play" aria-label="Pause animation">Ⅱ</button><input id="timeline" aria-label="Animation time" type="range" min="0" max="2.4" step="0.01" value="0"><output id="time">0.00 s</output><button id="restart" aria-label="Restart animation">↺</button></div>
+<div class="model-tabs" aria-label="Tentacle model"><button data-model="all" aria-pressed="false">All three <small>Compare silhouettes</small></button><button data-model="spiral" aria-pressed="true">Spiral crown <small>A coiled warning</small></button><button data-model="serpent" aria-pressed="false">Serpent rise <small>A long S curve</small></button><button data-model="hook" aria-pressed="false">Hooked lash <small>A hooked crest</small></button></div>
+</section>
+<aside>
+<div class="control-section"><p class="eyebrow">ARTICULATION</p><h2>Aim the whole arm.</h2><p>The root stays planted. Muscle, ribbon and suckers bend together.</p><label for="heading">Strike direction <output id="degrees">0°</output></label><input id="heading" type="range" min="0" max="359" step="1" value="0"><div class="direction-buttons"><button data-heading="0">E</button><button data-heading="45">NE</button><button data-heading="90">N</button><button data-heading="135">NW</button><button data-heading="180">W</button><button data-heading="225">SW</button><button data-heading="270">S</button><button data-heading="315">SE</button></div></div>
+<div class="control-section"><label for="rattle">Idle rattle <output id="rattle-value">1.0×</output></label><input id="rattle" type="range" min="0" max="2" step="0.1" value="1"><label for="speed">Playback speed <output id="speed-value">1.0×</output></label><input id="speed" type="range" min="0.25" max="1.5" step="0.25" value="1"><p class="timing">2.4 s idle loop<br>1.8 s attack · water contact at 1.08 s</p></div>
+<div class="control-section"><p class="eyebrow">EDITABLE GEOMETRY</p><div class="facts"><div><b>28</b><span>bend segments</span></div><div><b id="part-count">108</b><span>editable solids</span></div><div><b>360°</b><span>continuous aim</span></div></div><button class="export" id="export-pose" disabled>↓ Export Surface Creator pose</button><button class="export secondary" id="export-rig" disabled>↓ Export model & animation rig</button><button class="export secondary" id="import-model" disabled>↑ Load edited Surface model</button><input id="model-file" type="file" accept=".json,application/json" hidden><p class="export-note">Select one tentacle to export or load. Pose JSON belongs in the Surface Creator model library. Keep the segment groups when editing; the rig JSON retains the bind model.</p></div>
+</aside>
+</div>
+<footer><span>Original primitive geometry · Procedural bone animation · No image planes</span><span>Asset preview · Gameplay unchanged</span></footer>
+<p id="error" role="alert" hidden></p>
+</main><script type="module" src="tentacles.mjs"></script>
+</body></html>

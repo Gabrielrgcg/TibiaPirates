@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ocean effects · TibiaCamp</title>
+  <link rel="stylesheet" href="./ocean.css">
+  <script type="module" src="./ocean.mjs"></script>
+</head>
+<body>
+  <main>
+    <aside>
+      <a href="../" class="brand">TIBIACAMP <span>THE OPEN SEA</span></a>
+      <p class="eyebrow">SAILING SANDBOX</p>
+      <h1>A living ocean.</h1>
+      <p class="intro">Rolling swells. Shifting water. A deep, circling pull.</p>
+      <fieldset><legend>Explore the water</legend>
+        <div class="modes"><button data-mode="waves" aria-pressed="false">Waves</button><button data-mode="vortex" aria-pressed="false">Vortex</button><button data-mode="both" aria-pressed="true">Both</button></div>
+      </fieldset>
+      <label class="condition" for="sea-condition">Sea condition</label>
+      <select id="sea-condition" data-sea-condition>
+        <option value="auto">Changing weather</option>
+        <option value="calm">Calm</option><option value="rippled">Rippled</option>
+        <option value="wavy" selected>Wavy</option><option value="rough">Rough</option>
+        <option value="storm">Storm</option><option value="big-waves">Big waves</option>
+      </select>
+      <div class="description"><h2 data-title>Into the whirlpool</h2><p data-description>Watch every shade and reflection curl toward the eye. An unpowered hull rides the same water that you see.</p></div>
+      <label class="toggle"><input type="checkbox" data-hull checked> Show drifting hull</label>
+      <div class="actions"><button data-pause>Pause ocean</button><button data-reset>Reset hull</button></div>
+      <dl><div><dt>Sea condition</dt><dd data-condition>Wavy</dd></div><div><dt>Hull height</dt><dd data-height>0.0 m</dd></div><div><dt>Hull speed</dt><dd data-speed>0.0 kn</dd></div><div><dt>Distance from eye</dt><dd data-distance>45 m</dd></div></dl>
+      <p class="note">Waves lift the hull. Currents move it.</p>
+      <footer>SHIP WARS &amp; DEEPWATER</footer>
+    </aside>
+    <section class="sea" aria-label="Interactive ocean preview">
+      <canvas aria-label="Waves and whirlpool with a physically drifting hull"></canvas>
+      <div class="sea-label"><span class="live-dot"></span><span data-state>OCEAN IN MOTION</span></div>
+      <div class="compass" aria-label="North is up">N<span>↑</span></div>
+      <div class="scale" data-scale></div>
+      <output class="performance" data-performance aria-label="Render performance"></output>
+    </section>
+  </main>
+</body>
+</html>

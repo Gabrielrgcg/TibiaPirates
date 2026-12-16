@@ -1,0 +1,675 @@
+{
+  "pack": "TibiaPirates solo gameplay",
+  "version": 1,
+  "mode": "built-in image_gen",
+  "assetCount": 36,
+  "assets": [
+    {
+      "id": "tibiapirates-logo",
+      "category": "brand",
+      "file": "brand/tibiapirates-logo.png",
+      "purpose": "Title and loading-screen wordmark",
+      "width": 1536,
+      "height": 512,
+      "transparent": true,
+      "bytes": 532265,
+      "sha256": "9201e1b23374666d64fd54f206cec74bbcef2cff2ae2bb3786e3e5dc1b5cbeff",
+      "sourceFile": "exec-617c732e-599f-4c8d-9f63-aa9425284c56.png",
+      "sourceSha256": "79649ea1e0852808fa4511f51898ebb68c1b6631d45d271cb901e899e3230fdd",
+      "promptFile": "prompts.json",
+      "promptId": "tibiapirates-logo",
+      "referenceIds": [
+        "user-logo-sketch"
+      ]
+    },
+    {
+      "id": "portrait-corsair",
+      "category": "portraits",
+      "file": "portraits/portrait-corsair.png",
+      "purpose": "Captain hero selection and tutorial speaker",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bytes": 305045,
+      "sha256": "1988c1d0c9f4fc0f161e299d86eb609aeb0c2fd69df10d8daf7807cc5a261e13",
+      "sourceFile": "exec-d1a773e8-b218-4d8c-84ca-b2cd0929a62f.png",
+      "sourceSha256": "f5c44758636b6022eb0b1658b696bea1babb2d27f72c1658f0989fc0b047edc3",
+      "promptFile": "prompts.json",
+      "promptId": "portrait-corsair",
+      "referenceIds": []
+    },
+    {
+      "id": "portrait-cutthroat",
+      "category": "portraits",
+      "file": "portraits/portrait-cutthroat.png",
+      "purpose": "Bruiser hero selection and dialogue",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bytes": 323542,
+      "sha256": "db0d7f6db5e46986da1fd666a83d983b09f3060fca6563135bdab98f5ab8a825",
+      "sourceFile": "exec-c7255069-e8aa-4a88-a77d-18a46f1d16ea.png",
+      "sourceSha256": "dac20a73f352531b82d8d4d016c084386fb900fb0bf018c8444a3746aaec2c12",
+      "promptFile": "prompts.json",
+      "promptId": "portrait-cutthroat",
+      "referenceIds": [
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "portrait-buccaneer",
+      "category": "portraits",
+      "file": "portraits/portrait-buccaneer.png",
+      "purpose": "Gunner hero selection and dialogue",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bytes": 283154,
+      "sha256": "6e492f510a2a6a2fa7efc008b3780738f58b1ef973c60d22050cd07b1de5efcd",
+      "sourceFile": "exec-44bf5648-0714-4061-94ad-cf583b74fc99.png",
+      "sourceSha256": "e06d6e3b3f81d2766907cc0ac8592a73135d18b405445c72751cab4a1577c792",
+      "promptFile": "prompts.json",
+      "promptId": "portrait-buccaneer",
+      "referenceIds": [
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "portrait-marauder",
+      "category": "portraits",
+      "file": "portraits/portrait-marauder.png",
+      "purpose": "Deck runner hero selection and dialogue",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bytes": 255486,
+      "sha256": "d95381677b967c7ea1dcab8fb4e1e6c080ccf36c55385ea5656b932b316fae15",
+      "sourceFile": "exec-1d3c492e-c6ea-46ac-b16e-ac3d953b858e.png",
+      "sourceSha256": "e186d4ba7f6306312aac12c6f37ed8f490d314f968495bb292311edab53ac097",
+      "promptFile": "prompts.json",
+      "promptId": "portrait-marauder",
+      "referenceIds": [
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "portrait-quartermaster",
+      "category": "portraits",
+      "file": "portraits/portrait-quartermaster.png",
+      "purpose": "Shipwright hero selection and dialogue",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "bytes": 318287,
+      "sha256": "88d88f9e10915a76c12d5a79c2326048256cbcf6deb5d7b966229ec987608db7",
+      "sourceFile": "exec-91bab118-d173-4b0d-805e-ae5593a4d1a5.png",
+      "sourceSha256": "6c4e9b43741f9862c53c94ea0ed1e0f0c26a1022a5b684df461e41d2caf7180e",
+      "promptFile": "prompts.json",
+      "promptId": "portrait-quartermaster",
+      "referenceIds": [
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "warning-creature-below",
+      "category": "warnings",
+      "file": "warnings/warning-creature-below.png",
+      "purpose": "Unidentified creature beneath the water",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 8529,
+      "sha256": "91d93a52a3fe4b5f95d01d2f629a43d163a7f3d4e86921b7ceb901ea7006e7f9",
+      "sourceFile": "exec-1329c906-6eeb-4ed7-aea3-b98af2686f90.png",
+      "sourceSha256": "3fafc507109cdc2b5bd7be0316624c94ae6942808e1808845b052713714f66f0",
+      "promptFile": "prompts.json",
+      "promptId": "warning-creature-below",
+      "referenceIds": []
+    },
+    {
+      "id": "warning-incoming-attack",
+      "category": "warnings",
+      "file": "warnings/warning-incoming-attack.png",
+      "purpose": "Incoming creature attack",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 9163,
+      "sha256": "0b417fea3d2aae52c522e4a36b941875893a4446c43b793d05ad150cc9f8a168",
+      "sourceFile": "exec-1718c21c-1c18-4a3f-9db3-ef40b96eb2a1.png",
+      "sourceSha256": "986e98a2c8ccd296ac8e6bffe40c253e3982df5a80009d79869fafccc56f80aa",
+      "promptFile": "prompts.json",
+      "promptId": "warning-incoming-attack",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-leak",
+      "category": "warnings",
+      "file": "warnings/warning-leak.png",
+      "purpose": "Active water ingress through a breach",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 8494,
+      "sha256": "a19cfde726e4b7f43c0933fc26793606b4e94a830cb5f460859c8273f6125a35",
+      "sourceFile": "exec-aca72bf1-b327-4fe0-81c7-9396de328022.png",
+      "sourceSha256": "f343b9d32bc41eb3d31361c83f91901c2cef2acfeea4d47d7a3c6c8c3abb5255",
+      "promptFile": "prompts.json",
+      "promptId": "warning-leak",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-hull-damage",
+      "category": "warnings",
+      "file": "warnings/warning-hull-damage.png",
+      "purpose": "Damaged hull structure",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 8928,
+      "sha256": "9da90160d925c785be8c103478a90520f697774842cfa4b594ace53c132826dd",
+      "sourceFile": "exec-e592784b-fed2-4b83-8dd2-8151dc8e2776.png",
+      "sourceSha256": "b6c1f7cef8b00c9d983fdd548af8bf660d0f944e0fa05d7d13517e531a98cec8",
+      "promptFile": "prompts.json",
+      "promptId": "warning-hull-damage",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-sinking",
+      "category": "warnings",
+      "file": "warnings/warning-sinking.png",
+      "purpose": "Critical sinking danger",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 9627,
+      "sha256": "9b97011bc90fcd75616c336d0d8c67fa5db0a9d0288c0f7fd310327b211ef406",
+      "sourceFile": "exec-325fe302-a668-4b65-ab48-85fceae9a7a1.png",
+      "sourceSha256": "8c62bebf6064d83b2fe0da7ab48d1905fc4197e83d1d57df1895da50cb326b76",
+      "promptFile": "prompts.json",
+      "promptId": "warning-sinking",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-repairable",
+      "category": "warnings",
+      "file": "warnings/warning-repairable.png",
+      "purpose": "An object can be repaired",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 10252,
+      "sha256": "057a0505963a8c4e698bac10fc04a850f28d53bbebb8e195da3abd148addb372",
+      "sourceFile": "exec-25197af8-a743-4959-ba81-106a17105f65.png",
+      "sourceSha256": "f29550852059d1d768ccc7dcdd5f55d73068c4900a62896c00bc0a7b526a851a",
+      "promptFile": "prompts.json",
+      "promptId": "warning-repairable",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-low-supplies",
+      "category": "warnings",
+      "file": "warnings/warning-low-supplies.png",
+      "purpose": "Repair supplies nearly exhausted",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 9332,
+      "sha256": "f26045bba597ebd90fc6cf14d061abe78a67e7123e561ec080422c45c0caf786",
+      "sourceFile": "exec-708ea00b-9ec0-4200-9b6b-c5f0fd3ea707.png",
+      "sourceSha256": "702f6a5bd7447f8f0fc46d090d9462f2b893a4c9f27691583ae8fd3e77e7b867",
+      "promptFile": "prompts.json",
+      "promptId": "warning-low-supplies",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-line-overload",
+      "category": "warnings",
+      "file": "warnings/warning-line-overload.png",
+      "purpose": "Cable tension approaching failure",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 8473,
+      "sha256": "9384598b69cc8275825c2bcf7a6d8e40dbe09d600c86b577c96d1fafcc62bb9c",
+      "sourceFile": "exec-0f9ecded-14f7-46f1-8e9a-527067237b4d.png",
+      "sourceSha256": "6726af4c2197aedf39a889c1cf078610ba2a6f2a616a1b99be8d0dc637b4c899",
+      "promptFile": "prompts.json",
+      "promptId": "warning-line-overload",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-deck-breach",
+      "category": "repairs",
+      "file": "repairs/repair-deck-breach.png",
+      "purpose": "Deck breach repair marker",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 9910,
+      "sha256": "67e8725830106c99850b57146b90f9a72e3fe63a3220199bcf6e1112d2493e40",
+      "sourceFile": "exec-c46b781b-389f-4eac-b525-1ad0f836eee3.png",
+      "sourceSha256": "22797410eba0e8e36f74fdbfea7eb85d185989dde6ae1aa8f17812d4a7c786a6",
+      "promptFile": "prompts.json",
+      "promptId": "repair-deck-breach",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-rudder",
+      "category": "repairs",
+      "file": "repairs/repair-rudder.png",
+      "purpose": "Rudder repair marker",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 9440,
+      "sha256": "fc00874d398f0c18e780c180cd89d2b880ec5e230ecb85dcab02c549563f8735",
+      "sourceFile": "exec-79af3d78-6b81-4a33-98fa-02c8cc0cdd8a.png",
+      "sourceSha256": "d0bc3a6022815838946cedef81698a5bee41e51bf75c4d1ae3b6a0539c63647c",
+      "promptFile": "prompts.json",
+      "promptId": "repair-rudder",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-wheel",
+      "category": "repairs",
+      "file": "repairs/repair-wheel.png",
+      "purpose": "Steering wheel repair marker",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 10886,
+      "sha256": "eeb08eb8f5f43f9b2bc9bc706ab52daffe45173a5d659a5132dc848188657a1a",
+      "sourceFile": "exec-4947c9b3-ca98-428e-a3e2-8bdbef485700.png",
+      "sourceSha256": "13c9170a25c7c2e431767f897bb8f442bed9d0b9ec34304d04e1ecc48e262ba0",
+      "promptFile": "prompts.json",
+      "promptId": "repair-wheel",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-sail-rigging",
+      "category": "repairs",
+      "file": "repairs/repair-sail-rigging.png",
+      "purpose": "Sail and rigging repair marker",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 9772,
+      "sha256": "d165675a2c38ecf7cfa34ef05981b7e7da2970b713837d71b435cba95435d38f",
+      "sourceFile": "exec-23d69431-c2e0-46cf-b210-f9817c2a7518.png",
+      "sourceSha256": "55a9453ce078b54010a69b1f1f87d3dfb3b90587be11b367111d08d7dd8421c9",
+      "promptFile": "prompts.json",
+      "promptId": "repair-sail-rigging",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-mast",
+      "category": "repairs",
+      "file": "repairs/repair-mast.png",
+      "purpose": "Mast support repair marker",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 9181,
+      "sha256": "51c4ec686924a2148c988abb51e4f457245ee9da111566a7f7cec726fb10ddcf",
+      "sourceFile": "exec-51d682a2-3449-4159-aee4-926af8ac94c4.png",
+      "sourceSha256": "0b56c4b38d5cdeb12e9669f7d328a50db958b2d7f26a3fd1a6190360f3699559",
+      "promptFile": "prompts.json",
+      "promptId": "repair-mast",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-cannon",
+      "category": "repairs",
+      "file": "repairs/repair-cannon.png",
+      "purpose": "Cannon repair marker",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 10672,
+      "sha256": "55f28dbf5bf87674925872ce5cd4f32512309b099c89ea4235ec0725cc3e4f58",
+      "sourceFile": "exec-2cc97b2b-310c-4072-8c26-33410fece827.png",
+      "sourceSha256": "86aac46e009ef6189a1186c31ce2a25606bf74abe763375f518c8b3457c9c7c3",
+      "promptFile": "prompts.json",
+      "promptId": "repair-cannon",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-harpoon-launcher",
+      "category": "repairs",
+      "file": "repairs/repair-harpoon-launcher.png",
+      "purpose": "Harpoon launcher repair marker",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 9098,
+      "sha256": "f3330b358303506abbb8d4ac449fa733fb95f20bfaabef696c412c88eb6355ca",
+      "sourceFile": "exec-e48154b0-d816-42ab-9da1-6433e0abb771.png",
+      "sourceSha256": "4ff8c22ea0b854330e17692a73268941750bba00a9f9cb1823b134377373e209",
+      "promptFile": "prompts.json",
+      "promptId": "repair-harpoon-launcher",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-chest",
+      "category": "repairs",
+      "file": "repairs/repair-chest.png",
+      "purpose": "Repair chest rebuild marker",
+      "width": 96,
+      "height": 96,
+      "transparent": true,
+      "bytes": 9630,
+      "sha256": "63ed9ebe42114da746fff7691ac269f1ed7da5f52792e6f765935790482d98e0",
+      "sourceFile": "exec-d6a6d835-4005-417b-9ebf-dc3d1fbc5be8.png",
+      "sourceSha256": "016358814fe602790afbf3f4b9942e56fbf9e7a584f78ab8e52dd0d6c0da1ab8",
+      "promptFile": "prompts.json",
+      "promptId": "repair-chest",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "intro-departure",
+      "category": "introduction",
+      "file": "introduction/intro-departure.webp",
+      "purpose": "Introduction 1: choose a pirate and begin a solo voyage",
+      "width": 1280,
+      "height": 720,
+      "transparent": false,
+      "bytes": 1003468,
+      "sha256": "3ffb5f9af73fb34a95a5759df708f05610b4fb702f4595b777739dbd2daba09a",
+      "sourceFile": "exec-873e6ef0-446c-48e8-9f80-ae8e076f7db4.png",
+      "sourceSha256": "7b7c245a8946527ad4dde3d077f0cd0d8744c1faac0182bcd68c4ac271675c9a",
+      "promptFile": "prompts.json",
+      "promptId": "intro-departure",
+      "referenceIds": [
+        "intro-departure-layout-draft"
+      ]
+    },
+    {
+      "id": "intro-hidden-depths",
+      "category": "introduction",
+      "file": "introduction/intro-hidden-depths.webp",
+      "purpose": "Introduction 2: the sea contains partly hidden life",
+      "width": 1280,
+      "height": 720,
+      "transparent": false,
+      "bytes": 1059366,
+      "sha256": "fb893ad93ab5ba70dec2e5fce7eee8ba6a06eaaed22a1bb6e5087f9e98214639",
+      "sourceFile": "exec-5cacd9a7-e262-42a6-8901-f1b4acbdd8e2.png",
+      "sourceSha256": "92ad9334a84145d2f18fe905899bdc7d50eb7c86f6516fa99fa25f8cb22663a6",
+      "promptFile": "prompts.json",
+      "promptId": "intro-hidden-depths",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "intro-voyage-complete",
+      "category": "introduction",
+      "file": "introduction/intro-voyage-complete.webp",
+      "purpose": "Introduction 3: secured catches are ready for results",
+      "width": 1280,
+      "height": 720,
+      "transparent": false,
+      "bytes": 1073070,
+      "sha256": "307563f443861769ff6fab0b080e8b1dc7d1dc6719c1562abdcc22fb4eade2bd",
+      "sourceFile": "exec-4a8c363d-73ff-40f0-ac06-56a30342be71.png",
+      "sourceSha256": "7e7313e49457d43e2c63fe746874fad5761b0f1075dbbdbd1822d8ba50a2010b",
+      "promptFile": "prompts.json",
+      "promptId": "intro-voyage-complete",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "tutorial-deck-interaction",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-deck-interaction.webp",
+      "purpose": "Walk to stations and physically operate them",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 609950,
+      "sha256": "f65d9deb1c395ec725e4c444e81c2de0c8ae3beb388fc0d5253c1432db4ce4cf",
+      "sourceFile": "exec-bf2f5055-ecc6-4b55-8801-18b7b3e65f53.png",
+      "sourceSha256": "1b10e8ea1e184fa7b0cb59ebe958ef21c5c0194073db265edf7331dd03dc1c2f",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-deck-interaction",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-marauder"
+      ],
+      "caption": "Walk with WASD; hold Shift to run. Click a station to approach, or press E nearby to operate. Press E to release."
+    },
+    {
+      "id": "tutorial-helm",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-helm.webp",
+      "purpose": "Operate the wheel to steer and set throttle",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 633736,
+      "sha256": "123c2dd2db51850a78d0cdeeaa20a0f01a43e515d91f4fcc80699bfc4aac432b",
+      "sourceFile": "exec-d8d194b5-e0c6-4c76-9b5b-c84235f6fc84.png",
+      "sourceSha256": "383daea4fa92181c9e03fe31473fdf601b24509524ad974bac497746a4b86404",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-helm",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-corsair"
+      ],
+      "caption": "At the wheel, Up/Down changes throttle and Left/Right steers. E releases; movement leaves the station."
+    },
+    {
+      "id": "tutorial-sails",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-sails.webp",
+      "purpose": "Deploy, trim and fold sails to work with wind",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 638730,
+      "sha256": "9bb5717e7820a57fbadefea5f954e1f6b5afbf42025f6087a2c64ed57b937d4f",
+      "sourceFile": "exec-1a4f9caf-8b8e-401a-8045-97c3ab0a1ed4.png",
+      "sourceSha256": "d64721cb6b578b330ad6d7805f49dc10fa0967574292d21027805139a1ef44e6",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-sails",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-marauder"
+      ],
+      "caption": "At rigging, Up/Down changes sail area and Left/Right trims. Space auto-trims; F folds or restores the sail."
+    },
+    {
+      "id": "tutorial-chart-crew",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-chart-crew.webp",
+      "purpose": "Set a chart destination and give an AI crew member a job",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 623478,
+      "sha256": "379f16cee2649c3c217c8c70010805fd2de18e9f8d7a14671dbb1f6223c1b64e",
+      "sourceFile": "exec-69fe8769-cca1-46c4-9c29-84994b658249.png",
+      "sourceSha256": "f51e96b942d7620bb85ecd7107d842d5534a6bb07c8a4028fa82ca086781a6db",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-chart-crew",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-corsair"
+      ],
+      "caption": "Open M to choose a chart destination. G opens crew orders: select a bot, job and target. Sailing needs a destination; repair needs a chest and supplies."
+    },
+    {
+      "id": "tutorial-anchor",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-anchor.webp",
+      "purpose": "Lower and retrieve a physical anchor using its windlass",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 641144,
+      "sha256": "8be41ef86c22e93af52c0a9290456469989227850fc3ee3986cbd7747ff88279",
+      "sourceFile": "exec-e9587411-55ca-4fe5-8a7b-d2ec9d1d4f7d.png",
+      "sourceSha256": "459a3bbc0b939399cf29800ea5410e172a0d43ac1ae53df1405f666b42b07be1",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-anchor",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-cutthroat"
+      ],
+      "caption": "Operate the windlass with E. Space lowers or retrieves; X cuts; R replaces a lost anchor. Retrieval takes time."
+    },
+    {
+      "id": "tutorial-oars",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-oars.webp",
+      "purpose": "Row from the inboard handle",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 613340,
+      "sha256": "569554d31fbd6039a6f9d3e0ea7ec75f94ecd281adb9743ebc1d425a2b60fa72",
+      "sourceFile": "exec-95611bf2-d927-494c-bd3c-8441b46d01df.png",
+      "sourceSha256": "302a584108a68d9fa01e2433b2124c00db4f8a35161e953ed91c306c1515a7a4",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-oars",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-cutthroat"
+      ],
+      "caption": "Approach the inboard oar handle. Hold Space to row; E releases and WASD walks away."
+    },
+    {
+      "id": "tutorial-harpoon",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-harpoon.webp",
+      "purpose": "Aim, fire and reload at the launcher",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 642414,
+      "sha256": "e8c10a632be848999f3073251aebc42ad15bf11bb36926682c7e1b11246d7eb5",
+      "sourceFile": "exec-d3da416c-e020-433c-8b41-d4c21615ebaa.png",
+      "sourceSha256": "a744e622dd66f97a370146d41e2983568610a46117c9b89e4eb31daeccee0cf7",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-harpoon",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-buccaneer"
+      ],
+      "caption": "Operate a launcher, aim with the mouse and click or Space to cast. Reload at the launcher using R or the available reload action."
+    },
+    {
+      "id": "tutorial-line-tension",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-line-tension.webp",
+      "purpose": "Reel, pay out, hold or cut a strained cable",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 618376,
+      "sha256": "e089dcb92b3cdc420d0ce47c3243f960a0145362483b9d9f0a68b8071c962677",
+      "sourceFile": "exec-2a8c68ec-d28f-4051-b664-b86afa4e0be9.png",
+      "sourceSha256": "f2bde094adbc190b4c1f4a1a34fc2e8e1d60f9f90a3656b92bce344ddb20716b",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-line-tension",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-buccaneer"
+      ],
+      "caption": "Hold Space to reel, C to pay out, and release both to hold length. X cuts. Yellow load starts at 70%, red at 90%; excessive load snaps the cable."
+    },
+    {
+      "id": "tutorial-secure-catch",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-secure-catch.webp",
+      "purpose": "Secure a tired creature close to the rail and tow a large catch",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 621780,
+      "sha256": "98b49e3cee92fc6a39e928c95d6ede31dc1244810883793179b527003b30f7cb",
+      "sourceFile": "exec-8e374ef9-aa58-4405-bbc9-d7bee175f470.png",
+      "sourceSha256": "aead7895ec0441ec118cdb8bc213f536f730806cfebd978229e2595824bc490a",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-secure-catch",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-buccaneer"
+      ],
+      "caption": "Bring a creature to at most 10% stamina, within 3 m of the operating rail, moving below 1.5 m/s. Hold F for 2 seconds at its launcher. Large catches use stern towing lines."
+    },
+    {
+      "id": "tutorial-leaks-repairs",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-leaks-repairs.webp",
+      "purpose": "Recognize a breach and operate the chest to repair it",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 620960,
+      "sha256": "39c608eb1ba987dea39fbc219c5081a36ae214c954e41eb8bb7436563625cb5a",
+      "sourceFile": "exec-ce6f9756-ce05-4a2e-a83c-e816a24df332.png",
+      "sourceSha256": "89d06f02a9a197d09e549a6137eccd425b2369cac832358692a4a2857649b0b8",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-leaks-repairs",
+      "referenceIds": [
+        "tutorial-leaks-repairs-draft"
+      ],
+      "caption": "Water entering a breach damages the vessel. Operate the repair chest and hold Space. Supplies repair breaches and damaged parts; restore broken supports before dependent fittings."
+    },
+    {
+      "id": "tutorial-voyage-results",
+      "category": "tutorial",
+      "file": "tutorial/tutorial-voyage-results.webp",
+      "purpose": "Retain secured catches and avoid losing the voyage by sinking",
+      "width": 960,
+      "height": 540,
+      "transparent": false,
+      "bytes": 678526,
+      "sha256": "add53ea46089b5acda3835806d1e9ba1d6393a62b3a3a6c904b688d87a91b0e4",
+      "sourceFile": "exec-c1b67ea7-05c6-4b81-bbbe-4d0aa9b36311.png",
+      "sourceSha256": "df5fee010e011112e17683c27b383ace674c649e014b88905a37011e94a44ddf",
+      "promptFile": "prompts.json",
+      "promptId": "tutorial-voyage-results",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-corsair"
+      ],
+      "caption": "Only secured cargo and surviving tows count when the ten-minute voyage ends. Sinking ends the voyage immediately and loses this voyage's catch."
+    }
+  ]
+}

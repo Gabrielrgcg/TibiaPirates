@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Linked Kraken · Deepwater Workshop</title><link rel="icon" href="data:,"><link rel="stylesheet" href="rig-prototype.css"></head>
+<body>
+<header><a href="/tentacles.html">DEEPWATER <span>/ CREATURE WORKSHOP</span></a><span class="badge">LOCAL PROTOTYPE · ATTACHMENT ONLY</span></header>
+<main>
+  <div class="intro"><div><p class="eyebrow">ONE BODY. INDEPENDENT ENDS.</p><h1>Let the rest follow.</h1><p>A loose, linked tentacle. Move its anchors and watch the skeleton find its shape.</p></div><div class="legend"><span class="purple">● Body / root</span><span class="gold">● Free tip</span><span class="teal">● Deck player</span></div></div>
+  <div class="workbench">
+    <section class="stage-panel" aria-label="Interactive Kraken rig">
+      <div class="toolbar"><div class="tabs" aria-label="Arm count"><button data-arms="1" aria-pressed="true">One arm</button><button data-arms="8" aria-pressed="false">Eight-arm stress view</button></div><span id="render-status">Loading original models…</span></div>
+      <canvas id="stage" width="1100" height="660" tabindex="0" aria-label="Kraken tentacle, ship and deck player. Drag the purple body or gold free tip. Use the controls to attach and move targets."></canvas>
+      <p id="message" role="status">Loading the rig…</p>
+      <div class="transport"><button id="pause" aria-pressed="false">Pause</button><button id="reset">Reset scene</button><label><input id="automatic" type="checkbox"> Automatic motion</label><span>Drag body / free tip · WASD ship · Q/E turn · arrows walk</span></div>
+      <div class="metrics" aria-label="Performance measurements"><div><strong id="fps">—</strong><span>display fps</span></div><div><strong id="solver">—</strong><span>solver ms / step</span></div><div><strong id="raster">—</strong><span>raster ms / arm</span></div><div><strong id="error">—</strong><span>tip error / units</span></div><div><strong id="segments">28</strong><span>active segments</span></div></div>
+    </section>
+    <aside>
+      <section><p class="eyebrow">TIP CONTROL</p><h2>Choose what it holds.</h2><div class="attachments"><button id="attach-ship">Attach to ship</button><button id="attach-player">Attach to player</button><button id="release">Release tip</button></div><p id="attachment">Free tip</p><p class="note">Links follow movement and rotation. A target beyond reach releases the arm. No pulling forces or damage.</p></section>
+      <section><p class="eyebrow">MOVE THE TARGET</p><label for="ship-x">Ship east / west</label><input id="ship-x" type="range" min="-70" max="280" value="75"><label for="ship-y">Ship north / south</label><input id="ship-y" type="range" min="-100" max="100" value="0"><label for="ship-heading">Ship rotation</label><input id="ship-heading" type="range" min="-180" max="180" value="0"><label for="player-x">Player along deck</label><input id="player-x" type="range" min="-24" max="24" value="0"><label for="player-y">Player across deck</label><input id="player-y" type="range" min="-9" max="9" value="0"><label for="tip-height">Free tip height</label><input id="tip-height" type="range" min="0" max="110" value="40"></section>
+      <section><p class="eyebrow">FEEL & INSPECTION</p><label for="water-level">Water surface height</label><input id="water-level" type="range" min="-20" max="100" value="16"><label for="looseness">Looseness <output id="looseness-value">1.0×</output></label><input id="looseness" type="range" min="0" max="2" step="0.1" value="1"><label class="check"><input id="skeleton" type="checkbox" checked> Show skeleton</label><label class="check"><input id="skeleton-only" type="checkbox"> Skeleton only</label><label class="check"><input id="sync-render" type="checkbox"> Synchronous renderer</label><p class="note">Skeleton updates at 60 Hz. Detailed skin requests sample at 12 Hz; the worker retains the last completed frame.</p></section>
+    </aside>
+  </div>
+  <section class="measurement"><div><p class="eyebrow">MEASURE, THEN SCALE</p><h2>The bones and the pixels have different costs.</h2><p>Timings below show p50 / p95 / p99 over a bounded rolling window. Raster includes deformation, compilation and drawing pixels; it excludes queue wait and canvas upload.</p></div><dl><dt>Solver · ms per complete step</dt><dd id="solver-percentiles">Waiting for samples</dd><dt>Raster · ms per completed arm</dt><dd id="raster-percentiles">Waiting for samples</dd></dl></section>
+  <footer><span>Original Surface geometry · 28 equal-length segments per arm</span><span>Local visual experiment · Gameplay unchanged</span></footer>
+  <p id="error-message" role="alert" hidden></p>
+</main><script type="module" src="rig-prototype.mjs"></script>
+</body></html>

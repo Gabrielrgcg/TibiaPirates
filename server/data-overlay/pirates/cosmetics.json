@@ -1,0 +1,334 @@
+{
+  "items": [
+    {
+      "id": "boat-steering-wheel",
+      "name": "Boat steering wheel",
+      "kind": "helm",
+      "included": true
+    },
+    {
+      "id": "mast-short-open",
+      "name": "Short mast - open",
+      "kind": "rigging",
+      "included": true
+    },
+    {
+      "id": "mast-tall-open",
+      "name": "Tall mast - open",
+      "kind": "rigging",
+      "included": true
+    },
+    {
+      "id": "lateen-short",
+      "name": "Short Mast - Triangular Sail",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "lateen-tall",
+      "name": "Tall Mast - Triangular Sail",
+      "kind": "rigging",
+      "included": true
+    },
+    {
+      "id": "cannon-small",
+      "name": "Small Cannon",
+      "kind": "cannon",
+      "included": false
+    },
+    {
+      "id": "cannon-large",
+      "name": "Large Cannon",
+      "kind": "cannon",
+      "included": false
+    },
+    {
+      "id": "harpoon-small",
+      "name": "Small Harpoon Launcher",
+      "kind": "harpoon",
+      "included": false
+    },
+    {
+      "id": "harpoon-large",
+      "name": "Large Harpoon Launcher",
+      "kind": "harpoon",
+      "included": true
+    },
+    {
+      "id": "anchor-rope",
+      "name": "Anchor · Rope",
+      "kind": "anchor",
+      "included": true
+    },
+    {
+      "id": "anchor-chain",
+      "name": "Anchor · Chain",
+      "kind": "anchor",
+      "included": true
+    },
+    {
+      "id": "rudder",
+      "name": "Stern Rudder",
+      "kind": "rudder",
+      "included": true
+    },
+    {
+      "id": "iron-ram",
+      "name": "Iron Spear Ram",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "carlin-ewe",
+      "name": "Carlin Ewe",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "darama-lion",
+      "name": "Darama Lion",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "svargrond-whale",
+      "name": "Svargrond Whale",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "red-dragon",
+      "name": "Red Dragon",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "viking-dragon",
+      "name": "Viking Dragon",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "eagle",
+      "name": "Golden Eagle",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "mermaid",
+      "name": "Mermaid",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "sea-horse",
+      "name": "Sea Horse",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "swan",
+      "name": "White Swan",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "pirate-skull",
+      "name": "Pirate Skull",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "sail-skull",
+      "name": "Black Skull Sail",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "lookout-mast",
+      "name": "Lookout Mast & Crow Nest",
+      "kind": "lookout",
+      "included": false
+    },
+    {
+      "id": "pirate-flagpole",
+      "name": "Tall Pirate Flagpole",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "bowsprit",
+      "name": "Long Bowsprit",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "lantern-iron",
+      "name": "Iron Stern Lantern",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "lantern-royal",
+      "name": "Royal Stern Lantern",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "lantern-ghost",
+      "name": "Ghost Green Lantern",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "boarding-plank",
+      "name": "Hinged Boarding Plank",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "ship-bell",
+      "name": "Bronze Ship Bell",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "capstan",
+      "name": "Deck Capstan",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "shield-rail",
+      "name": "Viking Shield Rail",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "barrel-rack",
+      "name": "Cargo Barrel Rack",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "tied-crates",
+      "name": "Lashed Cargo Crates",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "cannonball-stack",
+      "name": "Cannonball Pyramid",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "treasure-chest",
+      "name": "Ironbound Treasure Chest",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "captain-cabin",
+      "name": "Captain Cabin & Balcony",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "broken-mast",
+      "name": "Broken Ghost Mast",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "skeletal-rig",
+      "name": "Skeletal Bare Rig",
+      "kind": "decoration",
+      "included": false
+    },
+    {
+      "id": "sail-ghost",
+      "name": "Shredded Ghost Sail",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "sail-kraken",
+      "name": "Kraken Crest Sail",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "sail-dragon",
+      "name": "Dragon Crest Sail",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "sail-lion",
+      "name": "Royal Lion Sail",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "sail-rune",
+      "name": "Glowing Rune Sail",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "repair-chest",
+      "name": "Repair Chest",
+      "kind": "repair",
+      "included": true
+    },
+    {
+      "id": "cannon-piercing",
+      "name": "Piercing Ball Cannon",
+      "kind": "cannon",
+      "included": false
+    },
+    {
+      "id": "pirate-heavy-mortar",
+      "name": "Heavy Mortar",
+      "kind": "mortar",
+      "included": true
+    },
+    {
+      "id": "construction-lateen-caravel-open",
+      "name": "Caravel lateen - open",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "construction-lateen-large-open",
+      "name": "Large ship lateen - open",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "construction-square-caravel-open",
+      "name": "Caravel square - open",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "construction-square-large-open",
+      "name": "Large ship square - open",
+      "kind": "rigging",
+      "included": false
+    },
+    {
+      "id": "construction-rudder-large",
+      "name": "Rudder - enlarged blade",
+      "kind": "rudder",
+      "included": true
+    }
+  ]
+}

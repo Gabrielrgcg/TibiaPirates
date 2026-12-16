@@ -1,0 +1,100 @@
+{
+  "generator": "built-in image_gen",
+  "version": 1,
+  "prompts": "prompts.json",
+  "export": "Opaque chart RGB WebP q95. Six isolated ships RGBA WebP q95, maximum 1536px, alpha retained; no source shape edits.",
+  "references": {
+    "chart": [],
+    "nix": [],
+    "sile": [
+      "nix original generated PNG as style"
+    ],
+    "rask": [
+      "nix original generated PNG as style"
+    ],
+    "brakka": [
+      "nix original generated PNG as style"
+    ],
+    "captain-veyr": [
+      "nix original generated PNG as style"
+    ],
+    "ghost-crew": [
+      "../bounties/ghost-ship.webp identity",
+      "nix original generated PNG as style"
+    ]
+  },
+  "sources": {
+    "chart": "exec-c57608be-e78f-4559-a95d-cb6c62f7bda3.png",
+    "nix": "exec-ea2abafa-82a0-48cd-b14b-5580bc27fa76.png",
+    "sile": "exec-ed4879cf-38eb-457c-b8b3-3e3e74f36350.png",
+    "rask": "exec-39bc9536-7956-4e73-a43b-b128bc23ef26.png",
+    "brakka": "exec-4abcd729-ba76-4762-abc7-a7f85b53de5f.png",
+    "captain-veyr": "exec-63958ee6-c7b7-4028-9065-6fcc07df7559.png",
+    "ghost-crew": "exec-e27827f2-7f7a-4f80-a029-3cc558f5640a.png"
+  },
+  "assets": [
+    {
+      "file": "sea-chart.webp",
+      "size": [
+        1672,
+        941
+      ],
+      "alpha": false,
+      "sha256": "cbaa24b7993d9da9d3c48e04deeafb635b9931d573755b34bf885e3a4846fd21"
+    },
+    {
+      "file": "ships/brakka.webp",
+      "size": [
+        1536,
+        768
+      ],
+      "alpha": true,
+      "sha256": "26531278238a3a28e406b799c77c284ae54bbc474d0f46cdf36a629935336090"
+    },
+    {
+      "file": "ships/captain-veyr.webp",
+      "size": [
+        1536,
+        768
+      ],
+      "alpha": true,
+      "sha256": "31c686e7275348c8fb1cb4ba78789526b9308730aa566e151bd9878c3f54bb6f"
+    },
+    {
+      "file": "ships/ghost-crew.webp",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "sha256": "a9200094d1d2bc4ad0ca381ad16680288c246ab155a7c960daeb7a0896510677"
+    },
+    {
+      "file": "ships/nix.webp",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "sha256": "289bf9e4d6aaaf4a971441b2fbf6b931b31e1ac25fd956827694cbc8e0a1f33d"
+    },
+    {
+      "file": "ships/rask.webp",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "sha256": "1f9c83cd9b4aafa46c6d767a3da46d4751dd00013ed04b15b067cadb48a522c8"
+    },
+    {
+      "file": "ships/sile.webp",
+      "size": [
+        1536,
+        512
+      ],
+      "alpha": true,
+      "sha256": "0aeaadf4f7c56751f23bf7d7807f9fb861ae5e7c083c18f87915541e8625077b"
+    }
+  ]
+}

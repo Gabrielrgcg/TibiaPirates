@@ -1,0 +1,33 @@
+{
+  "files": [
+    {
+      "file": "simple_humanoid_rigged.glb",
+      "sha256": "d3411b704184ecd13b51c22f11b3ee679b4ef7df7d225c39fe329c55c447b39e",
+      "clip": "Bind",
+      "sourceClip": "Armature|clip0|baselayer",
+      "jointCount": 24
+    },
+    {
+      "file": "simple_humanoid_rigged Walking.glb",
+      "sha256": "845badfa0c773ec724345ed6366332c33b54f3ab57b1ebd7c1ba0909b6ab6266",
+      "clip": "Walk",
+      "sourceClip": "Armature|walking_man|baselayer",
+      "jointCount": 24
+    },
+    {
+      "file": "simple_humanoid_rigged Running.glb",
+      "sha256": "30ca605a0aedef8593cd5eb8ba1eada993ecd026fb5ed981e1aabc6e551b6a60",
+      "clip": "Run",
+      "sourceClip": "Armature|running|baselayer",
+      "jointCount": 24
+    },
+    {
+      "file": "simple_humanoid_jump.glb",
+      "sha256": "6383edd1b6fddf497b74e41bd358c1d6a56b1ccfe9501c94467792f21f1c5b72",
+      "clip": "Jump",
+      "sourceClip": "Armature|Regular_Jump|baselayer",
+      "jointCount": 24
+    }
+  ],
+  "filesUnmodified": true
+}

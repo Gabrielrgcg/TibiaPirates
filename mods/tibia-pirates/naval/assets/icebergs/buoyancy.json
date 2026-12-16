@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "density": {
+    "waterDensity": 10,
+    "iceDensity": 9,
+    "exposedFraction": 0.1,
+    "minSizeM": 1,
+    "maxSizeM": 50
+  },
+  "resolution": 64,
+  "sourceSha256": "542f99da36093b0818a14c920d89c281193ff7b53850fc977aab0c006fd1dbc2",
+  "models": {
+    "iceberg-1": {
+      "volumeM3": 15.556650959326968,
+      "waterlineZ": 11.120547,
+      "aboveFraction": 0.09999999999999998,
+      "horizontalSizeM": 2.75,
+      "heightM": 5.362376210264357,
+      "bounds": {
+        "min": [
+          -44,
+          -33,
+          -130
+        ],
+        "max": [
+          44,
+          33,
+          41.596038728459426
+        ]
+      }
+    },
+    "iceberg-2": {
+      "volumeM3": 15.59529838023012,
+      "waterlineZ": 12.778181,
+      "aboveFraction": 0.09999999999999998,
+      "horizontalSizeM": 2.75,
+      "heightM": 5.817607485561403,
+      "bounds": {
+        "min": [
+          -44,
+          -33,
+          -130
+        ],
+        "max": [
+          44,
+          33,
+          56.163439537964905
+        ]
+      }
+    },
+    "iceberg-3": {
+      "volumeM3": 15.840086769125593,
+      "waterlineZ": 15.657956,
+      "aboveFraction": 0.09999999999999998,
+      "horizontalSizeM": 2.75,
+      "heightM": 5.714469657739938,
+      "bounds": {
+        "min": [
+          -44,
+          -33,
+          -130
+        ],
+        "max": [
+          44,
+          33,
+          52.86302904767803
+        ]
+      }
+    },
+    "iceberg-4": {
+      "volumeM3": 15.549886891255762,
+      "waterlineZ": 9.335318,
+      "aboveFraction": 0.09999999999999998,
+      "horizontalSizeM": 2.75,
+      "heightM": 5.476950514490376,
+      "bounds": {
+        "min": [
+          -44,
+          -33,
+          -130
+        ],
+        "max": [
+          44,
+          33,
+          45.26241646369202
+        ]
+      }
+    },
+    "iceberg-5": {
+      "volumeM3": 16.128523419320512,
+      "waterlineZ": 17.326105,
+      "aboveFraction": 0.09999999999999998,
+      "horizontalSizeM": 2.75,
+      "heightM": 5.983582682159287,
+      "bounds": {
+        "min": [
+          -44,
+          -33,
+          -130
+        ],
+        "max": [
+          44,
+          33,
+          61.47464582909717
+        ]
+      }
+    },
+    "ice-plate-1": {
+      "volumeM3": 0.5369920134544373,
+      "waterlineZ": 2.623771,
+      "aboveFraction": 0.09999999999999998,
+      "horizontalSizeM": 2,
+      "heightM": 0.2015625,
+      "bounds": {
+        "min": [
+          -32,
+          -22,
+          -3
+        ],
+        "max": [
+          32,
+          22,
+          3.45
+        ]
+      }
+    },
+    "ice-plate-2": {
+      "volumeM3": 0.7853157406303458,
+      "waterlineZ": 3.271969,
+      "aboveFraction": 0.09999999999999998,
+      "horizontalSizeM": 2.683364843046858,
+      "heightM": 0.25312500000000004,
+      "bounds": {
+        "min": [
+          -42.76538266339102,
+          -24,
+          -4
+        ],
+        "max": [
+          43.10229231410844,
+          24,
+          4.1000000000000005
+        ]
+      }
+    },
+    "ice-path-1": {
+      "volumeM3": 0.8686022758483888,
+      "waterlineZ": 3.838582,
+      "aboveFraction": 0.09999999999999998,
+      "horizontalSizeM": 4,
+      "heightM": 0.290625,
+      "bounds": {
+        "min": [
+          -64,
+          -12,
+          -4.5
+        ],
+        "max": [
+          64,
+          12,
+          4.8
+        ]
+      }
+    }
+  }
+}

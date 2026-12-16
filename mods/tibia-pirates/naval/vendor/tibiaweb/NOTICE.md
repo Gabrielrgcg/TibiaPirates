@@ -1,0 +1,3 @@
+The outfit decoder in `tibia-sprites.mjs` originates from this TibiaWeb checkout's `lobby/src/sprites/tibia-sprites.js` at base commit c8bb3ba. It is project source code, not sprite data. It retains its source documentation and OTClient reference attribution. No `.dat`, `.spr`, extracted image or other CipSoft asset is copied into this module's Git changes. Runtime files are supplied by the host's existing asset directory.
+
+Local extension (2026-11-16): optional `parseDat(..., {mapAttributes:true})` exposes native map flags/elevation for the private P45 map exporter. The default outfit/icon parser shape and behavior are preserved.

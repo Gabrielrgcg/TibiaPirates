@@ -1,0 +1,47 @@
+import assert from 'node:assert/strict';
+import {mkdir,mkdtemp,writeFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+import {createPiratesDev} from '../../dev.mjs';
+import {BountyStore} from '../src/bounty-store.mjs';
+import {starterBoat,expandBoat,checkBoat,editBoat} from '../src/campaign-shipyard.mjs';
+import {reviewBrowser} from './review-browser.mjs';
+const folder=resolve(process.argv[2]??'build/ship-construction-integration/browser');await mkdir(folder,{recursive:true});
+const directory=await mkdtemp(resolve(folder,'isolated-')),app=await createPiratesDev({directory}),address=await app.listen(0);
+const ledger=new BountyStore(resolve(directory,'campaign.sqlite')),browser=await reviewBrowser(folder),report={checks:[],errors:[]};
+const pause=ms=>new Promise(r=>setTimeout(r,ms));
+const wait=async expression=>{const deadline=Date.now()+45000;while(Date.now()<deadline){if(await browser.evaluate(expression))return;await pause(200);}throw Error('UI timeout: '+expression);};
+const click=async selector=>{await wait(`Boolean(document.querySelector(${JSON.stringify(selector)}))&&!document.querySelector(${JSON.stringify(selector)}).disabled`);await browser.evaluate(`document.querySelector(${JSON.stringify(selector)}).click()`);};
+const textClick=async text=>{const expression=`[...document.querySelectorAll('button')].find(b=>b.textContent.trim()===${JSON.stringify(text)}&&!b.disabled)`;await wait(`Boolean(${expression})`);await browser.evaluate(`${expression}.click()`);};
+const change=async(selector,value)=>browser.evaluate(`(()=>{const e=document.querySelector(${JSON.stringify(selector)});e.value=${JSON.stringify(value)};e.dispatchEvent(new Event('change',{bubbles:true}));})()`);
+const key=async value=>{for(const type of ['keyDown','keyUp'])await browser.send('Input.dispatchKeyEvent',{type,key:value,code:'Key'+value.toUpperCase(),windowsVirtualKeyCode:value.toUpperCase().charCodeAt(0)});};
+try{
+ await browser.navigate(`http://127.0.0.1:${address.port}`);await textClick('Open the sea chart');await click('#board');await click('[data-slot="1"]');await wait("Boolean(document.querySelector('.cp-harbor'))");
+ const row=ledger.db.prepare('SELECT identity,id FROM bounty_campaigns WHERE slot=1').get();let save=ledger.loadCampaign(row.identity,row.id);assert.equal(save.gold,1500);
+ report.checks.push('normal new campaign entry');
+ let boat=starterBoat();while(boat.length<28)boat=expandBoat(boat,'length').boat;while(boat.width<9)boat=expandBoat(boat,'width').boat;
+ ledger.saveCampaign(row.identity,{...save,gold:1e12,boat});
+ await textClick('← Saved campaigns');await click('[data-slot="1"]');await textClick('Shipyard →');
+ await click('[data-expand=length]');await wait("document.querySelector('.cp-yard-size')?.textContent.startsWith('29 × 9')");
+ await click('[data-expand=width]');await wait("document.querySelector('.cp-yard-size')?.textContent.startsWith('29 × 11')");
+ assert.equal(await browser.evaluate("document.querySelector('[data-expand=length]').disabled&&document.querySelector('[data-expand=width]').disabled"),true);
+ await click('[data-deck-mode="two-deck"]');await wait("document.querySelector('[data-deck-mode=\"two-deck\"]').textContent.includes('built')");
+ await pause(1500);await browser.screenshot('01-lower-deck');await click('[data-view-deck="1"]');await pause(500);await browser.screenshot('02-upper-deck');
+ await click('[data-view-deck="all"]');await pause(500);await browser.screenshot('03-exterior');
+ await click('[data-item="rigging"]');await change('[aria-label="Sail model"]','construction-square-large-open');await click('[data-equip-rig]');
+ await wait("!document.querySelector('[data-equip-rig]')");
+ await click('[data-item="helm"]');await change('.cp-yard select[data-level]','1');await wait("!document.querySelector('[data-fix]').disabled");await click('[data-fix]');
+ await wait("document.querySelector('[data-item=helm]').textContent.includes('Upper deck')");
+ await click('.cp-yard [data-close]');await wait("Boolean(document.querySelector('.cp-harbor'))");
+ save=ledger.loadCampaign(row.identity,row.id);assert.equal(save.boat.length,29);assert.equal(save.boat.width,11);assert.equal(save.boat.deckMode,'two-deck');assert.equal(save.boat.items.find(i=>i.id==='helm').placement.deck,1);assert.equal(save.boat.items.find(i=>i.id==='rigging').model,'construction-square-large-open');assert.ok(checkBoat(save.boat).ready);
+ await textClick('Shipyard →');
+ await click('[data-view-deck="1"]');await click('[data-item="rudder"]');assert.equal(await browser.evaluate("document.querySelector('.cp-yard select[data-level]').disabled&&document.querySelector('.cp-yard select[data-level]').value==='0'"),true);await textClick('Cancel placement');await click('[data-view-deck="1"]');
+ report.checks.push('server priced expansion to 29x11, limits, full upper deck, large rig purchase and upper helm placement');
+ await pause(800);await browser.screenshot('04-large-rig-upper-helm');await click('.cp-yard [data-close]');await textClick('← Saved campaigns');await click('[data-slot="1"]');await textClick('Shipyard →');
+ assert.equal(await browser.evaluate("document.querySelector('[data-item=helm]').textContent.includes('Upper deck')"),true);await click('.cp-yard [data-close]');
+ await textClick('Open the sea chart →');await click('[data-difficulty="story"]');await click('.atlas-launch');await wait("!document.querySelector('.cp-screen,.arcade-chart')");await pause(2000);await browser.screenshot('05-voyage-p45');
+ await key('c');await pause(2200);await browser.screenshot('06-voyage-third-person');await key('p');await click('[data-harbor]');await wait("Boolean(document.querySelector('.cp-harbor'))");
+ report.checks.push('persistent upper installation, normal departure with maximum hull in P45 and perspective, return to port');
+ report.errors=browser.events.filter(e=>e.method==='Runtime.exceptionThrown').map(e=>e.params.exceptionDetails);assert.deepEqual(report.errors,[]);
+ console.log(JSON.stringify(report,null,2));
+}catch(error){report.failure=error.stack;report.ui=await browser.evaluate("({error:document.querySelector('.cp-yard-error')?.textContent,text:document.body.textContent.slice(-1500)})").catch(()=>null);report.errors=browser.events.filter(e=>e.method==='Runtime.exceptionThrown').map(e=>e.params.exceptionDetails);await browser.screenshot('failure').catch(()=>{});throw error;}
+finally{await writeFile(resolve(folder,'report.json'),JSON.stringify(report,null,2));await browser.close();await app.close();ledger.close();}

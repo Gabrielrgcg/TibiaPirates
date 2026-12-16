@@ -1,0 +1,8 @@
+import {createInputScheduler} from '../../naval/src/input-scheduler.mjs';
+/** Sample held state when the wire is free; never queue obsolete movement packets. */
+export class WorldInputSender{
+ constructor({sample,request,predicted=()=>{},onChange=()=>{},onError=()=>{},now=()=>performance.now()}={}){this.sample=sample;this.request=request;this.predicted=predicted;this.onChange=onChange;this.pending={};this.edges=[];this.pulses=[];this.sequence=0;this.now=now;this.scheduler=createInputScheduler({rate:15,now,onError,send:()=>this.dispatch()});}
+ send(extra={}){if(this.disposed)return;if(extra.cancelWalk){this.pulses=[];this.pending={};}else if(extra.toggleSail){if(this.pulses.length<16)this.pulses.push({toggleSail:true},{toggleSail:false});}else if(extra.anchorAction&&this.pulses.length<16)this.pulses.push({anchorAction:extra.anchorAction});if(Object.hasOwn(extra,'jump')){if(extra.cancelWalk)this.edges=[];else if(this.edges.at(-1)!==extra.jump)this.edges.push(extra.jump);if(this.edges.length>4){this.edges=[];this.pending.jumpTap=true;}}Object.assign(this.pending,extra);this.onChange({...this.sample(),...this.pending},this.now());this.scheduler.request();}
+ dispatch(){const input={...this.sample(),...this.pending};this.pending={};if(this.edges.length)input.jump=this.edges.shift();if(this.pulses.length)Object.assign(input,this.pulses.shift());const sequence=++this.sequence;this.predicted(sequence,this.now(),input);const work=Promise.resolve(this.request({sequence,input}));this.flight=work;return work.finally(()=>{if(this.flight===work)this.flight=null;});}
+ dispose(){this.disposed=true;this.scheduler.dispose();this.edges=[];this.pulses=[];this.pending={};return this.flight?.catch(()=>{} )??Promise.resolve();}
+}

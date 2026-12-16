@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "name": "Kraken / articulated tentacles",
+  "camera": "Tibia oblique",
+  "palette": {
+    "body": "#633e77",
+    "suckers": "#cc8294"
+  },
+  "pivot": "Planted root, local origin. +X is the strike direction; +Z is up.",
+  "clips": {
+    "idle": {
+      "duration": 2.4,
+      "loop": true
+    },
+    "attack": {
+      "duration": 1.8,
+      "impact": 1.08,
+      "loop": false
+    }
+  },
+  "models": [
+    {
+      "id": "spiral",
+      "name": "Spiral crown",
+      "file": "spiral.json",
+      "parts": 108
+    },
+    {
+      "id": "serpent",
+      "name": "Serpent rise",
+      "file": "serpent.json",
+      "parts": 108
+    },
+    {
+      "id": "hook",
+      "name": "Hooked lash",
+      "file": "hook.json",
+      "parts": 108
+    }
+  ]
+}

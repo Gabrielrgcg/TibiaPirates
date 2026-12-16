@@ -1,0 +1,2472 @@
+{
+  "version": 1,
+  "maxFittings": 47,
+  "aliases": {
+    "merry-sheep": "carlin-ewe",
+    "sunny-lion": "darama-lion",
+    "moby-whale": "svargrond-whale"
+  },
+  "classes": [
+    {
+      "id": "wooden-boat",
+      "name": "Wooden Boat",
+      "length": 9,
+      "beam": 5,
+      "family": "boat",
+      "price": 25000
+    },
+    {
+      "id": "caravel",
+      "name": "Caravel",
+      "length": 11,
+      "beam": 5,
+      "family": "caravel",
+      "price": 0
+    },
+    {
+      "id": "galleon",
+      "name": "Galleon",
+      "length": 15,
+      "beam": 7,
+      "family": "caravel",
+      "price": 75000
+    }
+  ],
+  "items": [
+    {
+      "id": "boat-steering-wheel",
+      "name": "Boat steering wheel",
+      "category": "Masts & Helm",
+      "model": "boat-steering-wheel",
+      "preview": "catalog/boat-steering-wheel.png",
+      "kind": "helm",
+      "mount": "quarterdeck",
+      "footprint": [
+        0.1755,
+        0.143
+      ],
+      "limit": 1,
+      "price": 0,
+      "included": true
+    },
+    {
+      "id": "mast-short-open",
+      "name": "Short mast - open",
+      "category": "Masts & Helm",
+      "model": "mast-short-open",
+      "preview": "catalog/mast-short-open.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.16,
+        0.16
+      ],
+      "limit": 2,
+      "price": 0,
+      "included": true,
+      "foldedModel": "mast-short-folded"
+    },
+    {
+      "id": "mast-tall-open",
+      "name": "Tall mast - open",
+      "category": "Masts & Helm",
+      "model": "mast-tall-open",
+      "preview": "catalog/mast-tall-open.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.16,
+        0.16
+      ],
+      "limit": 2,
+      "price": 0,
+      "included": true,
+      "foldedModel": "mast-tall-folded"
+    },
+    {
+      "id": "lateen-short",
+      "name": "Short Mast - Triangular Sail",
+      "category": "Sails",
+      "model": "lateen-short",
+      "preview": "catalog/lateen-short.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.16,
+        0.16
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "construction-lateen-short-folded"
+    },
+    {
+      "id": "lateen-tall",
+      "name": "Tall Mast - Triangular Sail",
+      "category": "Sails",
+      "model": "lateen-tall",
+      "preview": "catalog/lateen-tall.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.16,
+        0.16
+      ],
+      "limit": 2,
+      "price": 0,
+      "included": true,
+      "foldedModel": "construction-lateen-tall-folded"
+    },
+    {
+      "id": "cannon-small",
+      "name": "Small Cannon",
+      "category": "Weapons",
+      "model": "cannon-small",
+      "preview": "catalog/cannon-small.png",
+      "kind": "cannon",
+      "mount": "rail",
+      "footprint": [
+        0.4,
+        0.34
+      ],
+      "limit": 6,
+      "price": 2500,
+      "included": false
+    },
+    {
+      "id": "cannon-large",
+      "name": "Large Cannon",
+      "category": "Weapons",
+      "model": "cannon-large",
+      "preview": "catalog/cannon-large.png",
+      "kind": "cannon",
+      "mount": "rail",
+      "footprint": [
+        0.4,
+        0.34
+      ],
+      "limit": 6,
+      "price": 2500,
+      "included": false
+    },
+    {
+      "id": "harpoon-small",
+      "name": "Small Harpoon Launcher",
+      "category": "Weapons",
+      "model": "harpoon-small",
+      "preview": "catalog/harpoon-small.png",
+      "kind": "harpoon",
+      "mount": "rail",
+      "footprint": [
+        0.36,
+        0.36
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false
+    },
+    {
+      "id": "harpoon-large",
+      "name": "Large Harpoon Launcher",
+      "category": "Weapons",
+      "model": "harpoon-large",
+      "preview": "catalog/harpoon-large.png",
+      "kind": "harpoon",
+      "mount": "rail",
+      "footprint": [
+        0.36,
+        0.36
+      ],
+      "limit": 2,
+      "price": 0,
+      "included": true
+    },
+    {
+      "id": "anchor-rope",
+      "name": "Anchor · Rope",
+      "category": "Anchors & Rudder",
+      "model": "anchor-rope",
+      "preview": "catalog/anchor-rope.png",
+      "kind": "anchor",
+      "mount": "rail",
+      "footprint": [
+        0.29,
+        0.22
+      ],
+      "limit": 2,
+      "price": 0,
+      "included": true
+    },
+    {
+      "id": "anchor-chain",
+      "name": "Anchor · Chain",
+      "category": "Anchors & Rudder",
+      "model": "anchor-chain",
+      "preview": "catalog/anchor-chain.png",
+      "kind": "anchor",
+      "mount": "rail",
+      "footprint": [
+        0.29,
+        0.22
+      ],
+      "limit": 2,
+      "price": 0,
+      "included": true
+    },
+    {
+      "id": "rudder",
+      "name": "Stern Rudder",
+      "category": "Anchors & Rudder",
+      "model": "rudder",
+      "preview": "catalog/rudder.png",
+      "kind": "rudder",
+      "mount": "stern",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 0,
+      "included": true
+    },
+    {
+      "id": "iron-ram",
+      "name": "Iron Spear Ram",
+      "category": "Figureheads",
+      "model": "iron-ram",
+      "preview": "catalog/iron-ram.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "carlin-ewe",
+      "name": "Carlin Ewe",
+      "category": "Figureheads",
+      "model": "carlin-ewe",
+      "preview": "catalog/carlin-ewe.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "darama-lion",
+      "name": "Darama Lion",
+      "category": "Figureheads",
+      "model": "darama-lion",
+      "preview": "catalog/darama-lion.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "svargrond-whale",
+      "name": "Svargrond Whale",
+      "category": "Figureheads",
+      "model": "svargrond-whale",
+      "preview": "catalog/svargrond-whale.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "red-dragon",
+      "name": "Red Dragon",
+      "category": "Figureheads",
+      "model": "red-dragon",
+      "preview": "catalog/red-dragon.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "viking-dragon",
+      "name": "Viking Dragon",
+      "category": "Figureheads",
+      "model": "viking-dragon",
+      "preview": "catalog/viking-dragon.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "eagle",
+      "name": "Golden Eagle",
+      "category": "Figureheads",
+      "model": "eagle",
+      "preview": "catalog/eagle.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken",
+      "category": "Figureheads",
+      "model": "kraken",
+      "preview": "catalog/kraken.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "mermaid",
+      "name": "Mermaid",
+      "category": "Figureheads",
+      "model": "mermaid",
+      "preview": "catalog/mermaid.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "sea-horse",
+      "name": "Sea Horse",
+      "category": "Figureheads",
+      "model": "sea-horse",
+      "preview": "catalog/sea-horse.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "swan",
+      "name": "White Swan",
+      "category": "Figureheads",
+      "model": "swan",
+      "preview": "catalog/swan.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "pirate-skull",
+      "name": "Pirate Skull",
+      "category": "Figureheads",
+      "model": "pirate-skull",
+      "preview": "catalog/pirate-skull.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "sail-skull",
+      "name": "Black Skull Sail",
+      "category": "Sails",
+      "model": "sail-skull",
+      "preview": "catalog/sail-skull.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.16,
+        0.16
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "sail-skull-folded"
+    },
+    {
+      "id": "lookout-mast",
+      "name": "Lookout Mast & Crow Nest",
+      "category": "Masts & Flags",
+      "model": "lookout-mast",
+      "preview": "catalog/lookout-mast.png",
+      "kind": "lookout",
+      "mount": "deck",
+      "footprint": [
+        0.2,
+        0.2
+      ],
+      "limit": 1,
+      "price": 5000,
+      "included": false,
+      "nest": {
+        "x": 0.00048828125,
+        "y": 0.000244140625,
+        "z": 3.9844970703125
+      }
+    },
+    {
+      "id": "pirate-flagpole",
+      "name": "Tall Pirate Flagpole",
+      "category": "Masts & Flags",
+      "model": "pirate-flagpole",
+      "preview": "catalog/pirate-flagpole.png",
+      "kind": "decoration",
+      "mount": "deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "bowsprit",
+      "name": "Long Bowsprit",
+      "category": "Deck Fittings",
+      "model": "bowsprit",
+      "preview": "catalog/bowsprit.png",
+      "kind": "decoration",
+      "mount": "bow",
+      "footprint": [
+        0.15,
+        0.15
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "lantern-iron",
+      "name": "Iron Stern Lantern",
+      "category": "Lanterns",
+      "model": "lantern-iron",
+      "preview": "catalog/lantern-iron.png",
+      "kind": "decoration",
+      "mount": "stern-deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "lantern-royal",
+      "name": "Royal Stern Lantern",
+      "category": "Lanterns",
+      "model": "lantern-royal",
+      "preview": "catalog/lantern-royal.png",
+      "kind": "decoration",
+      "mount": "stern-deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "lantern-ghost",
+      "name": "Ghost Green Lantern",
+      "category": "Ghost Ship",
+      "model": "lantern-ghost",
+      "preview": "catalog/lantern-ghost.png",
+      "kind": "decoration",
+      "mount": "stern-deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "boarding-plank",
+      "name": "Hinged Boarding Plank",
+      "category": "Deck Fittings",
+      "model": "boarding-plank",
+      "preview": "catalog/boarding-plank.png",
+      "kind": "decoration",
+      "mount": "rail",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "ship-bell",
+      "name": "Bronze Ship Bell",
+      "category": "Deck Fittings",
+      "model": "ship-bell",
+      "preview": "catalog/ship-bell.png",
+      "kind": "decoration",
+      "mount": "deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "capstan",
+      "name": "Deck Capstan",
+      "category": "Deck Fittings",
+      "model": "capstan",
+      "preview": "catalog/capstan.png",
+      "kind": "decoration",
+      "mount": "deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "shield-rail",
+      "name": "Viking Shield Rail",
+      "category": "Deck Fittings",
+      "model": "shield-rail",
+      "preview": "catalog/shield-rail.png",
+      "kind": "decoration",
+      "mount": "rail",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "barrel-rack",
+      "name": "Cargo Barrel Rack",
+      "category": "Cargo",
+      "model": "barrel-rack",
+      "preview": "catalog/barrel-rack.png",
+      "kind": "decoration",
+      "mount": "deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "tied-crates",
+      "name": "Lashed Cargo Crates",
+      "category": "Cargo",
+      "model": "tied-crates",
+      "preview": "catalog/tied-crates.png",
+      "kind": "decoration",
+      "mount": "deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "cannonball-stack",
+      "name": "Cannonball Pyramid",
+      "category": "Cargo",
+      "model": "cannonball-stack",
+      "preview": "catalog/cannonball-stack.png",
+      "kind": "decoration",
+      "mount": "deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "treasure-chest",
+      "name": "Ironbound Treasure Chest",
+      "category": "Cargo",
+      "model": "treasure-chest",
+      "preview": "catalog/treasure-chest.png",
+      "kind": "decoration",
+      "mount": "deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "captain-cabin",
+      "name": "Captain Cabin & Balcony",
+      "category": "Cabins",
+      "model": "captain-cabin",
+      "preview": "catalog/captain-cabin.png",
+      "kind": "decoration",
+      "mount": "stern-deck",
+      "footprint": [
+        0.58,
+        0.58
+      ],
+      "limit": 1,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "broken-mast",
+      "name": "Broken Ghost Mast",
+      "category": "Ghost Ship",
+      "model": "broken-mast",
+      "preview": "catalog/broken-mast.png",
+      "kind": "decoration",
+      "mount": "deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "skeletal-rig",
+      "name": "Skeletal Bare Rig",
+      "category": "Ghost Ship",
+      "model": "skeletal-rig",
+      "preview": "catalog/skeletal-rig.png",
+      "kind": "decoration",
+      "mount": "deck",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 8,
+      "price": 500,
+      "included": false
+    },
+    {
+      "id": "sail-ghost",
+      "name": "Shredded Ghost Sail",
+      "category": "Ghost Ship",
+      "model": "sail-ghost",
+      "preview": "catalog/sail-ghost.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.16,
+        0.16
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "sail-ghost-folded"
+    },
+    {
+      "id": "sail-kraken",
+      "name": "Kraken Crest Sail",
+      "category": "Sails",
+      "model": "sail-kraken",
+      "preview": "catalog/sail-kraken.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.16,
+        0.16
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "sail-kraken-folded"
+    },
+    {
+      "id": "sail-dragon",
+      "name": "Dragon Crest Sail",
+      "category": "Sails",
+      "model": "sail-dragon",
+      "preview": "catalog/sail-dragon.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.16,
+        0.16
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "sail-dragon-folded"
+    },
+    {
+      "id": "sail-lion",
+      "name": "Royal Lion Sail",
+      "category": "Sails",
+      "model": "sail-lion",
+      "preview": "catalog/sail-lion.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.16,
+        0.16
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "sail-lion-folded"
+    },
+    {
+      "id": "sail-rune",
+      "name": "Glowing Rune Sail",
+      "category": "Sails",
+      "model": "sail-rune",
+      "preview": "catalog/sail-rune.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.16,
+        0.16
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "sail-rune-folded"
+    },
+    {
+      "id": "repair-chest",
+      "name": "Repair Chest",
+      "category": "Deck Cargo",
+      "kind": "repair",
+      "mount": "deck",
+      "model": "repair-chest",
+      "footprint": [
+        0.39,
+        0.28
+      ],
+      "limit": 1,
+      "price": 0,
+      "included": true,
+      "retired": true
+    },
+    {
+      "id": "cannon-piercing",
+      "name": "Piercing Ball Cannon",
+      "category": "Weapons",
+      "model": "cannon-piercing",
+      "preview": "damage/cannon-piercing.png",
+      "kind": "cannon",
+      "mount": "rail",
+      "footprint": [
+        0.4,
+        0.34
+      ],
+      "limit": 6,
+      "price": 2500,
+      "included": false,
+      "shotType": "piercing"
+    },
+    {
+      "id": "pirate-heavy-mortar",
+      "name": "Heavy Mortar",
+      "category": "Weapons",
+      "model": "pirate-heavy-mortar",
+      "preview": "mortar/preview.png",
+      "kind": "mortar",
+      "mount": "deck",
+      "footprint": [
+        0.6,
+        0.6
+      ],
+      "limit": 1,
+      "price": 0,
+      "included": true
+    },
+    {
+      "id": "construction-lateen-caravel-open",
+      "name": "Caravel lateen - open",
+      "category": "Sails",
+      "model": "construction-lateen-caravel-open",
+      "preview": "ship-construction/lateen-caravel-open.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.22627416997969524,
+        0.22627416997969524
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "construction-lateen-caravel-folded",
+      "sailArea": 16,
+      "tier": 2
+    },
+    {
+      "id": "construction-lateen-large-open",
+      "name": "Large ship lateen - open",
+      "category": "Sails",
+      "model": "construction-lateen-large-open",
+      "preview": "ship-construction/lateen-large-open.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.27712812921102037,
+        0.27712812921102037
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "construction-lateen-large-folded",
+      "sailArea": 36,
+      "tier": 3
+    },
+    {
+      "id": "construction-square-caravel-open",
+      "name": "Caravel square - open",
+      "category": "Sails",
+      "model": "construction-square-caravel-open",
+      "preview": "ship-construction/square-caravel-open.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.22627416997969524,
+        0.22627416997969524
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "construction-square-caravel-folded",
+      "sailArea": 16,
+      "tier": 2
+    },
+    {
+      "id": "construction-square-large-open",
+      "name": "Large ship square - open",
+      "category": "Sails",
+      "model": "construction-square-large-open",
+      "preview": "ship-construction/square-large-open.png",
+      "kind": "rigging",
+      "mount": "mast",
+      "footprint": [
+        0.27712812921102037,
+        0.27712812921102037
+      ],
+      "limit": 2,
+      "price": 2500,
+      "included": false,
+      "foldedModel": "construction-square-large-folded",
+      "sailArea": 36,
+      "tier": 3
+    },
+    {
+      "id": "construction-rudder-large",
+      "name": "Rudder - enlarged blade",
+      "category": "Anchors & Rudder",
+      "model": "construction-rudder-large",
+      "preview": "ship-construction/rudder-large.png",
+      "kind": "rudder",
+      "mount": "stern",
+      "footprint": [
+        0.28,
+        0.28
+      ],
+      "limit": 1,
+      "price": 0,
+      "included": true
+    }
+  ],
+  "defaults": {
+    "wooden-boat": {
+      "classId": "wooden-boat",
+      "fittings": [
+        {
+          "id": "helm",
+          "model": "boat-steering-wheel",
+          "x": -3.682,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "rudder",
+          "model": "rudder",
+          "x": -5.359,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "rigging-a",
+          "model": "mast-short-open",
+          "x": -2.291,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "rigging",
+          "model": "lateen-tall",
+          "x": 1.145,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "anchor-port",
+          "model": "anchor-rope",
+          "x": -3.682,
+          "y": -2.1,
+          "rotation": 0
+        },
+        {
+          "id": "anchor-starboard",
+          "model": "anchor-chain",
+          "x": -3.682,
+          "y": 2.1,
+          "rotation": 180
+        },
+        {
+          "id": "port-0",
+          "model": "cannon-small",
+          "x": -1.636,
+          "y": -2.15,
+          "rotation": -90
+        },
+        {
+          "id": "starboard-0",
+          "model": "cannon-small",
+          "x": -1.636,
+          "y": 2.15,
+          "rotation": 90
+        },
+        {
+          "id": "port-1",
+          "model": "cannon-small",
+          "x": 0,
+          "y": -2.15,
+          "rotation": -90
+        },
+        {
+          "id": "starboard-1",
+          "model": "cannon-small",
+          "x": 0,
+          "y": 2.15,
+          "rotation": 90
+        },
+        {
+          "id": "port-2",
+          "model": "cannon-small",
+          "x": 1.636,
+          "y": -2.15,
+          "rotation": -90
+        },
+        {
+          "id": "starboard-2",
+          "model": "cannon-small",
+          "x": 1.636,
+          "y": 2.15,
+          "rotation": 90
+        },
+        {
+          "id": "harpoon-port",
+          "model": "harpoon-large",
+          "x": 2.864,
+          "y": -1.15,
+          "rotation": -45
+        },
+        {
+          "id": "harpoon-starboard",
+          "model": "harpoon-large",
+          "x": 2.864,
+          "y": 1.15,
+          "rotation": 45
+        }
+      ]
+    },
+    "caravel": {
+      "classId": "caravel",
+      "fittings": [
+        {
+          "id": "helm",
+          "model": "boat-steering-wheel",
+          "x": -4.5,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "rudder",
+          "model": "rudder",
+          "x": -6.55,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "rigging-a",
+          "model": "mast-short-open",
+          "x": -2.8,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "rigging",
+          "model": "lateen-tall",
+          "x": 1.4,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "anchor-port",
+          "model": "anchor-rope",
+          "x": -4.5,
+          "y": -2.1,
+          "rotation": 0
+        },
+        {
+          "id": "anchor-starboard",
+          "model": "anchor-chain",
+          "x": -4.5,
+          "y": 2.1,
+          "rotation": 180
+        },
+        {
+          "id": "port-0",
+          "model": "cannon-small",
+          "x": -2,
+          "y": -2.15,
+          "rotation": -90
+        },
+        {
+          "id": "starboard-0",
+          "model": "cannon-small",
+          "x": -2,
+          "y": 2.15,
+          "rotation": 90
+        },
+        {
+          "id": "port-1",
+          "model": "cannon-small",
+          "x": 0,
+          "y": -2.15,
+          "rotation": -90
+        },
+        {
+          "id": "starboard-1",
+          "model": "cannon-small",
+          "x": 0,
+          "y": 2.15,
+          "rotation": 90
+        },
+        {
+          "id": "port-2",
+          "model": "cannon-small",
+          "x": 2,
+          "y": -2.15,
+          "rotation": -90
+        },
+        {
+          "id": "starboard-2",
+          "model": "cannon-small",
+          "x": 2,
+          "y": 2.15,
+          "rotation": 90
+        },
+        {
+          "id": "harpoon-port",
+          "model": "harpoon-large",
+          "x": 3.5,
+          "y": -1.15,
+          "rotation": -45
+        },
+        {
+          "id": "harpoon-starboard",
+          "model": "harpoon-large",
+          "x": 3.5,
+          "y": 1.15,
+          "rotation": 45
+        },
+        {
+          "id": "mortar",
+          "model": "pirate-heavy-mortar",
+          "x": -1,
+          "y": -0.9,
+          "rotation": 0
+        }
+      ]
+    },
+    "galleon": {
+      "classId": "galleon",
+      "fittings": [
+        {
+          "id": "helm",
+          "model": "boat-steering-wheel",
+          "x": -6.136,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "rudder",
+          "model": "rudder",
+          "x": -8.932,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "rigging-a",
+          "model": "mast-short-open",
+          "x": -3.818,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "rigging",
+          "model": "lateen-tall",
+          "x": 1.909,
+          "y": 0,
+          "rotation": 0
+        },
+        {
+          "id": "anchor-port",
+          "model": "anchor-rope",
+          "x": -6.136,
+          "y": -2.94,
+          "rotation": 0
+        },
+        {
+          "id": "anchor-starboard",
+          "model": "anchor-chain",
+          "x": -6.136,
+          "y": 2.94,
+          "rotation": 180
+        },
+        {
+          "id": "port-0",
+          "model": "cannon-small",
+          "x": -2.727,
+          "y": -3.01,
+          "rotation": -90
+        },
+        {
+          "id": "starboard-0",
+          "model": "cannon-small",
+          "x": -2.727,
+          "y": 3.01,
+          "rotation": 90
+        },
+        {
+          "id": "port-1",
+          "model": "cannon-small",
+          "x": 0,
+          "y": -3.01,
+          "rotation": -90
+        },
+        {
+          "id": "starboard-1",
+          "model": "cannon-small",
+          "x": 0,
+          "y": 3.01,
+          "rotation": 90
+        },
+        {
+          "id": "port-2",
+          "model": "cannon-small",
+          "x": 2.727,
+          "y": -3.01,
+          "rotation": -90
+        },
+        {
+          "id": "starboard-2",
+          "model": "cannon-small",
+          "x": 2.727,
+          "y": 3.01,
+          "rotation": 90
+        },
+        {
+          "id": "harpoon-port",
+          "model": "harpoon-large",
+          "x": 4.773,
+          "y": -1.61,
+          "rotation": -45
+        },
+        {
+          "id": "harpoon-starboard",
+          "model": "harpoon-large",
+          "x": 4.773,
+          "y": 1.61,
+          "rotation": 45
+        },
+        {
+          "id": "mortar",
+          "model": "pirate-heavy-mortar",
+          "x": -1,
+          "y": -0.9,
+          "rotation": 0
+        }
+      ]
+    }
+  },
+  "inventory": [
+    {
+      "id": "ship-hulls-24/boat-side",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-boat-side",
+      "name": "Wooden boat side",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/boat-side.aseprite",
+      "sourceSha256": "9773e5ec21e641b71cc149925b282ff2d60edab88ae9abcc9997c31bdd3b56e2",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "boat-side",
+      "recipe": "ship-hulls-24/boat-side-model.json",
+      "recipeSha256": "3ead3186e115847f7f5875f00e1343858dd41ea9b9afa40d1a683516bf2c050f",
+      "preview": "catalog/boat-side.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/boat-corner",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-boat-corner",
+      "name": "Wooden boat corner",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/boat-corner.aseprite",
+      "sourceSha256": "72edbcf8212a60c7b316137a42af659850e9f784b8494dbd13161dc35c026b5d",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "boat-corner",
+      "recipe": "ship-hulls-24/boat-corner-model.json",
+      "recipeSha256": "38100146fc3a42fe6940dd26f38716f4840f0b4c6b8e13e25d9c1d274f3db3e2",
+      "preview": "catalog/boat-corner.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/boat-diagonal",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-boat-diagonal",
+      "name": "Wooden boat diagonal",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/boat-diagonal.aseprite",
+      "sourceSha256": "35b6b7193d2753bc40755fe38f1e09187e6996fe0bd1f413325ca523f5700f90",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "boat-diagonal",
+      "recipe": "ship-hulls-24/boat-diagonal-model.json",
+      "recipeSha256": "49f156e6cc345e229871d170f5658e27849c835492a5628c63723e4fcbfce5dd",
+      "preview": "catalog/boat-diagonal.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/boat-bow",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-boat-bow",
+      "name": "Wooden boat bow",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/boat-bow.aseprite",
+      "sourceSha256": "22197740ce9f393c4ded57e7633707d2c97d37318885e06638c2e618576ea70c",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "boat-bow",
+      "recipe": "ship-hulls-24/boat-bow-model.json",
+      "recipeSha256": "e24e6275ced271a171d8f0b10c4adaf6d820d67b1b8c6128a0a0fcb9c8310404",
+      "preview": "catalog/boat-bow.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/boat-stern",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-boat-stern",
+      "name": "Wooden boat stern",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/boat-stern.aseprite",
+      "sourceSha256": "b469e907f201f0bb1e824a536efd7eb97d99d6e2a574f9b22feec1a1e6a2bc2c",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "boat-stern",
+      "recipe": "ship-hulls-24/boat-stern-model.json",
+      "recipeSha256": "a7ef3e028d641041cd2380405a61947ddaeefac22feb7c39d5314a239e192b73",
+      "preview": "catalog/boat-stern.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/boat-slope",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-boat-slope",
+      "name": "Wooden boat slope",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/boat-slope.aseprite",
+      "sourceSha256": "4c80c32104fd25454fb01410661008d665476f2c5c8ddb1b2d7c474a85524f58",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "boat-slope",
+      "recipe": "ship-hulls-24/boat-slope-model.json",
+      "recipeSha256": "2432533dd44ffbf38ce69c56a1a5b46497ba270ff745ec28ee078942213a045c",
+      "preview": "catalog/boat-slope.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/boat-shoulder",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-boat-shoulder",
+      "name": "Wooden boat shoulder",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/boat-shoulder.aseprite",
+      "sourceSha256": "5311fd00dd3ef809a9d75b9311d8b14b67f3972662f264fdf118f60c9fa8363a",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "boat-shoulder",
+      "recipe": "ship-hulls-24/boat-shoulder-model.json",
+      "recipeSha256": "45ab6767195d3c9066b7717a1eaa5c48d9c08ace5d79ae15e117299dea1c1dd9",
+      "preview": "catalog/boat-shoulder.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/boat-shoulder-port",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-boat-shoulder-port",
+      "name": "Wooden boat shoulder-port",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/boat-shoulder-port.aseprite",
+      "sourceSha256": "ff09ce8f22df464ca4c64e0ce6a88bd57be0c12e31334372c68232aa7c52ef51",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "boat-shoulder-port",
+      "recipe": "ship-hulls-24/boat-shoulder-port-model.json",
+      "recipeSha256": "03ce54a8be266d680aa381083c7096d9168909ebef55ae674553db8cb6a28d5a",
+      "preview": "catalog/boat-shoulder-port.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/caravel-side",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-caravel-side",
+      "name": "Caravel side",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/caravel-side.aseprite",
+      "sourceSha256": "c03631765b1343ac913857d26878f9f8a0c5f51a79c64428e82c3f9e9f331dd9",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "caravel-side",
+      "recipe": "ship-hulls-24/caravel-side-model.json",
+      "recipeSha256": "0cb7a4da6d7e1ac1cbabed7513ba15808bbe8a0d607c59440cd09296a0181cf9",
+      "preview": "catalog/caravel-side.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/caravel-corner",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-caravel-corner",
+      "name": "Caravel corner",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/caravel-corner.aseprite",
+      "sourceSha256": "96977233fbee1c3a0637696f02d199ccfae255ef30bca4dbc6862a5997020a82",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "caravel-corner",
+      "recipe": "ship-hulls-24/caravel-corner-model.json",
+      "recipeSha256": "b3c47eab12f53756f4edc1252a0c4a6a1c026d2585cc617e79bcbcaf21079e6d",
+      "preview": "catalog/caravel-corner.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/caravel-diagonal",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-caravel-diagonal",
+      "name": "Caravel diagonal",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/caravel-diagonal.aseprite",
+      "sourceSha256": "7d628f24c3d79c82e7a97fcfa7eabc47c0232012a86734e2ef899b22ace1d23b",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "caravel-diagonal",
+      "recipe": "ship-hulls-24/caravel-diagonal-model.json",
+      "recipeSha256": "b5bb38c4238b54aa353a991babd27dd02a32ba60f79271a1e7985dbe04d2e626",
+      "preview": "catalog/caravel-diagonal.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/caravel-bow",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-caravel-bow",
+      "name": "Caravel bow",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/caravel-bow.aseprite",
+      "sourceSha256": "da8cec4c987553da6586b622259c25ec1b3c82dbbd8349c84f5e0cda4d329aac",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "caravel-bow",
+      "recipe": "ship-hulls-24/caravel-bow-model.json",
+      "recipeSha256": "0d91e8a94a71e3088cf965839f65c84c8f7f792019c8aa37e3c0174e9f75eae6",
+      "preview": "catalog/caravel-bow.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/caravel-stern",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-caravel-stern",
+      "name": "Caravel stern",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/caravel-stern.aseprite",
+      "sourceSha256": "3527d42bda253ed89b3f6fa58f69dc6769683bdd4dfef402c2e0236ec822b437",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "caravel-stern",
+      "recipe": "ship-hulls-24/caravel-stern-model.json",
+      "recipeSha256": "a2aaa0c9168595a6a1a703c2574b6c1b137edb02a43c7f1d114c87fb60e7ec2a",
+      "preview": "catalog/caravel-stern.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/caravel-slope",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-caravel-slope",
+      "name": "Caravel slope",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/caravel-slope.aseprite",
+      "sourceSha256": "2ab6cafed9c2cf82b3838aa035fc22e86441cbacc1e53303a4d79faeaf59e8c6",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "caravel-slope",
+      "recipe": "ship-hulls-24/caravel-slope-model.json",
+      "recipeSha256": "7be85ff8a27eca7cb9b1077817a97108ecbd1a00cf87d3779a01ef2f25ac5e3f",
+      "preview": "catalog/caravel-slope.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/caravel-shoulder",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-caravel-shoulder",
+      "name": "Caravel shoulder",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/caravel-shoulder.aseprite",
+      "sourceSha256": "972e2c1bf8f0d255ed36ca72db02414e16a0975fd2d15663c986a880b84a0213",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "caravel-shoulder",
+      "recipe": "ship-hulls-24/caravel-shoulder-model.json",
+      "recipeSha256": "6e3a4da36312a7871d3a7e726e72c2174c83570a34b39f460d2d341fbca8146d",
+      "preview": "catalog/caravel-shoulder.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hulls-24/caravel-shoulder-port",
+      "libraryId": "tibiacraft-nautical-ship-hulls-24-caravel-shoulder-port",
+      "name": "Caravel shoulder-port",
+      "category": "Hulls",
+      "source": "/game-assets/tibiacraft/ship-hulls-24/caravel-shoulder-port.aseprite",
+      "sourceSha256": "5b620590e948381478509c34319f293aa3902434140292f3f2eb4a622009c001",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "caravel-shoulder-port",
+      "recipe": "ship-hulls-24/caravel-shoulder-port-model.json",
+      "recipeSha256": "c8174e29eb2c3cf13db509c5315376b2db8918ed694d84a34f8db179e542d2d4",
+      "preview": "catalog/caravel-shoulder-port.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-props-24/boat-steering-wheel",
+      "libraryId": "tibiacraft-nautical-ship-props-24-boat-steering-wheel",
+      "name": "Boat steering wheel",
+      "category": "Masts & Helm",
+      "source": "/game-assets/tibiacraft/ship-props-24/boat-steering-wheel.aseprite",
+      "sourceSha256": "7bac6ce16b1af19216dc19e14704dcb2f925016393e096a2881e50d7df292232",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "boat-steering-wheel",
+      "recipe": "ship-props-24/boat-steering-wheel-model.json",
+      "recipeSha256": "e1fb9295acec1d5cbf2a65c62ad285448e75800537f841c90e14e240f4061aec",
+      "preview": "catalog/boat-steering-wheel.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-props-24/mast-short-open",
+      "libraryId": "tibiacraft-nautical-ship-props-24-mast-short-open",
+      "name": "Short mast - open",
+      "category": "Masts & Helm",
+      "source": "/game-assets/tibiacraft/ship-props-24/mast-short-open.aseprite",
+      "sourceSha256": "4cbce18264e0149cc7c26e07977058e60eb3002eefe3645a81234dc3ecab44e9",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "mast-short-open",
+      "recipe": "ship-props-24/mast-short-open-model.json",
+      "recipeSha256": "f098760375939299f4e40ce3fd8a59b61e587aeddb883009bac729c5129372ad",
+      "preview": "catalog/mast-short-open.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-props-24/mast-short-folded",
+      "libraryId": "tibiacraft-nautical-ship-props-24-mast-short-folded",
+      "name": "Short mast - folded",
+      "category": "Masts & Helm",
+      "source": "/game-assets/tibiacraft/ship-props-24/mast-short-folded.aseprite",
+      "sourceSha256": "43fbad65d25e9daff1187ead587ace73c81993ea44d4e87b518f534e4e06a1dc",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "mast-short-folded",
+      "recipe": "ship-props-24/mast-short-folded-model.json",
+      "recipeSha256": "e2ea5ed0237a490f89f75a65679a5ca2a278fd688a60caf2784acd4f00da9cd9",
+      "preview": "catalog/mast-short-folded.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-props-24/mast-tall-open",
+      "libraryId": "tibiacraft-nautical-ship-props-24-mast-tall-open",
+      "name": "Tall mast - open",
+      "category": "Masts & Helm",
+      "source": "/game-assets/tibiacraft/ship-props-24/mast-tall-open.aseprite",
+      "sourceSha256": "2d4e1cc386acd6501949aee92c8e5f3530b2f27be7a5e64e4bf16b7a8e89f66e",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "mast-tall-open",
+      "recipe": "ship-props-24/mast-tall-open-model.json",
+      "recipeSha256": "3667556445281e76e404a1843a70bb726308791c76e4414e28ca0e403f613e7f",
+      "preview": "catalog/mast-tall-open.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-props-24/mast-tall-folded",
+      "libraryId": "tibiacraft-nautical-ship-props-24-mast-tall-folded",
+      "name": "Tall mast - folded",
+      "category": "Masts & Helm",
+      "source": "/game-assets/tibiacraft/ship-props-24/mast-tall-folded.aseprite",
+      "sourceSha256": "0870251e0ad626bb61350c54aaf36969dae94a59d6bc4323f7669ecd28429de0",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "mast-tall-folded",
+      "recipe": "ship-props-24/mast-tall-folded-model.json",
+      "recipeSha256": "bd00f9825421093f934c96496f8cc211f50f53d0fc81df1b56be51aeeb0cb61a",
+      "preview": "catalog/mast-tall-folded.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "triangular-sails-24/lateen-short",
+      "libraryId": "tibiacraft-nautical-triangular-sails-24-lateen-short",
+      "name": "Short Mast - Triangular Sail",
+      "category": "Sails",
+      "source": "/game-assets/tibiacraft/triangular-sails-24/lateen-short.aseprite",
+      "sourceSha256": "0a3f04fe7b1ea562d70dc5b8b5671bcf934160d91a8006ba8420ed4a23bc067d",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "lateen-short",
+      "recipe": "triangular-sails-24/lateen-short-model.json",
+      "recipeSha256": "2074b7ffab40822bea217f8b436be459fae5e64eb9dfc5e21f8db0478acb5b6b",
+      "preview": "catalog/lateen-short.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "triangular-sails-24/lateen-tall",
+      "libraryId": "tibiacraft-nautical-triangular-sails-24-lateen-tall",
+      "name": "Tall Mast - Triangular Sail",
+      "category": "Sails",
+      "source": "/game-assets/tibiacraft/triangular-sails-24/lateen-tall.aseprite",
+      "sourceSha256": "abd01e2e6f005b56834a4e105587bb6ce70b88e44ffc8dd248cfa4657dbaff64",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "lateen-tall",
+      "recipe": "triangular-sails-24/lateen-tall-model.json",
+      "recipeSha256": "beabb3639d63e97f801bb8021ebb2a1aa557c0b05738351223a074d190056730",
+      "preview": "catalog/lateen-tall.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-weapons-24/cannon-small",
+      "libraryId": "tibiacraft-nautical-ship-weapons-24-cannon-small",
+      "name": "Small Cannon",
+      "category": "Weapons",
+      "source": "/game-assets/tibiacraft/ship-weapons-24/cannon-small.aseprite",
+      "sourceSha256": "cc9e1be925f35c61a95914f02bbc149d5bdd9c14eed0b4caba7356f6ff6b7e02",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "cannon-small",
+      "recipe": "ship-weapons-24/cannon-small-model.json",
+      "recipeSha256": "8faabe48da9928a2128c1e7107dbddd086fc590254ce386970a3d313017fc9eb",
+      "preview": "catalog/cannon-small.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-weapons-24/cannon-large",
+      "libraryId": "tibiacraft-nautical-ship-weapons-24-cannon-large",
+      "name": "Large Cannon",
+      "category": "Weapons",
+      "source": "/game-assets/tibiacraft/ship-weapons-24/cannon-large.aseprite",
+      "sourceSha256": "4c44c310e89a330b506e6765404bffb115f08a482bb90e84391f761a7bc5125d",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "cannon-large",
+      "recipe": "ship-weapons-24/cannon-large-model.json",
+      "recipeSha256": "2c21269e5836d2f0af919144bd05a9f2b6da0923b8c821469cd5beca9da035c0",
+      "preview": "catalog/cannon-large.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-weapons-24/harpoon-small",
+      "libraryId": "tibiacraft-nautical-ship-weapons-24-harpoon-small",
+      "name": "Small Harpoon Launcher",
+      "category": "Weapons",
+      "source": "/game-assets/tibiacraft/ship-weapons-24/harpoon-small.aseprite",
+      "sourceSha256": "abfa298c59758d83a4849b3e72b29918206914cd99ebad8a430f37081ae75693",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "harpoon-small",
+      "recipe": "ship-weapons-24/harpoon-small-model.json",
+      "recipeSha256": "8e0fd6fa2c8458f5b50471c80a4cd3ed1ae2cba4d96f542bad8f098dddf7651b",
+      "preview": "catalog/harpoon-small.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-weapons-24/harpoon-large",
+      "libraryId": "tibiacraft-nautical-ship-weapons-24-harpoon-large",
+      "name": "Large Harpoon Launcher",
+      "category": "Weapons",
+      "source": "/game-assets/tibiacraft/ship-weapons-24/harpoon-large.aseprite",
+      "sourceSha256": "455ba46d211fb0b223001ba26a802047643106e61b29a9cdd07d901d2d2779b5",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "harpoon-large",
+      "recipe": "ship-weapons-24/harpoon-large-model.json",
+      "recipeSha256": "ed1d024c9ff266a8124d35d655fdef09f6e32aabadbb46ecf125df5223e4347b",
+      "preview": "catalog/harpoon-large.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-hardware-24/anchor-rope",
+      "libraryId": "tibiacraft-nautical-ship-hardware-24-anchor-rope",
+      "name": "Anchor · Rope",
+      "category": "Anchors & Rudder",
+      "source": "/game-assets/tibiacraft/ship-hardware-24/anchor-rope.aseprite",
+      "sourceSha256": "4dd5fd898e897b2e577b77212da2bd641fe357a94f8651ce77015de78ff57882",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "anchor-rope",
+      "recipe": "ship-hardware-24/anchor-rope-model.json",
+      "recipeSha256": "1d57d059543f4224cd8248bd59379671477c494ef3c81c362dfdfe9d18081de4",
+      "preview": "catalog/anchor-rope.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-hardware-24/anchor-chain",
+      "libraryId": "tibiacraft-nautical-ship-hardware-24-anchor-chain",
+      "name": "Anchor · Chain",
+      "category": "Anchors & Rudder",
+      "source": "/game-assets/tibiacraft/ship-hardware-24/anchor-chain.aseprite",
+      "sourceSha256": "b57ffa7ca54fe7651e555977e7cb92ef2d6b22ddd4a1e22f20355866247e1871",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "anchor-chain",
+      "recipe": "ship-hardware-24/anchor-chain-model.json",
+      "recipeSha256": "99aa9c359282e7b12707932a55c7bcc199ccc92df4c4a2366f2347699c517b59",
+      "preview": "catalog/anchor-chain.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-hardware-24/anchor-body",
+      "libraryId": "tibiacraft-nautical-ship-hardware-24-anchor-body",
+      "name": "Admiralty Anchor",
+      "category": "Anchors & Rudder",
+      "source": "/game-assets/tibiacraft/ship-hardware-24/anchor-body.aseprite",
+      "sourceSha256": "341e817260ca1da57075ce36136414de50bd6498aeed6ec0432ba1edcc884f20",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "anchor-body",
+      "recipe": "ship-hardware-24/anchor-body-model.json",
+      "recipeSha256": "2533acaf2bec00c428810db74c6c50a19628d6c437d13576348b1608eead8401",
+      "preview": "catalog/anchor-body.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "ship-hardware-24/rudder",
+      "libraryId": "tibiacraft-nautical-ship-hardware-24-rudder",
+      "name": "Stern Rudder",
+      "category": "Anchors & Rudder",
+      "source": "/game-assets/tibiacraft/ship-hardware-24/rudder.aseprite",
+      "sourceSha256": "4d5289301c04f56958e0b2ab344c1ae909674ece3a86aaafc6f692705a283612",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "rudder",
+      "recipe": "ship-hardware-24/rudder-model.json",
+      "recipeSha256": "a3a9c934c91214c273e3c32300cecda9dac02c91b673061cf12259cac06c32ef",
+      "preview": "catalog/rudder.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/iron-ram",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-iron-ram",
+      "name": "Iron Spear Ram",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/iron-ram.aseprite",
+      "sourceSha256": "bc56d4cefb3c64e4244b3ec44d093aa52c5d868f0da6227b40bc14e8a77e3484",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "iron-ram",
+      "recipe": "ship-prows-24/iron-ram-model.json",
+      "recipeSha256": "5bcd43e92d49aaf06f45010a5f0cc28559ee2b1d93801c1e1ecf6fe2b2f2562c",
+      "preview": "catalog/iron-ram.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/carlin-ewe",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-merry-sheep",
+      "name": "Carlin Ewe",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/merry-sheep.aseprite",
+      "sourceSha256": "64d7142ad68d1084215447ffd1bdf0a944540e3bdcc50fd60f11a52c38107225",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "carlin-ewe",
+      "recipe": "ship-prows-24/merry-sheep-model.json",
+      "recipeSha256": "1f30c816faa63a472b0eb0130b78b5a7ef88ae3440ff5ea26fa8a11899cc87b3",
+      "preview": "catalog/carlin-ewe.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/darama-lion",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-sunny-lion",
+      "name": "Darama Lion",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/sunny-lion.aseprite",
+      "sourceSha256": "1f1c404550f659a487c3b145574672ee7870f879dce98a07efa57348f482bde0",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "darama-lion",
+      "recipe": "ship-prows-24/sunny-lion-model.json",
+      "recipeSha256": "6b2ae8e93176940905c65450c018228d814a3a58688329e7b80bfd8dd1742741",
+      "preview": "catalog/darama-lion.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/svargrond-whale",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-moby-whale",
+      "name": "Svargrond Whale",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/moby-whale.aseprite",
+      "sourceSha256": "f4dc1871fa44e4553b36dc1c41d943e06e0d6174d3d7b533ca850b78d75c501b",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "svargrond-whale",
+      "recipe": "ship-prows-24/moby-whale-model.json",
+      "recipeSha256": "ed822fadfba057a1ce72cde06ed6fe39b394c46b59bfa47c2e6d14b19f30f3bc",
+      "preview": "catalog/svargrond-whale.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/red-dragon",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-red-dragon",
+      "name": "Red Dragon",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/red-dragon.aseprite",
+      "sourceSha256": "c99334e097d79110139220d98f151e68dffd088333c07e880915399c6a1396e0",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "red-dragon",
+      "recipe": "ship-prows-24/red-dragon-model.json",
+      "recipeSha256": "27c273bcd4117a865f15581ba256457a31d4ca1dc38e35e9d167a3ef8e5e0e6d",
+      "preview": "catalog/red-dragon.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/viking-dragon",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-viking-dragon",
+      "name": "Viking Dragon",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/viking-dragon.aseprite",
+      "sourceSha256": "c20f0a34f19f3811b2b778614ecaeff351d373d2f64e8f166eb4fba27e623cb9",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "viking-dragon",
+      "recipe": "ship-prows-24/viking-dragon-model.json",
+      "recipeSha256": "87bd2b78ae7923f72d5a56ee08d7dde26277a07ce598d7db1d7f37a1c8fd39ab",
+      "preview": "catalog/viking-dragon.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/eagle",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-eagle",
+      "name": "Golden Eagle",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/eagle.aseprite",
+      "sourceSha256": "115af68e2ea0da8900f81852832104c0b69900a7d53c3daafce2e92c6a42c048",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "eagle",
+      "recipe": "ship-prows-24/eagle-model.json",
+      "recipeSha256": "6140278ac3751a30aee854617467b142819504ea6aaad7f95eb9bb63f4f2f465",
+      "preview": "catalog/eagle.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/kraken",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-kraken",
+      "name": "Kraken",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/kraken.aseprite",
+      "sourceSha256": "52a71b6265304a9dfc9ec8f057bf1182d1a6b5f37d0a6410b919789db040a96a",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "kraken",
+      "recipe": "ship-prows-24/kraken-model.json",
+      "recipeSha256": "677faf67e4e744f6fbd2c8728618bce6831e27c3cc239da5ae36e6e0ac177c81",
+      "preview": "catalog/kraken.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/mermaid",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-mermaid",
+      "name": "Mermaid",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/mermaid.aseprite",
+      "sourceSha256": "8022d8dc0013e96cba77c8fdca35db8821edb43f05d581a8c18dac9defc6f015",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "mermaid",
+      "recipe": "ship-prows-24/mermaid-model.json",
+      "recipeSha256": "1d674b1b525e8300b6c5a02df7fc45b5d48a5d18c88dae94d5bb2292413c8ee0",
+      "preview": "catalog/mermaid.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/sea-horse",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-sea-horse",
+      "name": "Sea Horse",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/sea-horse.aseprite",
+      "sourceSha256": "2d0a42de2eaec88fc38e000fa9868ae12d672f13ec2ce8e585b2a6eb0d238523",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "sea-horse",
+      "recipe": "ship-prows-24/sea-horse-model.json",
+      "recipeSha256": "5378cf0e2626af5de5a6829da9b03c9cd7723f96f505d242025ab74154b3d6b4",
+      "preview": "catalog/sea-horse.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/swan",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-swan",
+      "name": "White Swan",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/swan.aseprite",
+      "sourceSha256": "e594506a46eba67fbe1fb212d5cc8727f6e63c6d56d7591649139b07d48be371",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "swan",
+      "recipe": "ship-prows-24/swan-model.json",
+      "recipeSha256": "ca2e6540acaa3f6c7f95f9f2aba7082fc13bee34673ab5aad0c4b1cda6521ebd",
+      "preview": "catalog/swan.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "ship-prows-24/pirate-skull",
+      "libraryId": "tibiacraft-nautical-ship-prows-24-pirate-skull",
+      "name": "Pirate Skull",
+      "category": "Figureheads",
+      "source": "/game-assets/tibiacraft/ship-prows-24/pirate-skull.aseprite",
+      "sourceSha256": "793d1f305ea33e32937e413043e94b9980e9656691f9bb9aac547d5c743c0e54",
+      "width": 192,
+      "height": 192,
+      "frames": 24,
+      "model": "pirate-skull",
+      "recipe": "ship-prows-24/pirate-skull-model.json",
+      "recipeSha256": "c23a3a96153c54bd3bcc0b130aa96fdc8b0edf0965dd9623709e67fccdb5efcf",
+      "preview": "catalog/pirate-skull.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/sail-skull",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-skull",
+      "name": "Black Skull Sail",
+      "category": "Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-skull.aseprite",
+      "sourceSha256": "ef8c94c41705620336a9c98ac2883ee84e4d955bfffef7d5661bbfe7c17fbadf",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-skull",
+      "recipe": "nautical-fittings-24/sail-skull-model.json",
+      "recipeSha256": "892fc283de5185eb5bd97dbad7a91dd868964749ff1973d98d1e5ebedbd4f4d5",
+      "preview": "catalog/sail-skull.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/lookout-mast",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-lookout-mast",
+      "name": "Lookout Mast & Crow Nest",
+      "category": "Masts & Flags",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/lookout-mast.aseprite",
+      "sourceSha256": "8971483296aaa967e0334e80fa6050b16c0ebb179866d34d236bf10158cd928e",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "lookout-mast",
+      "recipe": "nautical-fittings-24/lookout-mast-model.json",
+      "recipeSha256": "5f92d2bbd69e66391fd8f5ed1cceacd572dc2e1b1b9adb3bd747f3f191299bd5",
+      "preview": "catalog/lookout-mast.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/pirate-flagpole",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-pirate-flagpole",
+      "name": "Tall Pirate Flagpole",
+      "category": "Masts & Flags",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/pirate-flagpole.aseprite",
+      "sourceSha256": "7d2f9b7eb577b2e9a325acc488dfd10dcfce6c9ad73815a86bbad4c0b44dc738",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "pirate-flagpole",
+      "recipe": "nautical-fittings-24/pirate-flagpole-model.json",
+      "recipeSha256": "f7d031968102d6aff3b19f1df79693400857d75321ca86a8d8a4fd8cc9ab8cfe",
+      "preview": "catalog/pirate-flagpole.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/bowsprit",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-bowsprit",
+      "name": "Long Bowsprit",
+      "category": "Deck Fittings",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/bowsprit.aseprite",
+      "sourceSha256": "fffb52190536c9f4a4f44dbd0753aad2fdb882d6dd8f37ab44508f070e28dff0",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "bowsprit",
+      "recipe": "nautical-fittings-24/bowsprit-model.json",
+      "recipeSha256": "240ec077c5215c8205b9125119f85e16f44db1fc8dd69e4356cd5547328551d2",
+      "preview": "catalog/bowsprit.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/lantern-iron",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-lantern-iron",
+      "name": "Iron Stern Lantern",
+      "category": "Lanterns",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/lantern-iron.aseprite",
+      "sourceSha256": "a544b6441f47257a1cb9fbbacabe2cebfdc464952e1ac0568161550d8edba2bb",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "lantern-iron",
+      "recipe": "nautical-fittings-24/lantern-iron-model.json",
+      "recipeSha256": "9ce0909bc2b7ea8febc52b5052b871e3bd63c989ff8d2997ff638dd8eb87db1c",
+      "preview": "catalog/lantern-iron.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/lantern-royal",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-lantern-royal",
+      "name": "Royal Stern Lantern",
+      "category": "Lanterns",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/lantern-royal.aseprite",
+      "sourceSha256": "bf331de4a7e1a8a0df03c5d05d1e28fef276043e7a151f47e76b5e95bdf6117f",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "lantern-royal",
+      "recipe": "nautical-fittings-24/lantern-royal-model.json",
+      "recipeSha256": "90e070db7f8c27a798168c2cf4459a7f80848504e570fab00a74ec9f25d5258c",
+      "preview": "catalog/lantern-royal.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/lantern-ghost",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-lantern-ghost",
+      "name": "Ghost Green Lantern",
+      "category": "Ghost Ship",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/lantern-ghost.aseprite",
+      "sourceSha256": "5d0b861729cb1d12ec0d239f8328a048f2248817e0afe3ce9b4c464fc4905d3b",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "lantern-ghost",
+      "recipe": "nautical-fittings-24/lantern-ghost-model.json",
+      "recipeSha256": "f5e0938a34f20cb8be1d2daad7bd719d793926e43cb4561e3f0d797d214b0bb8",
+      "preview": "catalog/lantern-ghost.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/boarding-plank",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-boarding-plank",
+      "name": "Hinged Boarding Plank",
+      "category": "Deck Fittings",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/boarding-plank.aseprite",
+      "sourceSha256": "5687d30dceff208143e90a3ff74c16b4d173fa0ee248b3bc93ff14fd7fecd5e1",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "boarding-plank",
+      "recipe": "nautical-fittings-24/boarding-plank-model.json",
+      "recipeSha256": "b96e167cde4e488651339290bf6bc858effaa9fdf8904142b417b0b17afed325",
+      "preview": "catalog/boarding-plank.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/ship-bell",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-ship-bell",
+      "name": "Bronze Ship Bell",
+      "category": "Deck Fittings",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/ship-bell.aseprite",
+      "sourceSha256": "430433b28ee76580c2a145af7ffca028be81c9a9421f90bbf0b3d51a7831c063",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "ship-bell",
+      "recipe": "nautical-fittings-24/ship-bell-model.json",
+      "recipeSha256": "5eed60a5669b71e718703da303acbea1825a7692f6f23deb0d90cdaa2f8951ff",
+      "preview": "catalog/ship-bell.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/capstan",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-capstan",
+      "name": "Deck Capstan",
+      "category": "Deck Fittings",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/capstan.aseprite",
+      "sourceSha256": "79e0c8499e6246c8d119a869e48bc2c220f985735fcedb3901276ef651214650",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "capstan",
+      "recipe": "nautical-fittings-24/capstan-model.json",
+      "recipeSha256": "38dd9064cb8fa8599d8d2a37f662922b552150c2e53c984cee44eab3b16e6042",
+      "preview": "catalog/capstan.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/shield-rail",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-shield-rail",
+      "name": "Viking Shield Rail",
+      "category": "Deck Fittings",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/shield-rail.aseprite",
+      "sourceSha256": "ea3c9c52c92ec099ca044f56a281b69004181fac3f295f98061e8cfabc084a67",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "shield-rail",
+      "recipe": "nautical-fittings-24/shield-rail-model.json",
+      "recipeSha256": "5e18e57e01155ad573eb8d0d4c9a7d8af83a3301b246cdaee22691ff00079524",
+      "preview": "catalog/shield-rail.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/barrel-rack",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-barrel-rack",
+      "name": "Cargo Barrel Rack",
+      "category": "Cargo",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/barrel-rack.aseprite",
+      "sourceSha256": "e8ebd35e6bddf0e30912f299182b3c2b8fb2fd43691141685e8d2da6927b8ccc",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "barrel-rack",
+      "recipe": "nautical-fittings-24/barrel-rack-model.json",
+      "recipeSha256": "4e0d131bc12510c3c3a7d46ee19580a7069ebb99bd425b8c935f90ace403313d",
+      "preview": "catalog/barrel-rack.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/tied-crates",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-tied-crates",
+      "name": "Lashed Cargo Crates",
+      "category": "Cargo",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/tied-crates.aseprite",
+      "sourceSha256": "b0c77e4f2b1652ab4645052a849f63faf2faa567fa1cb53d4525c7c4efecd32d",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "tied-crates",
+      "recipe": "nautical-fittings-24/tied-crates-model.json",
+      "recipeSha256": "7875267cae07a84feb33cf77b44a67bcf3de9850cbff852b33f1e5866ce860e8",
+      "preview": "catalog/tied-crates.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/cannonball-stack",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-cannonball-stack",
+      "name": "Cannonball Pyramid",
+      "category": "Cargo",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/cannonball-stack.aseprite",
+      "sourceSha256": "ecd2359621fb830d5fea4488e9be38c2b64d60e2c37a5e1e113c710f89b76b8b",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "cannonball-stack",
+      "recipe": "nautical-fittings-24/cannonball-stack-model.json",
+      "recipeSha256": "af5bbc75f2e153c640e65fcb25d17b45bee7c45dd561441af709433ce2c17c67",
+      "preview": "catalog/cannonball-stack.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/treasure-chest",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-treasure-chest",
+      "name": "Ironbound Treasure Chest",
+      "category": "Cargo",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/treasure-chest.aseprite",
+      "sourceSha256": "1c3914c9d4d604a45199a1514ade0772af333ad93d98e64d39271dd6584962ba",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "treasure-chest",
+      "recipe": "nautical-fittings-24/treasure-chest-model.json",
+      "recipeSha256": "3a72373106f167eb5080908f0b1d0703cef871980b811d1284359d3564fa13c6",
+      "preview": "catalog/treasure-chest.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/captain-cabin",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-captain-cabin",
+      "name": "Captain Cabin & Balcony",
+      "category": "Cabins",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/captain-cabin.aseprite",
+      "sourceSha256": "b1c133debba953e611463ea80e0c64bf9710bed14ccb2bd94d4d585182525d58",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "captain-cabin",
+      "recipe": "nautical-fittings-24/captain-cabin-model.json",
+      "recipeSha256": "271aeafc52b629aa9a963697b27f2542769422f488d1b51c1c42f7ede05ddd07",
+      "preview": "catalog/captain-cabin.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/broken-mast",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-broken-mast",
+      "name": "Broken Ghost Mast",
+      "category": "Ghost Ship",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/broken-mast.aseprite",
+      "sourceSha256": "6a648ec1c97180c72c4ad97d8ba70a56adcb15cf827062026752414a89e0c8ed",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "broken-mast",
+      "recipe": "nautical-fittings-24/broken-mast-model.json",
+      "recipeSha256": "6ebea20b593a69453b37d40316782d0e643621853a6860bc96e7d2b003112ed7",
+      "preview": "catalog/broken-mast.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/skeletal-rig",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-skeletal-rig",
+      "name": "Skeletal Bare Rig",
+      "category": "Ghost Ship",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/skeletal-rig.aseprite",
+      "sourceSha256": "d4b2d9eb84aca5df63a9ea449a16d57ae3b13a2852fedd73742a8867cc06fef8",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "skeletal-rig",
+      "recipe": "nautical-fittings-24/skeletal-rig-model.json",
+      "recipeSha256": "b934e15b8c7ca7bd1ce24b1b4c2e98b303436804d301f8e6c6326ad1898b218b",
+      "preview": "catalog/skeletal-rig.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/sail-ghost",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-ghost",
+      "name": "Shredded Ghost Sail",
+      "category": "Ghost Ship",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-ghost.aseprite",
+      "sourceSha256": "3cace1a44b8b14aa4377d6c6598a3bfc710193b1999b31d01a36989cbf63df01",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-ghost",
+      "recipe": "nautical-fittings-24/sail-ghost-model.json",
+      "recipeSha256": "d11c93cbe0f4cb364fc68ed515cbb20c76295d257acdab50e88febb91f82c199",
+      "preview": "catalog/sail-ghost.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/sail-kraken",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-kraken",
+      "name": "Kraken Crest Sail",
+      "category": "Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-kraken.aseprite",
+      "sourceSha256": "9e99844aa16eb7820dbeefe8e42eb465648f0ca11997d4e3610e452311ca0be0",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-kraken",
+      "recipe": "nautical-fittings-24/sail-kraken-model.json",
+      "recipeSha256": "164ae67db56b2a557edaa35ec64884aea6e86de641f2ddc022bb0bf01d78a352",
+      "preview": "catalog/sail-kraken.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/sail-dragon",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-dragon",
+      "name": "Dragon Crest Sail",
+      "category": "Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-dragon.aseprite",
+      "sourceSha256": "c61903dd12b3095c9df2eaad8829fdbe6f5b5b700b85f2270c5fdc8dc3b52d5a",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-dragon",
+      "recipe": "nautical-fittings-24/sail-dragon-model.json",
+      "recipeSha256": "f2bd650210036dcf1311492bf9f197919f2f7e411227a9aa372d50ddda862110",
+      "preview": "catalog/sail-dragon.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/sail-lion",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-lion",
+      "name": "Royal Lion Sail",
+      "category": "Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-lion.aseprite",
+      "sourceSha256": "9ec09c3ab071197c1cfd7ef74b0d0d83913076bd25407e6d6b8ebeb2e2e27f2f",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-lion",
+      "recipe": "nautical-fittings-24/sail-lion-model.json",
+      "recipeSha256": "eb9b4e1f4f1e57f4a940abb6a586456c6c76e726f8ab6ebbe2cf988be8e6dcf7",
+      "preview": "catalog/sail-lion.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/sail-rune",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-rune",
+      "name": "Glowing Rune Sail",
+      "category": "Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-rune.aseprite",
+      "sourceSha256": "8962f6a97584474a46d27420c7ed37f03caf5fec6b85f45f0851cb709b395ed8",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-rune",
+      "recipe": "nautical-fittings-24/sail-rune-model.json",
+      "recipeSha256": "5ebd923bfb8d16d6d54c01f69acbb253933eb60c45739c8fca260e99005f1700",
+      "preview": "catalog/sail-rune.png",
+      "compatibility": "fitting"
+    },
+    {
+      "id": "nautical-fittings-24/sail-skull-folded",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-skull-folded",
+      "name": "Black Skull Sail - Furled",
+      "category": "Furled Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-skull-folded.aseprite",
+      "sourceSha256": "563869b2fd0ed56ef7207a5c0250f444b5ade7647cd56a83e29631945b7ce825",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-skull-folded",
+      "recipe": "nautical-fittings-24/sail-skull-folded-model.json",
+      "recipeSha256": "332c17ad2cfa47a0d444b007394d3bcccc899828ed95da858211b182bc7920cf",
+      "preview": "catalog/sail-skull-folded.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "nautical-fittings-24/sail-ghost-folded",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-ghost-folded",
+      "name": "Shredded Ghost Sail - Furled",
+      "category": "Furled Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-ghost-folded.aseprite",
+      "sourceSha256": "0d5d7537de53f3bca3e9c3087c1376bb2998f079a643bee6e128eaabbec0c29e",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-ghost-folded",
+      "recipe": "nautical-fittings-24/sail-ghost-folded-model.json",
+      "recipeSha256": "e45db3bb1b7ac6c5f6b9ac59e06ba18f3cd285dc9f3557113bff05863e46e87b",
+      "preview": "catalog/sail-ghost-folded.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "nautical-fittings-24/sail-kraken-folded",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-kraken-folded",
+      "name": "Kraken Crest Sail - Furled",
+      "category": "Furled Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-kraken-folded.aseprite",
+      "sourceSha256": "40dc7907972e3dada33608edf638c0d9248a93bf69cf78e8210d85cc878bb187",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-kraken-folded",
+      "recipe": "nautical-fittings-24/sail-kraken-folded-model.json",
+      "recipeSha256": "d6e3801e1f159e765bd5f8172b9cd62e71bd1202acbd47549d8e6d0633e87dac",
+      "preview": "catalog/sail-kraken-folded.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "nautical-fittings-24/sail-dragon-folded",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-dragon-folded",
+      "name": "Dragon Crest Sail - Furled",
+      "category": "Furled Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-dragon-folded.aseprite",
+      "sourceSha256": "c21d8a32444f11910d035e83862d00a66a43bf07648b7c7d3b5950ed46c72091",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-dragon-folded",
+      "recipe": "nautical-fittings-24/sail-dragon-folded-model.json",
+      "recipeSha256": "c780cd319525ce90d13eddf7033ea37df40e3dab8e8c73bd9034f2f33090fb0f",
+      "preview": "catalog/sail-dragon-folded.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "nautical-fittings-24/sail-lion-folded",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-lion-folded",
+      "name": "Royal Lion Sail - Furled",
+      "category": "Furled Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-lion-folded.aseprite",
+      "sourceSha256": "6945533240d3513474a2536b466ed78dd6da0dec1433106311864b012fa139d0",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-lion-folded",
+      "recipe": "nautical-fittings-24/sail-lion-folded-model.json",
+      "recipeSha256": "6141def441f2fdc2c7a66bd5d8431522ec104916792f0d00dbddb54a9bd7870c",
+      "preview": "catalog/sail-lion-folded.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "nautical-fittings-24/sail-rune-folded",
+      "libraryId": "tibiacraft-nautical-nautical-fittings-24-sail-rune-folded",
+      "name": "Glowing Rune Sail - Furled",
+      "category": "Furled Sails",
+      "source": "/game-assets/tibiacraft/nautical-fittings-24/sail-rune-folded.aseprite",
+      "sourceSha256": "722d2f9ca2f7ac10acd229631507aaa0298fd7d00167a01af642c0ac3208e511",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "model": "sail-rune-folded",
+      "recipe": "nautical-fittings-24/sail-rune-folded-model.json",
+      "recipeSha256": "7ecea1c6768a9648d2dfecacd55f7f207d7dade8d07c3cf83c7db4a1629c7ce4",
+      "preview": "catalog/sail-rune-folded.png",
+      "compatibility": "component"
+    },
+    {
+      "id": "whale-surface/whale",
+      "libraryId": "tibiacraft-nautical-whale-surface-whale",
+      "name": "Whale — Static Model",
+      "category": "Marine Creatures",
+      "source": "/game-assets/tibiacraft/whale-surface/whale.aseprite",
+      "sourceSha256": "c1fc75b71c5845fd2bed5dc9dc515b47d6daaf6b83e446c59d7ac52e0bb18284",
+      "width": 256,
+      "height": 256,
+      "frames": 24,
+      "compatibility": "reference-only"
+    },
+    {
+      "id": "whale-surface/whale-swim",
+      "libraryId": "tibiacraft-nautical-whale-surface-whale-swim",
+      "name": "Whale — Swimming Animation",
+      "category": "Marine Creatures",
+      "source": "/game-assets/tibiacraft/whale-surface/whale-swim.aseprite",
+      "sourceSha256": "34b02dc0fa5c2a9db62859a91c9e0bde52c4a0b35789ccd14ccfabbfba6fc52c",
+      "width": 256,
+      "height": 256,
+      "frames": 8,
+      "compatibility": "reference-only"
+    },
+    {
+      "id": "ship-weapons-24/cannonball-icon",
+      "libraryId": "tibiacraft-nautical-ship-weapons-24-cannonball-icon",
+      "name": "Cannonball",
+      "category": "Ammunition",
+      "source": "/game-assets/tibiacraft/ship-weapons-24/cannonball-icon.aseprite",
+      "sourceSha256": "45991f848e8359d97cae2e7ab19214010a3f3c3b4a02b1d0ab214dc15f828f9a",
+      "width": 32,
+      "height": 32,
+      "frames": 1,
+      "compatibility": "reference-only"
+    },
+    {
+      "id": "ship-weapons-24/harpoon-bolt-icon",
+      "libraryId": "tibiacraft-nautical-ship-weapons-24-harpoon-bolt-icon",
+      "name": "Harpoon Bolt",
+      "category": "Ammunition",
+      "source": "/game-assets/tibiacraft/ship-weapons-24/harpoon-bolt-icon.aseprite",
+      "sourceSha256": "b4e2a93029cd5f8f15e8a4c4a596859fee225e233470f412d074ee2f5ac26520",
+      "width": 32,
+      "height": 32,
+      "frames": 1,
+      "compatibility": "reference-only"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "tibia-pirates",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.7.0"
+  },
+  "scripts": {
+    "start": "node start.mjs",
+    "dev": "node start.mjs",
+    "test": "node --test --test-timeout=120000 --test-concurrency=1 \"test/*.test.mjs\" \"mods/tibia-pirates/*/test/*.test.mjs\" \"tools/leak-guard/*.test.mjs\"",
+    "audio:check": "node mods/tibia-pirates/naval/scripts/generate-audio.mjs --check",
+    "leak-guard": "node tools/leak-guard/cli.mjs --all",
+    "test:standalone": "node --test \"test/*.test.mjs\"",
+    "verify:browser": "node test/play.mjs"
+  },
+  "dependencies": {
+    "mysql2": "3.24.5",
+    "opentype.js": "1.3.4",
+    "pngjs": "7.0.0",
+    "wasmoon": "1.16.0",
+    "esbuild": "0.28.2"
+  }
+}

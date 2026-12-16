@@ -1,0 +1,945 @@
+{
+  "version": 1,
+  "created": "2026-11-10",
+  "author": "Gabriel / original project geometry",
+  "license": "MIT",
+  "camera": "Tibia oblique",
+  "authoringMethod": "Procedural native Surface Creator geometry; no external image generation or paid API",
+  "source": {
+    "repository": "DreamTeamzao/TibiaCamp",
+    "commit": "3eddcc3148347d503d5620014891215b16eed78c",
+    "path": "mods/tibia-pirates/naval/assets/models.json",
+    "sha256": "783fc42614edb58d31186b838aa380e87db5b9689251c0abca100fb64819aee9",
+    "upstreamProject": "TibiaCraft",
+    "upstreamCommit": "e6e4e7001ed186d4346901b09e3819b765f55280"
+  },
+  "referencePirateHeightMetres": 2.25,
+  "referenceHeightSource": "TibiaCamp naval player rig: 2.250000095 m (also documented in naval/assets/ghost-crew/README.md)",
+  "recipeGenerator": "tools/ship-construction.cjs",
+  "builder": "tools/build-ship-construction.ps1",
+  "validation": {
+    "logicCommand": "node --test tests/ship-construction.test.cjs",
+    "frames": 792,
+    "nativeReopened": 792,
+    "recipeReplayed": 792,
+    "minBorder": 11
+  },
+  "files": {
+    "tools/ship-construction.cjs": {
+      "bytes": 15678,
+      "sha256": "a9b294e453dd9db4f9262abcd0e12f41b5578c9a505d1bca5f0188ce386a2c8b"
+    },
+    "tools/ship-construction-sources.json": {
+      "bytes": 127658,
+      "sha256": "0553324c3370c24a97610f06cc42001962815097e8c5b3ab78550ed0fd806a45"
+    },
+    "tools/export-ship-construction.lua": {
+      "bytes": 6925,
+      "sha256": "bb586d6452dcb9016031eb926d7138ae97623806f516bd5cd8c7267fa39619e3"
+    },
+    "tools/assemble-ship-construction.lua": {
+      "bytes": 7553,
+      "sha256": "a35feb12ce816651ad08fd5807a7f3a961951639bc41721f253df796f9eb75e7"
+    },
+    "tools/ship-surface-runtime.lua": {
+      "bytes": 1610,
+      "sha256": "121b43e1c15e39220fdacdc61baeb6cc120f8e2a191f8d34ae129b9d091ed7b9"
+    },
+    "tools/build-ship-construction.ps1": {
+      "bytes": 4163,
+      "sha256": "542993cfb0d3c3e72f6d4d254084754ce0938204a2561fc1bada0a7b2de02bdc"
+    },
+    "tools/package-ship-construction.cjs": {
+      "bytes": 8220,
+      "sha256": "6617e38401a3b679b5f05e7baf2874d50a85a1eed474fa220a38c483149547d6"
+    },
+    "tools/open-ship-construction.lua": {
+      "bytes": 782,
+      "sha256": "ac4581f6a9a05fcafd58496bad46a602301a565a2cc488831a177f925dd3cfd4"
+    },
+    "tools/open-ship-construction.ps1": {
+      "bytes": 2174,
+      "sha256": "4a24becb1c3b744e7aae8e622f29fd370cb036c5aa0da9fb757758e6e3823011"
+    },
+    "tools/test-ship-construction.lua": {
+      "bytes": 1213,
+      "sha256": "a8f302c11f9395b9bc088084c712a371d63b86f2c636e4a6428ae16380839a0e"
+    },
+    "tools/verify-ship-construction-ui.ps1": {
+      "bytes": 2182,
+      "sha256": "8018db28fb3c8a46912137d9f24ad3560218fd619aad3c960fadc16ab3996863"
+    },
+    "extension/surface.lua": {
+      "bytes": 53334,
+      "sha256": "491d9bb52ff95dc92b590943d533983bea35b5c4bf28ffa7b7f27d56956ed376"
+    },
+    "extension/surface_operation.lua": {
+      "bytes": 8537,
+      "sha256": "6d6f7dbc5da2b091cba19e15a0a35ce500073fc4405f3166506c464bf8cf6306"
+    },
+    "extension/workflow.lua": {
+      "bytes": 14291,
+      "sha256": "1994024474d0e3a824f720144359676661e1e347c8c15934fa137fd91e881632"
+    },
+    "extension/surface_library.lua": {
+      "bytes": 2941,
+      "sha256": "1e9249317a9ef76e291f1b37ce669562d65078a55bf6edc9fbf08733a891fae6"
+    },
+    "extension/surface_examples.lua": {
+      "bytes": 8184,
+      "sha256": "eeda0ba349173c3ce83edb44e82544ccb0c2a769e9ecb9c33bdde04d0960fa3f"
+    },
+    "assemblies/caravel-raised-decks-cutaway.png": {
+      "bytes": 30560,
+      "sha256": "df25f9b0893383f13cb23381592c2d0612908963297083015f6ed198f8e3bae2"
+    },
+    "assemblies/caravel-raised-decks-exterior.png": {
+      "bytes": 41338,
+      "sha256": "786576b8bbf0d472b6a754dc838ea4c2b34bcc5bb6bf935ba2c6fb1a3face07f"
+    },
+    "assemblies/caravel-raised-decks.aseprite": {
+      "bytes": 47136,
+      "sha256": "d2a35d05b81ddc438bd91282d9d5d297db629871f13247428b09beee1a7dd9c3"
+    },
+    "assemblies/caravel-raised-decks.json": {
+      "bytes": 54986,
+      "sha256": "bc06efc5696a872347e24e5d7acfc1f6b9ccb3f428e0600835aabb1618aea7d4"
+    },
+    "assemblies/caravel-raised-decks.json.staging": {
+      "bytes": 54986,
+      "sha256": "bc06efc5696a872347e24e5d7acfc1f6b9ccb3f428e0600835aabb1618aea7d4"
+    },
+    "assemblies/large-two-deck-cutaway.png": {
+      "bytes": 47331,
+      "sha256": "2374fa07be947165c8cd531535bb8fe6261f29690265b14766c0ca8c013f0891"
+    },
+    "assemblies/large-two-deck-exterior.png": {
+      "bytes": 55707,
+      "sha256": "b5e94fb734049460809a3f50924c4da5ca2d0ac9446afa5ea0738bb8dbfbb5ce"
+    },
+    "assemblies/large-two-deck.aseprite": {
+      "bytes": 72900,
+      "sha256": "4835ace345da108c87e0708da3f873ad145064ccb33309729b4ea0d59735d8c4"
+    },
+    "assemblies/large-two-deck.json": {
+      "bytes": 127411,
+      "sha256": "3272a54ee6757884200206a2db74e9dfdc8506bfdf27c53acacad5a4d126bcde"
+    },
+    "assemblies/large-two-deck.json.staging": {
+      "bytes": 127411,
+      "sha256": "3272a54ee6757884200206a2db74e9dfdc8506bfdf27c53acacad5a4d126bcde"
+    },
+    "assembly-validation.json": {
+      "bytes": 536,
+      "sha256": "92c794314b180b279988dcfafd3c8231f34859df2498685f8f95fbfab9cf35f4"
+    },
+    "assembly-validation.json.staging": {
+      "bytes": 536,
+      "sha256": "92c794314b180b279988dcfafd3c8231f34859df2498685f8f95fbfab9cf35f4"
+    },
+    "definitions/deck-beam.json": {
+      "bytes": 867,
+      "sha256": "070ca78535caeb07b6fc2d310842f8e3f8a936e30e329b3c7ba5371fbce9b2c1"
+    },
+    "definitions/deck-beam.json.staging": {
+      "bytes": 867,
+      "sha256": "070ca78535caeb07b6fc2d310842f8e3f8a936e30e329b3c7ba5371fbce9b2c1"
+    },
+    "definitions/deck-hatch-closed.json": {
+      "bytes": 3525,
+      "sha256": "59d0b7a8aebddae9f23679ac67ff330d578184c18e5c766a14eba9b33e3ebe26"
+    },
+    "definitions/deck-hatch-closed.json.staging": {
+      "bytes": 3525,
+      "sha256": "59d0b7a8aebddae9f23679ac67ff330d578184c18e5c766a14eba9b33e3ebe26"
+    },
+    "definitions/deck-hatch-open.json": {
+      "bytes": 3743,
+      "sha256": "5fb49bc2b973c8ebcd7137296e184f5ed0ae3bbe4f355559e1ec9223bcbb3bf3"
+    },
+    "definitions/deck-hatch-open.json.staging": {
+      "bytes": 3743,
+      "sha256": "5fb49bc2b973c8ebcd7137296e184f5ed0ae3bbe4f355559e1ec9223bcbb3bf3"
+    },
+    "definitions/deck-ladder.json": {
+      "bytes": 3970,
+      "sha256": "29b0eb20a44eaa1fc615b752f068b7e51f8b42a386ba00806c7d87fe64c9fe65"
+    },
+    "definitions/deck-ladder.json.staging": {
+      "bytes": 3970,
+      "sha256": "29b0eb20a44eaa1fc615b752f068b7e51f8b42a386ba00806c7d87fe64c9fe65"
+    },
+    "definitions/deck-panel.json": {
+      "bytes": 2546,
+      "sha256": "5c662787325988de1becf1d121546a0fb4637aee5c4255d3767f1172000ca3a3"
+    },
+    "definitions/deck-panel.json.staging": {
+      "bytes": 2546,
+      "sha256": "5c662787325988de1becf1d121546a0fb4637aee5c4255d3767f1172000ca3a3"
+    },
+    "definitions/deck-post.json": {
+      "bytes": 1362,
+      "sha256": "13b438df831930e16e3ef13e627a5efaf6b389ceec6876e876ef42048ce30b29"
+    },
+    "definitions/deck-post.json.staging": {
+      "bytes": 1362,
+      "sha256": "13b438df831930e16e3ef13e627a5efaf6b389ceec6876e876ef42048ce30b29"
+    },
+    "definitions/deck-rail-corner.json": {
+      "bytes": 2616,
+      "sha256": "eab93265675a7db1b0638de9899c329813a14aa65f7745d5171d536200da1625"
+    },
+    "definitions/deck-rail-corner.json.staging": {
+      "bytes": 2616,
+      "sha256": "eab93265675a7db1b0638de9899c329813a14aa65f7745d5171d536200da1625"
+    },
+    "definitions/deck-rail.json": {
+      "bytes": 1638,
+      "sha256": "21435994a623c2f46dcb65b2166b1e43ac1d3598feea2ea163712b2eae2936be"
+    },
+    "definitions/deck-rail.json.staging": {
+      "bytes": 1638,
+      "sha256": "21435994a623c2f46dcb65b2166b1e43ac1d3598feea2ea163712b2eae2936be"
+    },
+    "definitions/deck-stairs.json": {
+      "bytes": 6091,
+      "sha256": "3b91032e12e69a007efa62c22160cb8ba7ebc844b2169f656a2533377608c891"
+    },
+    "definitions/deck-stairs.json.staging": {
+      "bytes": 6091,
+      "sha256": "3b91032e12e69a007efa62c22160cb8ba7ebc844b2169f656a2533377608c891"
+    },
+    "definitions/deck-triangle.json": {
+      "bytes": 2957,
+      "sha256": "3cc04c3b2d0a5f5cf13cf25ccc830bf1a55ba123f9ad64bcb897c5fd4c8edf68"
+    },
+    "definitions/deck-triangle.json.staging": {
+      "bytes": 2957,
+      "sha256": "3cc04c3b2d0a5f5cf13cf25ccc830bf1a55ba123f9ad64bcb897c5fd4c8edf68"
+    },
+    "definitions/hull-bow.json": {
+      "bytes": 15598,
+      "sha256": "4856cd183156ea411bc12a18d0351fd82a2333eefc72b7e5946cafaa5c411128"
+    },
+    "definitions/hull-bow.json.staging": {
+      "bytes": 15598,
+      "sha256": "4856cd183156ea411bc12a18d0351fd82a2333eefc72b7e5946cafaa5c411128"
+    },
+    "definitions/hull-corner.json": {
+      "bytes": 13438,
+      "sha256": "69cdf4071784479671c9546fabe5723b7351da8949e6f976ce24cab3183c456e"
+    },
+    "definitions/hull-corner.json.staging": {
+      "bytes": 13438,
+      "sha256": "69cdf4071784479671c9546fabe5723b7351da8949e6f976ce24cab3183c456e"
+    },
+    "definitions/hull-diagonal.json": {
+      "bytes": 8128,
+      "sha256": "cefef981ffa97f8c667248233d2f7bc1c92e9f2d8382e40bd0c31bd0258ee4b0"
+    },
+    "definitions/hull-diagonal.json.staging": {
+      "bytes": 8128,
+      "sha256": "cefef981ffa97f8c667248233d2f7bc1c92e9f2d8382e40bd0c31bd0258ee4b0"
+    },
+    "definitions/hull-gunport-closed.json": {
+      "bytes": 11268,
+      "sha256": "6dcbe92b7d707bdd0beb61f959b76a6f915a6e715d05c79b45238a8af426d0a2"
+    },
+    "definitions/hull-gunport-closed.json.staging": {
+      "bytes": 11268,
+      "sha256": "6dcbe92b7d707bdd0beb61f959b76a6f915a6e715d05c79b45238a8af426d0a2"
+    },
+    "definitions/hull-gunport-open.json": {
+      "bytes": 11372,
+      "sha256": "2fd9197c2c1c5a0eb4588bddaeb7660a4cc9c6abd1c27ff02e23747edcb6818c"
+    },
+    "definitions/hull-gunport-open.json.staging": {
+      "bytes": 11372,
+      "sha256": "2fd9197c2c1c5a0eb4588bddaeb7660a4cc9c6abd1c27ff02e23747edcb6818c"
+    },
+    "definitions/hull-shoulder-port.json": {
+      "bytes": 14479,
+      "sha256": "a7370989adf78baedc1eac98994ef12f958ce3a0c0aae0b0471c0d8c305b5441"
+    },
+    "definitions/hull-shoulder-port.json.staging": {
+      "bytes": 14479,
+      "sha256": "a7370989adf78baedc1eac98994ef12f958ce3a0c0aae0b0471c0d8c305b5441"
+    },
+    "definitions/hull-shoulder-starboard.json": {
+      "bytes": 14543,
+      "sha256": "0bbcb9a49eb1d8ec3a5b01436ce7181afbf3a57da1c45d9cc49c79369ee27524"
+    },
+    "definitions/hull-shoulder-starboard.json.staging": {
+      "bytes": 14543,
+      "sha256": "0bbcb9a49eb1d8ec3a5b01436ce7181afbf3a57da1c45d9cc49c79369ee27524"
+    },
+    "definitions/hull-stern.json": {
+      "bytes": 7079,
+      "sha256": "386da9c9c1891203eceeebf12ceef6abf0f23a92db8578e427c8743ad6f1fa90"
+    },
+    "definitions/hull-stern.json.staging": {
+      "bytes": 7079,
+      "sha256": "386da9c9c1891203eceeebf12ceef6abf0f23a92db8578e427c8743ad6f1fa90"
+    },
+    "definitions/hull-wall.json": {
+      "bytes": 7083,
+      "sha256": "c9115227c4d4df4efe5ddd20949f956c0c21b9934c9b13572cbb3d2863787bf7"
+    },
+    "definitions/hull-wall.json.staging": {
+      "bytes": 7083,
+      "sha256": "c9115227c4d4df4efe5ddd20949f956c0c21b9934c9b13572cbb3d2863787bf7"
+    },
+    "definitions/lateen-caravel-folded.json": {
+      "bytes": 10793,
+      "sha256": "9a86dac36e4d520329c33c53e63d1da95db44c344c943befcac035420bdf8d2b"
+    },
+    "definitions/lateen-caravel-folded.json.staging": {
+      "bytes": 10793,
+      "sha256": "9a86dac36e4d520329c33c53e63d1da95db44c344c943befcac035420bdf8d2b"
+    },
+    "definitions/lateen-caravel-open.json": {
+      "bytes": 40086,
+      "sha256": "157909a40cccbd4d545a252e422c2393ad6b55fa2a9f6adcd04ec69937350724"
+    },
+    "definitions/lateen-caravel-open.json.staging": {
+      "bytes": 40086,
+      "sha256": "157909a40cccbd4d545a252e422c2393ad6b55fa2a9f6adcd04ec69937350724"
+    },
+    "definitions/lateen-large-folded.json": {
+      "bytes": 10781,
+      "sha256": "07c7b8bebff8010ece1f7dada24f0c60777dd39b52cc8ef0e19cf84dfa8b9afc"
+    },
+    "definitions/lateen-large-folded.json.staging": {
+      "bytes": 10781,
+      "sha256": "07c7b8bebff8010ece1f7dada24f0c60777dd39b52cc8ef0e19cf84dfa8b9afc"
+    },
+    "definitions/lateen-large-open.json": {
+      "bytes": 40371,
+      "sha256": "8f2cb14cdd99d5fcd0f2d746aa274e23c9e26e3748e30196113772ed9e04f9c7"
+    },
+    "definitions/lateen-large-open.json.staging": {
+      "bytes": 40371,
+      "sha256": "8f2cb14cdd99d5fcd0f2d746aa274e23c9e26e3748e30196113772ed9e04f9c7"
+    },
+    "definitions/lateen-short-folded.json": {
+      "bytes": 10243,
+      "sha256": "f8c00ebc9f3713f6f1436b3c5ff3d5d0f74911c8322c4bd305cf386c48639183"
+    },
+    "definitions/lateen-short-folded.json.staging": {
+      "bytes": 10243,
+      "sha256": "f8c00ebc9f3713f6f1436b3c5ff3d5d0f74911c8322c4bd305cf386c48639183"
+    },
+    "definitions/lateen-short.json": {
+      "bytes": 39970,
+      "sha256": "9170d7947a10ae0652423103d89ba67d715079e95d0d54f6452b63cf1967d2b2"
+    },
+    "definitions/lateen-short.json.staging": {
+      "bytes": 39970,
+      "sha256": "9170d7947a10ae0652423103d89ba67d715079e95d0d54f6452b63cf1967d2b2"
+    },
+    "definitions/lateen-tall-folded.json": {
+      "bytes": 10265,
+      "sha256": "8366b1754e21f40ae01b6f3c0b80c5a4d0e5f5849125f749fc2facd7184a5957"
+    },
+    "definitions/lateen-tall-folded.json.staging": {
+      "bytes": 10265,
+      "sha256": "8366b1754e21f40ae01b6f3c0b80c5a4d0e5f5849125f749fc2facd7184a5957"
+    },
+    "definitions/lateen-tall.json": {
+      "bytes": 39727,
+      "sha256": "6fc7c714ab5d6c4b75a168c04a136e02ec6aee21b55096b246c6133caca5d616"
+    },
+    "definitions/lateen-tall.json.staging": {
+      "bytes": 39727,
+      "sha256": "6fc7c714ab5d6c4b75a168c04a136e02ec6aee21b55096b246c6133caca5d616"
+    },
+    "definitions/rudder-large.json": {
+      "bytes": 5625,
+      "sha256": "c04b80c9b63450162e5f583641cbec7951831118d369bb01031e4a836e78cdb7"
+    },
+    "definitions/rudder-large.json.backup": {
+      "bytes": 5624,
+      "sha256": "ecb971bf2e5e396c5cef1cecf291e20115503be9f4848aee0b0604e867715272"
+    },
+    "definitions/rudder-large.json.staging": {
+      "bytes": 5625,
+      "sha256": "c04b80c9b63450162e5f583641cbec7951831118d369bb01031e4a836e78cdb7"
+    },
+    "definitions/rudder-original.json": {
+      "bytes": 5604,
+      "sha256": "13130baef348ff39b4f9715c335fd208fc2ee43ae8358fcf5d9572e21a8c7bfb"
+    },
+    "definitions/rudder-original.json.staging": {
+      "bytes": 5604,
+      "sha256": "13130baef348ff39b4f9715c335fd208fc2ee43ae8358fcf5d9572e21a8c7bfb"
+    },
+    "definitions/square-caravel-folded.json": {
+      "bytes": 10821,
+      "sha256": "21f99a180eabcb4d569e6f3908d4b9f35f46951ab8f942dc45d5ebfd9c749266"
+    },
+    "definitions/square-caravel-folded.json.staging": {
+      "bytes": 10821,
+      "sha256": "21f99a180eabcb4d569e6f3908d4b9f35f46951ab8f942dc45d5ebfd9c749266"
+    },
+    "definitions/square-caravel-open.json": {
+      "bytes": 37208,
+      "sha256": "fed9f45061c76aab1423f470529f6ac7ac3940472c4ff9eb2e05fd4058837683"
+    },
+    "definitions/square-caravel-open.json.staging": {
+      "bytes": 37208,
+      "sha256": "fed9f45061c76aab1423f470529f6ac7ac3940472c4ff9eb2e05fd4058837683"
+    },
+    "definitions/square-large-folded.json": {
+      "bytes": 10682,
+      "sha256": "474c03e467bbb5f9715febfe1cbbfa250fa79df196fd5d6616ad95743868ac90"
+    },
+    "definitions/square-large-folded.json.staging": {
+      "bytes": 10682,
+      "sha256": "474c03e467bbb5f9715febfe1cbbfa250fa79df196fd5d6616ad95743868ac90"
+    },
+    "definitions/square-large-open.json": {
+      "bytes": 37841,
+      "sha256": "f85c35983807fb503797e55348cff6e8ddad221520e56c6de6b2c07e80610204"
+    },
+    "definitions/square-large-open.json.staging": {
+      "bytes": 37841,
+      "sha256": "f85c35983807fb503797e55348cff6e8ddad221520e56c6de6b2c07e80610204"
+    },
+    "draft-manifest.json.staging": {
+      "bytes": 26314,
+      "sha256": "2a91aa5efbc781b5c795f10842c703316b4227083b5011cbbbadaaa901350fca"
+    },
+    "draft-validation.json.staging": {
+      "bytes": 118,
+      "sha256": "f5f47f528d8861df68c3d2d5dffa16368b11bcdbd61c32fd6f7adcb5595804c8"
+    },
+    "installation.json": {
+      "bytes": 8097,
+      "sha256": "e2d534a8ebb65db19b8d50f73d707050b595ac98ae53ea8d5d9d1fce6d5b304c"
+    },
+    "kit.json": {
+      "bytes": 650112,
+      "sha256": "d5e748ba38b289f024d359ef918d4e48fc4f878af08775bb62f4d964e6304665"
+    },
+    "LICENSE": {
+      "bytes": 1065,
+      "sha256": "069ecb8987d3ebc5a9fb08cf038990f8059c6ad73abee7dda672037b74c0ea45"
+    },
+    "manifest.json": {
+      "bytes": 150209,
+      "sha256": "02834c4f1f013ec94abb70fc4823405ae841fbfffcd8b98d0cbac0828cc74672"
+    },
+    "manifest.json.backup": {
+      "bytes": 26314,
+      "sha256": "2a91aa5efbc781b5c795f10842c703316b4227083b5011cbbbadaaa901350fca"
+    },
+    "manifest.json.staging": {
+      "bytes": 26322,
+      "sha256": "a0dd1229ed2dba1e6563e3afa2cc3ab8252b41695686068411166688d9b1bbac"
+    },
+    "models/deck-beam.aseprite": {
+      "bytes": 6931,
+      "sha256": "5f4c55992cb8fde0d9d8e15afbe240cd2c5fb1c08fc7e4cfe212efea0656c1ea"
+    },
+    "models/deck-hatch-closed.aseprite": {
+      "bytes": 14028,
+      "sha256": "24804322ecf82b4c26a1b18defa2c4e8b830b56bea99b85e24f703c953c2a516"
+    },
+    "models/deck-hatch-open.aseprite": {
+      "bytes": 17041,
+      "sha256": "2cef8378736159c308327dac43fc34d54cb7c311b851b9aa016ed4c158465ea3"
+    },
+    "models/deck-ladder.aseprite": {
+      "bytes": 19350,
+      "sha256": "3d5021f6772adcfc366972c3eb3a72230aea7a86b57976cbad95edaf2f2932ea"
+    },
+    "models/deck-panel.aseprite": {
+      "bytes": 12188,
+      "sha256": "9417c6423dd2d3427384a6346f5e6df079f86b68dae05e044d97d4c3c8113900"
+    },
+    "models/deck-post.aseprite": {
+      "bytes": 9730,
+      "sha256": "3203efa140f39d9a5c772741b79586e1c3ead474d041ea32fff36162269ad28d"
+    },
+    "models/deck-rail-corner.aseprite": {
+      "bytes": 12753,
+      "sha256": "d043e286f8cbc08a684c6c3d48b49e3be2ad246bd6a00d3cf2a82178f114efa6"
+    },
+    "models/deck-rail.aseprite": {
+      "bytes": 10630,
+      "sha256": "910412bf8f4ba309873e729eeba1d0b83aae1a4c2868da2f4ca9435748d0e772"
+    },
+    "models/deck-stairs.aseprite": {
+      "bytes": 39125,
+      "sha256": "2f5f1532d4eec8c404cb479e6ab34f6348919d38a18b352992e054dcf59c9eb9"
+    },
+    "models/deck-triangle.aseprite": {
+      "bytes": 11814,
+      "sha256": "d9862ec3f77d8251b677ec643c74ff93b42d2835d877a1577ffee2e2dc37dafb"
+    },
+    "models/hull-bow.aseprite": {
+      "bytes": 32872,
+      "sha256": "ecb1f919f447ea95bbeb5425e925b7d32ec356278359450ea830aad9f19016b2"
+    },
+    "models/hull-corner.aseprite": {
+      "bytes": 28173,
+      "sha256": "40cbd32e6bf97c414ef061dae677f814cfa2f329eaf3776835cddddd7c55c107"
+    },
+    "models/hull-diagonal.aseprite": {
+      "bytes": 25171,
+      "sha256": "c22f0150f036c916520c670344eb46eec3ac9482a5244ac02b875c29cf636a0b"
+    },
+    "models/hull-gunport-closed.aseprite": {
+      "bytes": 27769,
+      "sha256": "bae3fd734e0f2065a6be8c0095339e6d1da9e24a39ce99f02ceb907dfae3ea9f"
+    },
+    "models/hull-gunport-open.aseprite": {
+      "bytes": 30218,
+      "sha256": "87be078dd3d206733d4d3ba05527575c214b8ddd6107b53e7b78b1cc53647d06"
+    },
+    "models/hull-shoulder-port.aseprite": {
+      "bytes": 31594,
+      "sha256": "9b277cee0da05fdf5315bd7104235e4201902fe14dcef9404b619b0979306052"
+    },
+    "models/hull-shoulder-starboard.aseprite": {
+      "bytes": 31491,
+      "sha256": "d7f789cd77bebe4f91477b08c953f7374973f7e22868915bbd5951fe18e3a069"
+    },
+    "models/hull-stern.aseprite": {
+      "bytes": 22161,
+      "sha256": "7ba96548380b2bcc8ac4375c1ca9d503a0ef93f4d837b7618929d941bd3f43ee"
+    },
+    "models/hull-wall.aseprite": {
+      "bytes": 22165,
+      "sha256": "d8f098c45101f4525c10af49d175ba968a8659fc04ec8d418221cba5ce826a58"
+    },
+    "models/lateen-caravel-folded.aseprite": {
+      "bytes": 66039,
+      "sha256": "c25c090a287bf58edc1b474f14857c762891b341d2714168435f9316f1355ffa"
+    },
+    "models/lateen-caravel-open.aseprite": {
+      "bytes": 105971,
+      "sha256": "cdcc19f150a8edf29c5c59e2a94129f1dff46c6481c5858b9bbc231b93a302a4"
+    },
+    "models/lateen-large-folded.aseprite": {
+      "bytes": 101864,
+      "sha256": "3c3e24465483c898577b960c89620957671d12a8728202cae248e5b9faff18ea"
+    },
+    "models/lateen-large-open.aseprite": {
+      "bytes": 156780,
+      "sha256": "5fd5d38017da7c4215f2936b8af993ec00058f0534a9b6df09513b24cb734725"
+    },
+    "models/lateen-short-folded.aseprite": {
+      "bytes": 31283,
+      "sha256": "989dcb2cbc39b7250f7265ee80221e87a78bb4dbca3ce06353bab06e1eee218b"
+    },
+    "models/lateen-short.aseprite": {
+      "bytes": 54405,
+      "sha256": "8fa3b7ca2b56b5f60c110ca9b5574085ccd02a3572e6c652b3288987f2fc806e"
+    },
+    "models/lateen-tall-folded.aseprite": {
+      "bytes": 37733,
+      "sha256": "a4f6deae803a6956dbefe6907a4010aa24971867156c19276cb6f54862715fda"
+    },
+    "models/lateen-tall.aseprite": {
+      "bytes": 63911,
+      "sha256": "2e583c601e65e148ebfecf643b07454ebceefcaca924503c4d262cfd5bd43396"
+    },
+    "models/rudder-large.aseprite": {
+      "bytes": 18906,
+      "sha256": "05302a1f55064390cfc901e91f14ae8bbcba6b4741e6738a4921866a548e5ee2"
+    },
+    "models/rudder-original.aseprite": {
+      "bytes": 15113,
+      "sha256": "2b169c302aea9d2706ff1741a733ec84fe78648c55018427455653e2cc00bed3"
+    },
+    "models/square-caravel-folded.aseprite": {
+      "bytes": 72422,
+      "sha256": "96739696fa756a024efc24133fa7d88e038dd32a3fca2c7a0b982c4f6f1a6363"
+    },
+    "models/square-caravel-open.aseprite": {
+      "bytes": 127616,
+      "sha256": "8c535fae770eed5f5f93398060428dd73fadeb05f992db63b8da4c73bff76aa4"
+    },
+    "models/square-large-folded.aseprite": {
+      "bytes": 110403,
+      "sha256": "486cc95bbd817c2fc467ec8c4e45940421f90d50506daaa057f5ecbaf06d7499"
+    },
+    "models/square-large-open.aseprite": {
+      "bytes": 193264,
+      "sha256": "140a72c0707261f5fdc215cabac17b8172d600256c3a12df39201a831e4c39a1"
+    },
+    "partial-manifest.json.staging": {
+      "bytes": 1339,
+      "sha256": "0c2a2a180de190e3c47a3c785e9f2dd2a1de947cb675075e6d851bce2f7e3ce6"
+    },
+    "partial-validation.json.staging": {
+      "bytes": 292,
+      "sha256": "273925dce5737a2f5586a472f312bb0f505b0c61baa9da2cf5c34837b75a4db8"
+    },
+    "previews/aseprite-ship-library.png": {
+      "bytes": 23807,
+      "sha256": "ce1f219677027604a40b121ded652757aa8915defb9f4355fe412006346c4113"
+    },
+    "previews/components-overview.png": {
+      "bytes": 58741,
+      "sha256": "27cca061121dfeb4a4d787568b3da2d8db2405b05360322d8270a99dd534f710"
+    },
+    "previews/ships-overview.png": {
+      "bytes": 188301,
+      "sha256": "d6771e391129eb7d794df1787fac61ade566d4b490eb5e09036bc916fe53f686"
+    },
+    "README.md": {
+      "bytes": 7561,
+      "sha256": "46d91f7f1e4065f86e627c4015392c772df66e609801dffffc8b6f20ac833a26"
+    },
+    "sheets/deck-beam.png": {
+      "bytes": 4725,
+      "sha256": "efdf711107645110b842407e17c7354684acd0ecba5f82649306a81ca980a3b2"
+    },
+    "sheets/deck-hatch-closed.png": {
+      "bytes": 11877,
+      "sha256": "7397dba6d325b6b8e0cfa5e8ea69cb51087ef03537d01e66d331e29239de86f9"
+    },
+    "sheets/deck-hatch-open.png": {
+      "bytes": 16297,
+      "sha256": "4411d9de7a494d9e4e736f1d2836c2274a3dd3166c7b7b2b5b4286096283da03"
+    },
+    "sheets/deck-ladder.png": {
+      "bytes": 24578,
+      "sha256": "1409ff9adc6d84d065ea346af4ef17136957d7b70c89b8f9392f28b7d8462179"
+    },
+    "sheets/deck-panel.png": {
+      "bytes": 10046,
+      "sha256": "30da5288f06c14a440100894109c4414fe7c899746d69f01de68543a459894f9"
+    },
+    "sheets/deck-post.png": {
+      "bytes": 8031,
+      "sha256": "732d5bc16ffa5f6f85385079768ef41feb01848bff9ca12fcc2b12fd13e72f19"
+    },
+    "sheets/deck-rail-corner.png": {
+      "bytes": 11760,
+      "sha256": "4b6f6d741bf761d221b1d94f6d13043c2c85559de69e251a44ea457092d19e3e"
+    },
+    "sheets/deck-rail.png": {
+      "bytes": 9786,
+      "sha256": "6fb4b117350411c6f997ce5734f495a126562d41c63c4056a64e7e4409c965f9"
+    },
+    "sheets/deck-stairs.png": {
+      "bytes": 57271,
+      "sha256": "317f44ba9ae44de4e2679cde14b70cc216a419bf759b10f8534f1d7d79b2aa84"
+    },
+    "sheets/deck-triangle.png": {
+      "bytes": 8494,
+      "sha256": "7d4d9ad3709b8e30382e93a018d65d31c67ea27a6993ad2f093b15cf6862f593"
+    },
+    "sheets/hull-bow.png": {
+      "bytes": 31909,
+      "sha256": "7b903ef949529ec29b7235d754373d69d54d57bb402c4a6d79076fc604423de0"
+    },
+    "sheets/hull-corner.png": {
+      "bytes": 22883,
+      "sha256": "f53dcb265e40c7c26b5a241ffc3c1e127f1c3bfb20eabfbe3aea4295f6cfbea7"
+    },
+    "sheets/hull-diagonal.png": {
+      "bytes": 24020,
+      "sha256": "21702921633188d2866dd2de6a4b9bbf2f38d6f38d496f6bffc8fbb1ce2db5e5"
+    },
+    "sheets/hull-gunport-closed.png": {
+      "bytes": 26655,
+      "sha256": "d23667c4c6bfa8deaba7f8b0deed289ce961196adeff24747f830f986c95c356"
+    },
+    "sheets/hull-gunport-open.png": {
+      "bytes": 29991,
+      "sha256": "9a4ab72439961f97fe93dc69a3a0e334131ab561d61aedfda639026115c08866"
+    },
+    "sheets/hull-shoulder-port.png": {
+      "bytes": 30586,
+      "sha256": "ea3f39e37d6bdbcc85f8a1ff21e8c079c84a438f5d169ed1e46dd31a4cffea9c"
+    },
+    "sheets/hull-shoulder-starboard.png": {
+      "bytes": 28220,
+      "sha256": "1e59f5202b06bff595e18552052c28582cdae9db06c0050897de1f2eab3bd80b"
+    },
+    "sheets/hull-stern.png": {
+      "bytes": 21702,
+      "sha256": "3a3aa9f9c7b9ca17657056216485dfa2823400ad965a5677866513a83b20dc68"
+    },
+    "sheets/hull-wall.png": {
+      "bytes": 21702,
+      "sha256": "3a3aa9f9c7b9ca17657056216485dfa2823400ad965a5677866513a83b20dc68"
+    },
+    "sheets/lateen-caravel-folded.png": {
+      "bytes": 92100,
+      "sha256": "a7e3d5d6dd45d18c4380743bed1e6b46c60c515fe3b72c786e898ac7f0692ae6"
+    },
+    "sheets/lateen-caravel-open.png": {
+      "bytes": 121234,
+      "sha256": "7c5282a58de55ca5928df216ffca83c347df2635cebea97044f4ce8c92560e34"
+    },
+    "sheets/lateen-large-folded.png": {
+      "bytes": 150088,
+      "sha256": "31cb19f01990f10964ecadad98537c48540dc4d133874cfff95fb1ebc8acd233"
+    },
+    "sheets/lateen-large-open.png": {
+      "bytes": 214780,
+      "sha256": "bedf409a28307dc8afc6e5ff937c5720648189f3a81691a0d321ac1f7c440e02"
+    },
+    "sheets/lateen-short-folded.png": {
+      "bytes": 32731,
+      "sha256": "ab32ce49df91aa8605c14cf82771b7d86ebad52063731c60aa0cb969f1622924"
+    },
+    "sheets/lateen-short.png": {
+      "bytes": 36299,
+      "sha256": "0e252530b1b0b039ce58c109b01824034ed0b7f8f3c329b9cef787c947f2757e"
+    },
+    "sheets/lateen-tall-folded.png": {
+      "bytes": 43845,
+      "sha256": "2ca15d82cc881b7dbcc441e6980e2a6edddfc0d7fb923851c3f9ba4837b7b179"
+    },
+    "sheets/lateen-tall.png": {
+      "bytes": 52211,
+      "sha256": "d9c5d07f1b9be546cd2a5cc9b328ef36c91a73b209765d9a82e136b68011af34"
+    },
+    "sheets/rudder-large.png": {
+      "bytes": 19284,
+      "sha256": "49733bb2e46a328491f4152ed1580b3784ca1f5ac922f4dc1244247f456db888"
+    },
+    "sheets/rudder-original.png": {
+      "bytes": 12794,
+      "sha256": "eda56705d73228c5fa82d659496ecaf0a2eaf6a4d53a3dba2e9547b74a08d618"
+    },
+    "sheets/square-caravel-folded.png": {
+      "bytes": 98750,
+      "sha256": "fb5a32870bb603cb2339e8cc1a35b339cfb972d5b1424312b6ce173b3c5a248c"
+    },
+    "sheets/square-caravel-open.png": {
+      "bytes": 163025,
+      "sha256": "e5253766ba353b399e1258acaceb90b21ca570980a804f5efb1d7ddf61c07383"
+    },
+    "sheets/square-large-folded.png": {
+      "bytes": 165072,
+      "sha256": "df652d742a90ecbc51e99c81273294e701131ffb0ddee0d6ad2ef926d0bdf3a1"
+    },
+    "sheets/square-large-open.png": {
+      "bytes": 273378,
+      "sha256": "c0218ee066a1e2af1016f35dfea0032172a549e2cb2793eb2e78ed738a5d5e28"
+    },
+    "source/tests/ship-construction.test.cjs": {
+      "bytes": 5912,
+      "sha256": "a9b510599410ffd109d0ab83bf02a2ed0e9e6d4dae076a49deb5b3d917812bcb"
+    },
+    "source/tests/ship_construction.lua": {
+      "bytes": 3079,
+      "sha256": "b0b44bc2dfc98eca9585ae96a9ac5ebef507da99caf948b75ed9ea7ace1e61fc"
+    },
+    "source/tests/smoke_ship_construction.lua": {
+      "bytes": 3351,
+      "sha256": "cb8c3b0f3cc6b7d7bd21557e02417a9fae8fb0863ab79c2bdb4de317d914384f"
+    },
+    "source/tools/assemble-ship-construction.lua": {
+      "bytes": 7553,
+      "sha256": "a35feb12ce816651ad08fd5807a7f3a961951639bc41721f253df796f9eb75e7"
+    },
+    "source/tools/build-ship-construction.ps1": {
+      "bytes": 4163,
+      "sha256": "542993cfb0d3c3e72f6d4d254084754ce0938204a2561fc1bada0a7b2de02bdc"
+    },
+    "source/tools/export-ship-construction.lua": {
+      "bytes": 6925,
+      "sha256": "bb586d6452dcb9016031eb926d7138ae97623806f516bd5cd8c7267fa39619e3"
+    },
+    "source/tools/open-ship-construction.lua": {
+      "bytes": 782,
+      "sha256": "ac4581f6a9a05fcafd58496bad46a602301a565a2cc488831a177f925dd3cfd4"
+    },
+    "source/tools/open-ship-construction.ps1": {
+      "bytes": 2174,
+      "sha256": "4a24becb1c3b744e7aae8e622f29fd370cb036c5aa0da9fb757758e6e3823011"
+    },
+    "source/tools/package-ship-construction.cjs": {
+      "bytes": 8220,
+      "sha256": "6617e38401a3b679b5f05e7baf2874d50a85a1eed474fa220a38c483149547d6"
+    },
+    "source/tools/ship-construction-sources.json": {
+      "bytes": 127658,
+      "sha256": "0553324c3370c24a97610f06cc42001962815097e8c5b3ab78550ed0fd806a45"
+    },
+    "source/tools/ship-construction.cjs": {
+      "bytes": 15678,
+      "sha256": "a9b294e453dd9db4f9262abcd0e12f41b5578c9a505d1bca5f0188ce386a2c8b"
+    },
+    "source/tools/ship-surface-runtime.lua": {
+      "bytes": 1610,
+      "sha256": "121b43e1c15e39220fdacdc61baeb6cc120f8e2a191f8d34ae129b9d091ed7b9"
+    },
+    "source/tools/test-ship-construction.lua": {
+      "bytes": 1213,
+      "sha256": "a8f302c11f9395b9bc088084c712a371d63b86f2c636e4a6428ae16380839a0e"
+    },
+    "source/tools/verify-ship-construction-ui.ps1": {
+      "bytes": 2182,
+      "sha256": "8018db28fb3c8a46912137d9f24ad3560218fd619aad3c960fadc16ab3996863"
+    },
+    "sprites/deck-beam.png": {
+      "bytes": 221,
+      "sha256": "298ba47dc5c84124ae86af79754df328a3f2368a801ec36ce0599a6982105e0b"
+    },
+    "sprites/deck-hatch-closed.png": {
+      "bytes": 378,
+      "sha256": "f0f02bd6d219f1a519b7bcc6082db8ff194ad9f1fe155c0b165bb0f0cae7c88a"
+    },
+    "sprites/deck-hatch-open.png": {
+      "bytes": 789,
+      "sha256": "26e5f37b0e2ff47a00a0dbfb9e8d91191b682c1d4f95b30c00acec1d501386d2"
+    },
+    "sprites/deck-ladder.png": {
+      "bytes": 1197,
+      "sha256": "e783515023fdf67e1f1276236225840eadc665c51f2850c96644afb053667a9e"
+    },
+    "sprites/deck-panel.png": {
+      "bytes": 333,
+      "sha256": "49f767880273e57923a8f5398bc6e8ed9b4ea93bcc643d0308cb630b51103bd6"
+    },
+    "sprites/deck-post.png": {
+      "bytes": 514,
+      "sha256": "6af20188d1f1ab815011bb400ba182c975e2561eab5b4a3e77c1ad7dae24cbab"
+    },
+    "sprites/deck-rail-corner.png": {
+      "bytes": 605,
+      "sha256": "2ed39470f103b7e864410f6e84b71e67e95cc9ce6ffc4840cd0f5f1e8e05840d"
+    },
+    "sprites/deck-rail.png": {
+      "bytes": 429,
+      "sha256": "51479178aeeccda71db23a2a9fe3ef07650e939d191fa13d9eb63642463b79f1"
+    },
+    "sprites/deck-stairs.png": {
+      "bytes": 1918,
+      "sha256": "1667f2a260a93f2f42141de954cdc8b00b76dc6b4e25050cb77d034f6e2244eb"
+    },
+    "sprites/deck-triangle.png": {
+      "bytes": 394,
+      "sha256": "c65e20230a689093ae859d5d6988d06e75eb464772f5dc36ce2bcac238f81c2c"
+    },
+    "sprites/hull-bow.png": {
+      "bytes": 1219,
+      "sha256": "880c925d239d8ac899bfc2fa7dd537dfdec2f001989fd69c98e500d7e1ed0459"
+    },
+    "sprites/hull-corner.png": {
+      "bytes": 1117,
+      "sha256": "9eeca0824355bab84d2dd572e903079474a026af61139cd53244db074e1a57de"
+    },
+    "sprites/hull-diagonal.png": {
+      "bytes": 1173,
+      "sha256": "a1d174a5152cd61649699042599bb945b31cc83f20daa0ad9711c63db90dd473"
+    },
+    "sprites/hull-gunport-closed.png": {
+      "bytes": 1147,
+      "sha256": "e65e60d4d03a0aed66653d0d522e680f51c86a997ef5565404262686404a5356"
+    },
+    "sprites/hull-gunport-open.png": {
+      "bytes": 1211,
+      "sha256": "31749ad3f4be03703e03c6fd7fa569a53abcb8e8f4ecf159ecbd00f4661c7a8b"
+    },
+    "sprites/hull-shoulder-port.png": {
+      "bytes": 1267,
+      "sha256": "e3d48fd932756d8606a86f5f1c37f033d647a201b42faf611ae624258005f38b"
+    },
+    "sprites/hull-shoulder-starboard.png": {
+      "bytes": 1137,
+      "sha256": "4d90fbff20d3e13f10f7af53f250cd28102f6dbc9e68bc13849d6d00a55efd95"
+    },
+    "sprites/hull-stern.png": {
+      "bytes": 963,
+      "sha256": "3cd4ab277657778c696f6cd58b5a3b875c3c2032f77bf4a2b41fc9ac62b2e62a"
+    },
+    "sprites/hull-wall.png": {
+      "bytes": 963,
+      "sha256": "3cd4ab277657778c696f6cd58b5a3b875c3c2032f77bf4a2b41fc9ac62b2e62a"
+    },
+    "sprites/lateen-caravel-folded.png": {
+      "bytes": 3583,
+      "sha256": "483816b0a7069ae5a719e9344b904ce516b085c10906778da0d9018435940730"
+    },
+    "sprites/lateen-caravel-open.png": {
+      "bytes": 4325,
+      "sha256": "cb2d3693ba98e2187ccfb21051f2ecdbb12284dbc63cb71ea197911f77a156ed"
+    },
+    "sprites/lateen-large-folded.png": {
+      "bytes": 5371,
+      "sha256": "441d55044cda86ae0ce0a03a982fc9b3b86b0fa56d96121dc403f4fc00caceb0"
+    },
+    "sprites/lateen-large-open.png": {
+      "bytes": 6912,
+      "sha256": "debac7a899990bb1e8bd581bd47b60b106d049e1a41c908e3a8b2d6d9a9e7306"
+    },
+    "sprites/lateen-short-folded.png": {
+      "bytes": 1440,
+      "sha256": "814e9f067ef5eab3775bf3ef4796b711f15e1606c8ffa4de4fe3bd86e712b691"
+    },
+    "sprites/lateen-short.png": {
+      "bytes": 1631,
+      "sha256": "f5fbb1ff1eea8d52c71450969f0413c35adc2afa554c2229fff9a153517aefe6"
+    },
+    "sprites/lateen-tall-folded.png": {
+      "bytes": 1934,
+      "sha256": "c639d065c59b0fe08a109154ea87e33c15fe4f5cd7259a915a1dd6f54095a108"
+    },
+    "sprites/lateen-tall.png": {
+      "bytes": 2243,
+      "sha256": "36ec7159b39446db194e19230c96beff197ff0260c503dad398fb0870fb33808"
+    },
+    "sprites/rudder-large.png": {
+      "bytes": 693,
+      "sha256": "397be5abe15e7a42b6c62b094f098bab07d8eebfb8e5ee36e5f9bc9ab8b3a056"
+    },
+    "sprites/rudder-original.png": {
+      "bytes": 536,
+      "sha256": "0b7824e3a32cfd382532e78a25b3288a9acd2aa2a1282b05e0215314e3b9b1ec"
+    },
+    "sprites/square-caravel-folded.png": {
+      "bytes": 2929,
+      "sha256": "1f003f5e21bfe06800291875d08337b223a56d5176e61956cbba18edba59efb6"
+    },
+    "sprites/square-caravel-open.png": {
+      "bytes": 7060,
+      "sha256": "569807674febd7b1f77a379b4dce82c30d3a18f6f2bb3867a7b30a0c8fd0d29e"
+    },
+    "sprites/square-large-folded.png": {
+      "bytes": 4388,
+      "sha256": "4ed807ca1bc89602b136760f59e4ee887559986975563996efbce97abbefcfff"
+    },
+    "sprites/square-large-open.png": {
+      "bytes": 10207,
+      "sha256": "67a08a84823a9376403ec9e619c99485e2bb58069245bb177ecbe2afb8d7770b"
+    },
+    "ui-validation.json": {
+      "bytes": 374,
+      "sha256": "1291fbf13b09088f53e2d02d295c8aacce79aefe1262423025fbbed72ba889ac"
+    },
+    "ui-validation.json.backup": {
+      "bytes": 374,
+      "sha256": "1291fbf13b09088f53e2d02d295c8aacce79aefe1262423025fbbed72ba889ac"
+    },
+    "ui-validation.json.staging": {
+      "bytes": 374,
+      "sha256": "1291fbf13b09088f53e2d02d295c8aacce79aefe1262423025fbbed72ba889ac"
+    },
+    "validation.json": {
+      "bytes": 5968,
+      "sha256": "f3fd079e20e1a019ee95ebe786508ee4cea1bcdbaf0f3cb8a2af331a061ee18d"
+    },
+    "validation.json.backup": {
+      "bytes": 5968,
+      "sha256": "37b9b7e1ea2ffb383b0aab7642088f131ad970e6d22114109ca806c56b3d2d19"
+    },
+    "validation.json.staging": {
+      "bytes": 5968,
+      "sha256": "f3fd079e20e1a019ee95ebe786508ee4cea1bcdbaf0f3cb8a2af331a061ee18d"
+    },
+    "workflow-validation.json": {
+      "bytes": 1490,
+      "sha256": "934757c17fe76a2998540c026d40c1440f5a6c69c9cea6506ee6671497227cbd"
+    }
+  }
+}

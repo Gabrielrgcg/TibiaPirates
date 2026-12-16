@@ -1,0 +1,145 @@
+{
+  "source": "Ligase / ship stuff / sea-creatures-p45-2026-10-23",
+  "models": [
+    {
+      "id": "sea-hammerhead-shark",
+      "name": "Hammerhead shark",
+      "mythic": false,
+      "source": "definitions/sea-hammerhead-shark.json",
+      "sha256": "fb46c5a58a6a0add9e5586e83a11275f9014930a167980f3915669047466446c"
+    },
+    {
+      "id": "sea-great-white-shark",
+      "name": "Great white shark",
+      "mythic": false,
+      "source": "definitions/sea-great-white-shark.json",
+      "sha256": "0fad7de8e52997967c5111466a089f74601821064f5e71c5605e965e533d3e1f"
+    },
+    {
+      "id": "sea-tiger-shark",
+      "name": "Tiger shark",
+      "mythic": false,
+      "source": "definitions/sea-tiger-shark.json",
+      "sha256": "40d0aa208f5be59d0fcba27e284be040683269fdc0721eaede7a947836a4814f"
+    },
+    {
+      "id": "sea-whale-shark",
+      "name": "Whale shark",
+      "mythic": false,
+      "source": "definitions/sea-whale-shark.json",
+      "sha256": "b1700be78a48a0c203bda80a00f2180cdefa0461a537c0adb420f2fe8ac1b6ba"
+    },
+    {
+      "id": "sea-megalodon",
+      "name": "Megalodon",
+      "mythic": false,
+      "source": "definitions/sea-megalodon.json",
+      "sha256": "46f3ed184859522b117d4e100028e3b67269e1567f9e2e869c1dd8a1dbf90175"
+    },
+    {
+      "id": "sea-blue-whale",
+      "name": "Blue whale",
+      "mythic": false,
+      "source": "definitions/sea-blue-whale.json",
+      "sha256": "092b32d4d5aeff0a3ac129010f697f558833c9e206b744f595a1b740cf595ea9"
+    },
+    {
+      "id": "sea-humpback-whale",
+      "name": "Humpback whale",
+      "mythic": false,
+      "source": "definitions/sea-humpback-whale.json",
+      "sha256": "cbd78964f8f7688560d62f01520d0fc0e9aa706478345e10d11b668c70885369"
+    },
+    {
+      "id": "sea-sperm-whale",
+      "name": "Sperm whale",
+      "mythic": false,
+      "source": "definitions/sea-sperm-whale.json",
+      "sha256": "2483cad2d85ed641d18d31835e59f1ee5c2c5ee3bc3283464f1c74b2b52958b3"
+    },
+    {
+      "id": "sea-orca",
+      "name": "Orca",
+      "mythic": false,
+      "source": "definitions/sea-orca.json",
+      "sha256": "fb243dcbdb3e210415d3bb2bda9507d767327374c005d0646d42834c56351f08"
+    },
+    {
+      "id": "sea-narwhal",
+      "name": "Narwhal",
+      "mythic": false,
+      "source": "definitions/sea-narwhal.json",
+      "sha256": "f941d34ff568fa430ea2f0fa97ba1d50e7290a04c8b9f51532bd972b67391816"
+    },
+    {
+      "id": "sea-bottlenose-dolphin",
+      "name": "Bottlenose dolphin",
+      "mythic": false,
+      "source": "definitions/sea-bottlenose-dolphin.json",
+      "sha256": "24e4fe3bbb31fd945b7057a6365ce5645f0c88f533e3cece5f924947868d4227"
+    },
+    {
+      "id": "sea-manta-ray",
+      "name": "Manta ray",
+      "mythic": false,
+      "source": "definitions/sea-manta-ray.json",
+      "sha256": "3b9bb76c9cf610531658d58561e11230785c5baab123605af4d47f8b795238b3"
+    },
+    {
+      "id": "sea-swordfish",
+      "name": "Swordfish",
+      "mythic": false,
+      "source": "definitions/sea-swordfish.json",
+      "sha256": "443466d2d00fdfd76fa3429fbf5feee89790274d1f175ad403530ff3e56db4d0"
+    },
+    {
+      "id": "sea-bluefin-tuna",
+      "name": "Bluefin tuna",
+      "mythic": false,
+      "source": "definitions/sea-bluefin-tuna.json",
+      "sha256": "8967896ee0fdf555dc24e3dd52e26d8440d5e0d0fe24ecb2ee3268bf728b0d4d"
+    },
+    {
+      "id": "sea-ocean-sunfish",
+      "name": "Ocean sunfish",
+      "mythic": false,
+      "source": "definitions/sea-ocean-sunfish.json",
+      "sha256": "4d368c4ed6379886ef57fe1f185c13337c4ba47fe6487d80e8a57c7f56a37231"
+    },
+    {
+      "id": "sea-giant-squid",
+      "name": "Giant squid",
+      "mythic": false,
+      "source": "definitions/sea-giant-squid.json",
+      "sha256": "af8720600772f7d531ec1f9a18aa03ba3399a6862572f107d7de79952911838a"
+    },
+    {
+      "id": "sea-giant-pacific-octopus",
+      "name": "Giant Pacific octopus",
+      "mythic": false,
+      "source": "definitions/sea-giant-pacific-octopus.json",
+      "sha256": "015bdeb3041c9e8de634fbbd9b0d9163ee2e082a9b9ae9d082fa9d5fdc91ea57"
+    },
+    {
+      "id": "sea-moby-dick",
+      "name": "Moby Dick",
+      "mythic": true,
+      "source": "definitions/sea-moby-dick.json",
+      "sha256": "ef5ed64382ddd9d51258a673a3a9050c8fa3f1be8d78497a53f576189701926d"
+    },
+    {
+      "id": "sea-kraken",
+      "name": "Kraken",
+      "mythic": true,
+      "source": "definitions/sea-kraken.json",
+      "sha256": "18fae89b1453b2b3ab0327b893f75e6cd6302ccf6974644873f1453e3554b862"
+    },
+    {
+      "id": "sea-leviathan",
+      "name": "Leviathan",
+      "mythic": true,
+      "source": "definitions/sea-leviathan.json",
+      "sha256": "35245759b1a036b8c2920ec2d396092bbb420b40d6e8195a57c7269276edbc13"
+    }
+  ]
+}

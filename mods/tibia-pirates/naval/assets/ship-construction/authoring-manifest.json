@@ -1,0 +1,7495 @@
+{
+  "angles": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135,
+    150,
+    165,
+    180,
+    195,
+    210,
+    225,
+    240,
+    255,
+    270,
+    285,
+    300,
+    315,
+    330,
+    345
+  ],
+  "camera": "Tibia oblique",
+  "clearHeadroom": 96,
+  "collection": "Ship construction",
+  "deckStep": 100.8,
+  "models": [
+    {
+      "anchor": {
+        "x": 95,
+        "y": 95
+      },
+      "bounds": [
+        -79,
+        -79,
+        17,
+        17
+      ],
+      "height": 128,
+      "id": "lateen-short",
+      "model": "models/lateen-short.aseprite",
+      "name": "Lateen short - open",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Lateen short - open",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 95,
+        "y": 95
+      },
+      "parts": 118,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/lateen-short.json",
+      "sheet": "sheets/lateen-short.png",
+      "sizeFactor": 1,
+      "width": 128,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 15,
+          "x": 128,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 30,
+          "x": 256,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 45,
+          "x": 384,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 60,
+          "x": 512,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 75,
+          "x": 640,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 105,
+          "x": 128,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 120,
+          "x": 256,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 135,
+          "x": 384,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 150,
+          "x": 512,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 165,
+          "x": 640,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 195,
+          "x": 128,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 210,
+          "x": 256,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 225,
+          "x": 384,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 240,
+          "x": 512,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 255,
+          "x": 640,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 285,
+          "x": 128,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 300,
+          "x": 256,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 315,
+          "x": 384,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 330,
+          "x": 512,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 345,
+          "x": 640,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 95,
+        "y": 95
+      },
+      "bounds": [
+        -79,
+        -79,
+        17,
+        17
+      ],
+      "height": 128,
+      "id": "lateen-short-folded",
+      "model": "models/lateen-short-folded.aseprite",
+      "name": "Lateen short - folded",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Lateen short - folded",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 95,
+        "y": 95
+      },
+      "parts": 31,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/lateen-short-folded.json",
+      "sheet": "sheets/lateen-short-folded.png",
+      "sizeFactor": 1,
+      "width": 128,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 15,
+          "x": 128,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 30,
+          "x": 256,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 45,
+          "x": 384,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 60,
+          "x": 512,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 75,
+          "x": 640,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 105,
+          "x": 128,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 120,
+          "x": 256,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 135,
+          "x": 384,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 150,
+          "x": 512,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 165,
+          "x": 640,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 195,
+          "x": 128,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 210,
+          "x": 256,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 225,
+          "x": 384,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 240,
+          "x": 512,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 255,
+          "x": 640,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 285,
+          "x": 128,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 300,
+          "x": 256,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 315,
+          "x": 384,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 330,
+          "x": 512,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 345,
+          "x": 640,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 134.5,
+        "y": 134.5
+      },
+      "bounds": [
+        -116,
+        -116,
+        23,
+        23
+      ],
+      "height": 176,
+      "id": "lateen-tall",
+      "model": "models/lateen-tall.aseprite",
+      "name": "Lateen tall - open",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Lateen tall - open",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 134.5,
+        "y": 134.5
+      },
+      "parts": 118,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/lateen-tall.json",
+      "sheet": "sheets/lateen-tall.png",
+      "sizeFactor": 1,
+      "width": 176,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 15,
+          "x": 176,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 30,
+          "x": 352,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 45,
+          "x": 528,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 60,
+          "x": 704,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 75,
+          "x": 880,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 105,
+          "x": 176,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 120,
+          "x": 352,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 135,
+          "x": 528,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 150,
+          "x": 704,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 165,
+          "x": 880,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 195,
+          "x": 176,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 210,
+          "x": 352,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 225,
+          "x": 528,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 240,
+          "x": 704,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 255,
+          "x": 880,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 285,
+          "x": 176,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 300,
+          "x": 352,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 315,
+          "x": 528,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 330,
+          "x": 704,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 345,
+          "x": 880,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 134.5,
+        "y": 134.5
+      },
+      "bounds": [
+        -116,
+        -116,
+        23,
+        23
+      ],
+      "height": 176,
+      "id": "lateen-tall-folded",
+      "model": "models/lateen-tall-folded.aseprite",
+      "name": "Lateen tall - folded",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Lateen tall - folded",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 134.5,
+        "y": 134.5
+      },
+      "parts": 31,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/lateen-tall-folded.json",
+      "sheet": "sheets/lateen-tall-folded.png",
+      "sizeFactor": 1,
+      "width": 176,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 15,
+          "x": 176,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 30,
+          "x": 352,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 45,
+          "x": 528,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 60,
+          "x": 704,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 75,
+          "x": 880,
+          "y": 0,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 105,
+          "x": 176,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 120,
+          "x": 352,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 135,
+          "x": 528,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 150,
+          "x": 704,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 165,
+          "x": 880,
+          "y": 176,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 195,
+          "x": 176,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 210,
+          "x": 352,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 225,
+          "x": 528,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 240,
+          "x": 704,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 255,
+          "x": 880,
+          "y": 352,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 285,
+          "x": 176,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 300,
+          "x": 352,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 315,
+          "x": 528,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 330,
+          "x": 704,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        },
+        {
+          "angleDegrees": 345,
+          "x": 880,
+          "y": 528,
+          "width": 176,
+          "height": 176
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 246,
+        "y": 246
+      },
+      "bounds": [
+        -231,
+        -231,
+        43,
+        43
+      ],
+      "height": 304,
+      "id": "lateen-caravel-open",
+      "model": "models/lateen-caravel-open.aseprite",
+      "name": "Caravel lateen - open",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Caravel lateen - open",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 246,
+        "y": 246
+      },
+      "parts": 118,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/lateen-caravel-open.json",
+      "sheet": "sheets/lateen-caravel-open.png",
+      "sizeFactor": 2,
+      "width": 304,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 15,
+          "x": 304,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 30,
+          "x": 608,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 45,
+          "x": 912,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 60,
+          "x": 1216,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 75,
+          "x": 1520,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 105,
+          "x": 304,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 120,
+          "x": 608,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 135,
+          "x": 912,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 150,
+          "x": 1216,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 165,
+          "x": 1520,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 195,
+          "x": 304,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 210,
+          "x": 608,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 225,
+          "x": 912,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 240,
+          "x": 1216,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 255,
+          "x": 1520,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 285,
+          "x": 304,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 300,
+          "x": 608,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 315,
+          "x": 912,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 330,
+          "x": 1216,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 345,
+          "x": 1520,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 246,
+        "y": 246
+      },
+      "bounds": [
+        -231,
+        -231,
+        43,
+        43
+      ],
+      "height": 304,
+      "id": "lateen-caravel-folded",
+      "model": "models/lateen-caravel-folded.aseprite",
+      "name": "Caravel lateen - folded",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Caravel lateen - folded",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 246,
+        "y": 246
+      },
+      "parts": 31,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/lateen-caravel-folded.json",
+      "sheet": "sheets/lateen-caravel-folded.png",
+      "sizeFactor": 2,
+      "width": 304,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 15,
+          "x": 304,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 30,
+          "x": 608,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 45,
+          "x": 912,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 60,
+          "x": 1216,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 75,
+          "x": 1520,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 105,
+          "x": 304,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 120,
+          "x": 608,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 135,
+          "x": 912,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 150,
+          "x": 1216,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 165,
+          "x": 1520,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 195,
+          "x": 304,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 210,
+          "x": 608,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 225,
+          "x": 912,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 240,
+          "x": 1216,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 255,
+          "x": 1520,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 285,
+          "x": 304,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 300,
+          "x": 608,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 315,
+          "x": 912,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 330,
+          "x": 1216,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 345,
+          "x": 1520,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 366,
+        "y": 366
+      },
+      "bounds": [
+        -347,
+        -347,
+        63,
+        63
+      ],
+      "height": 448,
+      "id": "lateen-large-open",
+      "model": "models/lateen-large-open.aseprite",
+      "name": "Large ship lateen - open",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Large ship lateen - open",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 366,
+        "y": 366
+      },
+      "parts": 118,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/lateen-large-open.json",
+      "sheet": "sheets/lateen-large-open.png",
+      "sizeFactor": 3,
+      "width": 448,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 15,
+          "x": 448,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 30,
+          "x": 896,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 45,
+          "x": 1344,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 60,
+          "x": 1792,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 75,
+          "x": 2240,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 105,
+          "x": 448,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 120,
+          "x": 896,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 135,
+          "x": 1344,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 150,
+          "x": 1792,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 165,
+          "x": 2240,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 195,
+          "x": 448,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 210,
+          "x": 896,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 225,
+          "x": 1344,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 240,
+          "x": 1792,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 255,
+          "x": 2240,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 285,
+          "x": 448,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 300,
+          "x": 896,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 315,
+          "x": 1344,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 330,
+          "x": 1792,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 345,
+          "x": 2240,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 366,
+        "y": 366
+      },
+      "bounds": [
+        -347,
+        -347,
+        63,
+        63
+      ],
+      "height": 448,
+      "id": "lateen-large-folded",
+      "model": "models/lateen-large-folded.aseprite",
+      "name": "Large ship lateen - folded",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Large ship lateen - folded",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 366,
+        "y": 366
+      },
+      "parts": 31,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/lateen-large-folded.json",
+      "sheet": "sheets/lateen-large-folded.png",
+      "sizeFactor": 3,
+      "width": 448,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 15,
+          "x": 448,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 30,
+          "x": 896,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 45,
+          "x": 1344,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 60,
+          "x": 1792,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 75,
+          "x": 2240,
+          "y": 0,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 105,
+          "x": 448,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 120,
+          "x": 896,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 135,
+          "x": 1344,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 150,
+          "x": 1792,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 165,
+          "x": 2240,
+          "y": 448,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 195,
+          "x": 448,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 210,
+          "x": 896,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 225,
+          "x": 1344,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 240,
+          "x": 1792,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 255,
+          "x": 2240,
+          "y": 896,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 285,
+          "x": 448,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 300,
+          "x": 896,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 315,
+          "x": 1344,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 330,
+          "x": 1792,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        },
+        {
+          "angleDegrees": 345,
+          "x": 2240,
+          "y": 1344,
+          "width": 448,
+          "height": 448
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 251,
+        "y": 251
+      },
+      "bounds": [
+        -234,
+        -234,
+        36,
+        36
+      ],
+      "height": 304,
+      "id": "square-caravel-open",
+      "model": "models/square-caravel-open.aseprite",
+      "name": "Caravel square - open",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Caravel square - open",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 251,
+        "y": 251
+      },
+      "parts": 108,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/square-caravel-open.json",
+      "sheet": "sheets/square-caravel-open.png",
+      "sizeFactor": 2,
+      "width": 304,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 15,
+          "x": 304,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 30,
+          "x": 608,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 45,
+          "x": 912,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 60,
+          "x": 1216,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 75,
+          "x": 1520,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 105,
+          "x": 304,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 120,
+          "x": 608,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 135,
+          "x": 912,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 150,
+          "x": 1216,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 165,
+          "x": 1520,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 195,
+          "x": 304,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 210,
+          "x": 608,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 225,
+          "x": 912,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 240,
+          "x": 1216,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 255,
+          "x": 1520,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 285,
+          "x": 304,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 300,
+          "x": 608,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 315,
+          "x": 912,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 330,
+          "x": 1216,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 345,
+          "x": 1520,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 251,
+        "y": 251
+      },
+      "bounds": [
+        -234,
+        -234,
+        36,
+        36
+      ],
+      "height": 304,
+      "id": "square-caravel-folded",
+      "model": "models/square-caravel-folded.aseprite",
+      "name": "Caravel square - folded",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Caravel square - folded",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 251,
+        "y": 251
+      },
+      "parts": 34,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/square-caravel-folded.json",
+      "sheet": "sheets/square-caravel-folded.png",
+      "sizeFactor": 2,
+      "width": 304,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 15,
+          "x": 304,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 30,
+          "x": 608,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 45,
+          "x": 912,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 60,
+          "x": 1216,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 75,
+          "x": 1520,
+          "y": 0,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 105,
+          "x": 304,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 120,
+          "x": 608,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 135,
+          "x": 912,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 150,
+          "x": 1216,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 165,
+          "x": 1520,
+          "y": 304,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 195,
+          "x": 304,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 210,
+          "x": 608,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 225,
+          "x": 912,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 240,
+          "x": 1216,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 255,
+          "x": 1520,
+          "y": 608,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 285,
+          "x": 304,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 300,
+          "x": 608,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 315,
+          "x": 912,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 330,
+          "x": 1216,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        },
+        {
+          "angleDegrees": 345,
+          "x": 1520,
+          "y": 912,
+          "width": 304,
+          "height": 304
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 365,
+        "y": 365
+      },
+      "bounds": [
+        -351,
+        -351,
+        53,
+        53
+      ],
+      "height": 432,
+      "id": "square-large-open",
+      "model": "models/square-large-open.aseprite",
+      "name": "Large ship square - open",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Large ship square - open",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 365,
+        "y": 365
+      },
+      "parts": 108,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/square-large-open.json",
+      "sheet": "sheets/square-large-open.png",
+      "sizeFactor": 3,
+      "width": 432,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 15,
+          "x": 432,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 30,
+          "x": 864,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 45,
+          "x": 1296,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 60,
+          "x": 1728,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 75,
+          "x": 2160,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 105,
+          "x": 432,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 120,
+          "x": 864,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 135,
+          "x": 1296,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 150,
+          "x": 1728,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 165,
+          "x": 2160,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 195,
+          "x": 432,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 210,
+          "x": 864,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 225,
+          "x": 1296,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 240,
+          "x": 1728,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 255,
+          "x": 2160,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 285,
+          "x": 432,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 300,
+          "x": 864,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 315,
+          "x": 1296,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 330,
+          "x": 1728,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 345,
+          "x": 2160,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 365,
+        "y": 365
+      },
+      "bounds": [
+        -351,
+        -351,
+        53,
+        53
+      ],
+      "height": 432,
+      "id": "square-large-folded",
+      "model": "models/square-large-folded.aseprite",
+      "name": "Large ship square - folded",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Large ship square - folded",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 365,
+        "y": 365
+      },
+      "parts": 34,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/square-large-folded.json",
+      "sheet": "sheets/square-large-folded.png",
+      "sizeFactor": 3,
+      "width": 432,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 15,
+          "x": 432,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 30,
+          "x": 864,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 45,
+          "x": 1296,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 60,
+          "x": 1728,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 75,
+          "x": 2160,
+          "y": 0,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 105,
+          "x": 432,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 120,
+          "x": 864,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 135,
+          "x": 1296,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 150,
+          "x": 1728,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 165,
+          "x": 2160,
+          "y": 432,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 195,
+          "x": 432,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 210,
+          "x": 864,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 225,
+          "x": 1296,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 240,
+          "x": 1728,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 255,
+          "x": 2160,
+          "y": 864,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 285,
+          "x": 432,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 300,
+          "x": 864,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 315,
+          "x": 1296,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 330,
+          "x": 1728,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        },
+        {
+          "angleDegrees": 345,
+          "x": 2160,
+          "y": 1296,
+          "width": 432,
+          "height": 432
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 40.5,
+        "y": 40.5
+      },
+      "bounds": [
+        -25,
+        -25,
+        24,
+        24
+      ],
+      "height": 80,
+      "id": "rudder-original",
+      "model": "models/rudder-original.aseprite",
+      "name": "Rudder - original",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Rudder - original",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 40.5,
+        "y": 40.5
+      },
+      "parts": 19,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/rudder-original.json",
+      "sheet": "sheets/rudder-original.png",
+      "width": 80,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 15,
+          "x": 80,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 30,
+          "x": 160,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 45,
+          "x": 240,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 60,
+          "x": 320,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 75,
+          "x": 400,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 105,
+          "x": 80,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 120,
+          "x": 160,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 135,
+          "x": 240,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 150,
+          "x": 320,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 165,
+          "x": 400,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 195,
+          "x": 80,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 210,
+          "x": 160,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 225,
+          "x": 240,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 240,
+          "x": 320,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 255,
+          "x": 400,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 285,
+          "x": 80,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 300,
+          "x": 160,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 315,
+          "x": 240,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 330,
+          "x": 320,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 345,
+          "x": 400,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 52.5,
+        "y": 52.5
+      },
+      "bounds": [
+        -33,
+        -33,
+        40,
+        40
+      ],
+      "height": 112,
+      "id": "rudder-large",
+      "model": "models/rudder-large.aseprite",
+      "name": "Rudder - enlarged blade",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Rudder - enlarged blade",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 52.5,
+        "y": 52.5
+      },
+      "parts": 19,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/rudder-large.json",
+      "sheet": "sheets/rudder-large.png",
+      "width": 112,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 15,
+          "x": 112,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 30,
+          "x": 224,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 45,
+          "x": 336,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 60,
+          "x": 448,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 75,
+          "x": 560,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 105,
+          "x": 112,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 120,
+          "x": 224,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 135,
+          "x": 336,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 150,
+          "x": 448,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 165,
+          "x": 560,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 195,
+          "x": 112,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 210,
+          "x": 224,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 225,
+          "x": 336,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 240,
+          "x": 448,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 255,
+          "x": 560,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 285,
+          "x": 112,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 300,
+          "x": 224,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 315,
+          "x": 336,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 330,
+          "x": 448,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 345,
+          "x": 560,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 79.5,
+        "y": 79.5
+      },
+      "bounds": [
+        -64,
+        -64,
+        17,
+        17
+      ],
+      "height": 112,
+      "id": "hull-wall",
+      "joints": [
+        {
+          "x": -16,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 16,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "model": "models/hull-wall.aseprite",
+      "name": "Hull - straight wall",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Hull - straight wall",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 79.5,
+        "y": 79.5
+      },
+      "parts": 28,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/hull-wall.json",
+      "sheet": "sheets/hull-wall.png",
+      "width": 112,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 15,
+          "x": 112,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 30,
+          "x": 224,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 45,
+          "x": 336,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 60,
+          "x": 448,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 75,
+          "x": 560,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 105,
+          "x": 112,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 120,
+          "x": 224,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 135,
+          "x": 336,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 150,
+          "x": 448,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 165,
+          "x": 560,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 195,
+          "x": 112,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 210,
+          "x": 224,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 225,
+          "x": 336,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 240,
+          "x": 448,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 255,
+          "x": 560,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 285,
+          "x": 112,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 300,
+          "x": 224,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 315,
+          "x": 336,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 330,
+          "x": 448,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 345,
+          "x": 560,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 79.5,
+        "y": 79.5
+      },
+      "bounds": [
+        -64,
+        -64,
+        17,
+        17
+      ],
+      "height": 112,
+      "id": "hull-gunport-open",
+      "joints": [
+        {
+          "x": -16,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 16,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "model": "models/hull-gunport-open.aseprite",
+      "name": "Hull - gunport open",
+      "opening": {
+        "bottom": 8,
+        "top": 40,
+        "width": 24
+      },
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Hull - gunport open",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 79.5,
+        "y": 79.5
+      },
+      "parts": 45,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/hull-gunport-open.json",
+      "sheet": "sheets/hull-gunport-open.png",
+      "width": 112,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 15,
+          "x": 112,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 30,
+          "x": 224,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 45,
+          "x": 336,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 60,
+          "x": 448,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 75,
+          "x": 560,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 105,
+          "x": 112,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 120,
+          "x": 224,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 135,
+          "x": 336,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 150,
+          "x": 448,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 165,
+          "x": 560,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 195,
+          "x": 112,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 210,
+          "x": 224,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 225,
+          "x": 336,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 240,
+          "x": 448,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 255,
+          "x": 560,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 285,
+          "x": 112,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 300,
+          "x": 224,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 315,
+          "x": 336,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 330,
+          "x": 448,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 345,
+          "x": 560,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 79.5,
+        "y": 79.5
+      },
+      "bounds": [
+        -64,
+        -64,
+        17,
+        17
+      ],
+      "height": 112,
+      "id": "hull-gunport-closed",
+      "joints": [
+        {
+          "x": -16,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 16,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "model": "models/hull-gunport-closed.aseprite",
+      "name": "Hull - gunport closed",
+      "opening": {
+        "bottom": 8,
+        "top": 40,
+        "width": 24
+      },
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Hull - gunport closed",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 79.5,
+        "y": 79.5
+      },
+      "parts": 45,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/hull-gunport-closed.json",
+      "sheet": "sheets/hull-gunport-closed.png",
+      "width": 112,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 15,
+          "x": 112,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 30,
+          "x": 224,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 45,
+          "x": 336,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 60,
+          "x": 448,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 75,
+          "x": 560,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 105,
+          "x": 112,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 120,
+          "x": 224,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 135,
+          "x": 336,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 150,
+          "x": 448,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 165,
+          "x": 560,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 195,
+          "x": 112,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 210,
+          "x": 224,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 225,
+          "x": 336,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 240,
+          "x": 448,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 255,
+          "x": 560,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 285,
+          "x": 112,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 300,
+          "x": 224,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 315,
+          "x": 336,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 330,
+          "x": 448,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 345,
+          "x": 560,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 80,
+        "y": 80
+      },
+      "bounds": [
+        -65,
+        -65,
+        17,
+        17
+      ],
+      "height": 112,
+      "id": "hull-corner",
+      "joints": [
+        {
+          "x": -16,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 16,
+          "z": 0
+        }
+      ],
+      "model": "models/hull-corner.aseprite",
+      "name": "Hull - corner",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Hull - corner",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 80,
+        "y": 80
+      },
+      "parts": 56,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/hull-corner.json",
+      "sheet": "sheets/hull-corner.png",
+      "width": 112,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 15,
+          "x": 112,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 30,
+          "x": 224,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 45,
+          "x": 336,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 60,
+          "x": 448,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 75,
+          "x": 560,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 105,
+          "x": 112,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 120,
+          "x": 224,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 135,
+          "x": 336,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 150,
+          "x": 448,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 165,
+          "x": 560,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 195,
+          "x": 112,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 210,
+          "x": 224,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 225,
+          "x": 336,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 240,
+          "x": 448,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 255,
+          "x": 560,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 285,
+          "x": 112,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 300,
+          "x": 224,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 315,
+          "x": 336,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 330,
+          "x": 448,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 345,
+          "x": 560,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 88,
+        "y": 88
+      },
+      "bounds": [
+        -71,
+        -71,
+        23,
+        23
+      ],
+      "height": 128,
+      "id": "hull-diagonal",
+      "joints": [
+        {
+          "x": -16,
+          "y": -16,
+          "z": 0
+        },
+        {
+          "x": 16,
+          "y": 16,
+          "z": 0
+        }
+      ],
+      "model": "models/hull-diagonal.aseprite",
+      "name": "Hull - diagonal",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Hull - diagonal",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 88,
+        "y": 88
+      },
+      "parts": 28,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/hull-diagonal.json",
+      "sheet": "sheets/hull-diagonal.png",
+      "width": 128,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 15,
+          "x": 128,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 30,
+          "x": 256,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 45,
+          "x": 384,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 60,
+          "x": 512,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 75,
+          "x": 640,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 105,
+          "x": 128,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 120,
+          "x": 256,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 135,
+          "x": 384,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 150,
+          "x": 512,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 165,
+          "x": 640,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 195,
+          "x": 128,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 210,
+          "x": 256,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 225,
+          "x": 384,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 240,
+          "x": 512,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 255,
+          "x": 640,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 285,
+          "x": 128,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 300,
+          "x": 256,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 315,
+          "x": 384,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 330,
+          "x": 512,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 345,
+          "x": 640,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 88,
+        "y": 88
+      },
+      "bounds": [
+        -71,
+        -71,
+        23,
+        23
+      ],
+      "height": 128,
+      "id": "hull-shoulder-port",
+      "joints": [
+        {
+          "x": -16,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 16,
+          "y": 16,
+          "z": 0
+        }
+      ],
+      "model": "models/hull-shoulder-port.aseprite",
+      "name": "Hull - port shoulder",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Hull - port shoulder",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 88,
+        "y": 88
+      },
+      "parts": 56,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/hull-shoulder-port.json",
+      "sheet": "sheets/hull-shoulder-port.png",
+      "width": 128,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 15,
+          "x": 128,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 30,
+          "x": 256,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 45,
+          "x": 384,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 60,
+          "x": 512,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 75,
+          "x": 640,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 105,
+          "x": 128,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 120,
+          "x": 256,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 135,
+          "x": 384,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 150,
+          "x": 512,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 165,
+          "x": 640,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 195,
+          "x": 128,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 210,
+          "x": 256,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 225,
+          "x": 384,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 240,
+          "x": 512,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 255,
+          "x": 640,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 285,
+          "x": 128,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 300,
+          "x": 256,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 315,
+          "x": 384,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 330,
+          "x": 512,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 345,
+          "x": 640,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 88,
+        "y": 88
+      },
+      "bounds": [
+        -71,
+        -71,
+        23,
+        23
+      ],
+      "height": 128,
+      "id": "hull-shoulder-starboard",
+      "joints": [
+        {
+          "x": -16,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 16,
+          "y": -16,
+          "z": 0
+        }
+      ],
+      "model": "models/hull-shoulder-starboard.aseprite",
+      "name": "Hull - starboard shoulder",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Hull - starboard shoulder",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 88,
+        "y": 88
+      },
+      "parts": 56,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/hull-shoulder-starboard.json",
+      "sheet": "sheets/hull-shoulder-starboard.png",
+      "width": 128,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 15,
+          "x": 128,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 30,
+          "x": 256,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 45,
+          "x": 384,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 60,
+          "x": 512,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 75,
+          "x": 640,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 105,
+          "x": 128,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 120,
+          "x": 256,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 135,
+          "x": 384,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 150,
+          "x": 512,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 165,
+          "x": 640,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 195,
+          "x": 128,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 210,
+          "x": 256,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 225,
+          "x": 384,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 240,
+          "x": 512,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 255,
+          "x": 640,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 285,
+          "x": 128,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 300,
+          "x": 256,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 315,
+          "x": 384,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 330,
+          "x": 512,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 345,
+          "x": 640,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 88,
+        "y": 88
+      },
+      "bounds": [
+        -71,
+        -71,
+        23,
+        23
+      ],
+      "height": 128,
+      "id": "hull-bow",
+      "joints": [
+        {
+          "x": -16,
+          "y": -16,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": -16,
+          "y": 16,
+          "z": 0
+        }
+      ],
+      "model": "models/hull-bow.aseprite",
+      "name": "Hull - pointed bow",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Hull - pointed bow",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 88,
+        "y": 88
+      },
+      "parts": 56,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/hull-bow.json",
+      "sheet": "sheets/hull-bow.png",
+      "width": 128,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 15,
+          "x": 128,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 30,
+          "x": 256,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 45,
+          "x": 384,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 60,
+          "x": 512,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 75,
+          "x": 640,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 105,
+          "x": 128,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 120,
+          "x": 256,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 135,
+          "x": 384,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 150,
+          "x": 512,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 165,
+          "x": 640,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 195,
+          "x": 128,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 210,
+          "x": 256,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 225,
+          "x": 384,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 240,
+          "x": 512,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 255,
+          "x": 640,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 285,
+          "x": 128,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 300,
+          "x": 256,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 315,
+          "x": 384,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 330,
+          "x": 512,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 345,
+          "x": 640,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 79.5,
+        "y": 79.5
+      },
+      "bounds": [
+        -64,
+        -64,
+        17,
+        17
+      ],
+      "height": 112,
+      "id": "hull-stern",
+      "joints": [
+        {
+          "x": -16,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 16,
+          "y": 0,
+          "z": 0
+        }
+      ],
+      "model": "models/hull-stern.aseprite",
+      "name": "Hull - stern panel",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Hull - stern panel",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 79.5,
+        "y": 79.5
+      },
+      "parts": 28,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/hull-stern.json",
+      "sheet": "sheets/hull-stern.png",
+      "width": 112,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 15,
+          "x": 112,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 30,
+          "x": 224,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 45,
+          "x": 336,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 60,
+          "x": 448,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 75,
+          "x": 560,
+          "y": 0,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 105,
+          "x": 112,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 120,
+          "x": 224,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 135,
+          "x": 336,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 150,
+          "x": 448,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 165,
+          "x": 560,
+          "y": 112,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 195,
+          "x": 112,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 210,
+          "x": 224,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 225,
+          "x": 336,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 240,
+          "x": 448,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 255,
+          "x": 560,
+          "y": 224,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 285,
+          "x": 112,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 300,
+          "x": 224,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 315,
+          "x": 336,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 330,
+          "x": 448,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        },
+        {
+          "angleDegrees": 345,
+          "x": 560,
+          "y": 336,
+          "width": 112,
+          "height": 112
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 38.5,
+        "y": 38.5
+      },
+      "bounds": [
+        -23,
+        -23,
+        26,
+        26
+      ],
+      "height": 80,
+      "id": "deck-panel",
+      "model": "models/deck-panel.aseprite",
+      "name": "Deck - panel",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Deck - panel",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 38.5,
+        "y": 38.5
+      },
+      "parts": 8,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/deck-panel.json",
+      "sheet": "sheets/deck-panel.png",
+      "width": 80,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 15,
+          "x": 80,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 30,
+          "x": 160,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 45,
+          "x": 240,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 60,
+          "x": 320,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 75,
+          "x": 400,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 105,
+          "x": 80,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 120,
+          "x": 160,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 135,
+          "x": 240,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 150,
+          "x": 320,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 165,
+          "x": 400,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 195,
+          "x": 80,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 210,
+          "x": 160,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 225,
+          "x": 240,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 240,
+          "x": 320,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 255,
+          "x": 400,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 285,
+          "x": 80,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 300,
+          "x": 160,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 315,
+          "x": 240,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 330,
+          "x": 320,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 345,
+          "x": 400,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 38.5,
+        "y": 38.5
+      },
+      "bounds": [
+        -23,
+        -23,
+        26,
+        26
+      ],
+      "height": 80,
+      "id": "deck-triangle",
+      "model": "models/deck-triangle.aseprite",
+      "name": "Deck - triangle",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Deck - triangle",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 38.5,
+        "y": 38.5
+      },
+      "parts": 9,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/deck-triangle.json",
+      "sheet": "sheets/deck-triangle.png",
+      "width": 80,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 15,
+          "x": 80,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 30,
+          "x": 160,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 45,
+          "x": 240,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 60,
+          "x": 320,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 75,
+          "x": 400,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 105,
+          "x": 80,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 120,
+          "x": 160,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 135,
+          "x": 240,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 150,
+          "x": 320,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 165,
+          "x": 400,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 195,
+          "x": 80,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 210,
+          "x": 160,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 225,
+          "x": 240,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 240,
+          "x": 320,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 255,
+          "x": 400,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 285,
+          "x": 80,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 300,
+          "x": 160,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 315,
+          "x": 240,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 330,
+          "x": 320,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 345,
+          "x": 400,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 30,
+        "y": 30
+      },
+      "bounds": [
+        -17,
+        -17,
+        21,
+        21
+      ],
+      "height": 64,
+      "id": "deck-beam",
+      "model": "models/deck-beam.aseprite",
+      "name": "Deck - beam",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Deck - beam",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 30,
+        "y": 30
+      },
+      "parts": 1,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/deck-beam.json",
+      "sheet": "sheets/deck-beam.png",
+      "width": 64,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 15,
+          "x": 64,
+          "y": 0,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 30,
+          "x": 128,
+          "y": 0,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 45,
+          "x": 192,
+          "y": 0,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 60,
+          "x": 256,
+          "y": 0,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 75,
+          "x": 320,
+          "y": 0,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 64,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 105,
+          "x": 64,
+          "y": 64,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 120,
+          "x": 128,
+          "y": 64,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 135,
+          "x": 192,
+          "y": 64,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 150,
+          "x": 256,
+          "y": 64,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 165,
+          "x": 320,
+          "y": 64,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 128,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 195,
+          "x": 64,
+          "y": 128,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 210,
+          "x": 128,
+          "y": 128,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 225,
+          "x": 192,
+          "y": 128,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 240,
+          "x": 256,
+          "y": 128,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 255,
+          "x": 320,
+          "y": 128,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 192,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 285,
+          "x": 64,
+          "y": 192,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 300,
+          "x": 128,
+          "y": 192,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 315,
+          "x": 192,
+          "y": 192,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 330,
+          "x": 256,
+          "y": 192,
+          "width": 64,
+          "height": 64
+        },
+        {
+          "angleDegrees": 345,
+          "x": 320,
+          "y": 192,
+          "width": 64,
+          "height": 64
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 64,
+        "y": 64
+      },
+      "bounds": [
+        -52,
+        -52,
+        4,
+        4
+      ],
+      "height": 80,
+      "id": "deck-post",
+      "model": "models/deck-post.aseprite",
+      "name": "Deck - post",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Deck - post",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 64,
+        "y": 64
+      },
+      "parts": 3,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/deck-post.json",
+      "sheet": "sheets/deck-post.png",
+      "width": 80,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 15,
+          "x": 80,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 30,
+          "x": 160,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 45,
+          "x": 240,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 60,
+          "x": 320,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 75,
+          "x": 400,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 105,
+          "x": 80,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 120,
+          "x": 160,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 135,
+          "x": 240,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 150,
+          "x": 320,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 165,
+          "x": 400,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 195,
+          "x": 80,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 210,
+          "x": 160,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 225,
+          "x": 240,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 240,
+          "x": 320,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 255,
+          "x": 400,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 285,
+          "x": 80,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 300,
+          "x": 160,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 315,
+          "x": 240,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 330,
+          "x": 320,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 345,
+          "x": 400,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 47.5,
+        "y": 47.5
+      },
+      "bounds": [
+        -33,
+        -33,
+        18,
+        18
+      ],
+      "height": 80,
+      "id": "deck-rail",
+      "model": "models/deck-rail.aseprite",
+      "name": "Deck - rail",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Deck - rail",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 47.5,
+        "y": 47.5
+      },
+      "parts": 4,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/deck-rail.json",
+      "sheet": "sheets/deck-rail.png",
+      "width": 80,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 15,
+          "x": 80,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 30,
+          "x": 160,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 45,
+          "x": 240,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 60,
+          "x": 320,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 75,
+          "x": 400,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 105,
+          "x": 80,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 120,
+          "x": 160,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 135,
+          "x": 240,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 150,
+          "x": 320,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 165,
+          "x": 400,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 195,
+          "x": 80,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 210,
+          "x": 160,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 225,
+          "x": 240,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 240,
+          "x": 320,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 255,
+          "x": 400,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 285,
+          "x": 80,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 300,
+          "x": 160,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 315,
+          "x": 240,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 330,
+          "x": 320,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 345,
+          "x": 400,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 47.5,
+        "y": 47.5
+      },
+      "bounds": [
+        -33,
+        -33,
+        18,
+        18
+      ],
+      "height": 80,
+      "id": "deck-rail-corner",
+      "model": "models/deck-rail-corner.aseprite",
+      "name": "Deck - rail corner",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Deck - rail corner",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 47.5,
+        "y": 47.5
+      },
+      "parts": 8,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/deck-rail-corner.json",
+      "sheet": "sheets/deck-rail-corner.png",
+      "width": 80,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 15,
+          "x": 80,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 30,
+          "x": 160,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 45,
+          "x": 240,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 60,
+          "x": 320,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 75,
+          "x": 400,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 105,
+          "x": 80,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 120,
+          "x": 160,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 135,
+          "x": 240,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 150,
+          "x": 320,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 165,
+          "x": 400,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 195,
+          "x": 80,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 210,
+          "x": 160,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 225,
+          "x": 240,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 240,
+          "x": 320,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 255,
+          "x": 400,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 285,
+          "x": 80,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 300,
+          "x": 160,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 315,
+          "x": 240,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 330,
+          "x": 320,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 345,
+          "x": 400,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 128.5,
+        "y": 128.5
+      },
+      "bounds": [
+        -109,
+        -109,
+        44,
+        44
+      ],
+      "height": 192,
+      "id": "deck-stairs",
+      "model": "models/deck-stairs.aseprite",
+      "name": "Deck - stairs",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Deck - stairs",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 128.5,
+        "y": 128.5
+      },
+      "parts": 20,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/deck-stairs.json",
+      "sheet": "sheets/deck-stairs.png",
+      "width": 192,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 15,
+          "x": 192,
+          "y": 0,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 30,
+          "x": 384,
+          "y": 0,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 45,
+          "x": 576,
+          "y": 0,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 60,
+          "x": 768,
+          "y": 0,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 75,
+          "x": 960,
+          "y": 0,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 192,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 105,
+          "x": 192,
+          "y": 192,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 120,
+          "x": 384,
+          "y": 192,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 135,
+          "x": 576,
+          "y": 192,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 150,
+          "x": 768,
+          "y": 192,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 165,
+          "x": 960,
+          "y": 192,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 384,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 195,
+          "x": 192,
+          "y": 384,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 210,
+          "x": 384,
+          "y": 384,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 225,
+          "x": 576,
+          "y": 384,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 240,
+          "x": 768,
+          "y": 384,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 255,
+          "x": 960,
+          "y": 384,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 576,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 285,
+          "x": 192,
+          "y": 576,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 300,
+          "x": 384,
+          "y": 576,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 315,
+          "x": 576,
+          "y": 576,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 330,
+          "x": 768,
+          "y": 576,
+          "width": 192,
+          "height": 192
+        },
+        {
+          "angleDegrees": 345,
+          "x": 960,
+          "y": 576,
+          "width": 192,
+          "height": 192
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 93.5,
+        "y": 93.5
+      },
+      "bounds": [
+        -74,
+        -74,
+        15,
+        15
+      ],
+      "height": 128,
+      "id": "deck-ladder",
+      "model": "models/deck-ladder.aseprite",
+      "name": "Deck - ladder",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Deck - ladder",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 93.5,
+        "y": 93.5
+      },
+      "parts": 13,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/deck-ladder.json",
+      "sheet": "sheets/deck-ladder.png",
+      "width": 128,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 15,
+          "x": 128,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 30,
+          "x": 256,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 45,
+          "x": 384,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 60,
+          "x": 512,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 75,
+          "x": 640,
+          "y": 0,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 105,
+          "x": 128,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 120,
+          "x": 256,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 135,
+          "x": 384,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 150,
+          "x": 512,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 165,
+          "x": 640,
+          "y": 128,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 195,
+          "x": 128,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 210,
+          "x": 256,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 225,
+          "x": 384,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 240,
+          "x": 512,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 255,
+          "x": 640,
+          "y": 256,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 285,
+          "x": 128,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 300,
+          "x": 256,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 315,
+          "x": 384,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 330,
+          "x": 512,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        },
+        {
+          "angleDegrees": 345,
+          "x": 640,
+          "y": 384,
+          "width": 128,
+          "height": 128
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 52.5,
+        "y": 52.5
+      },
+      "bounds": [
+        -35,
+        -35,
+        26,
+        26
+      ],
+      "height": 96,
+      "id": "deck-hatch-open",
+      "model": "models/deck-hatch-open.aseprite",
+      "name": "Deck - hatch open",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Deck - hatch open",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 52.5,
+        "y": 52.5
+      },
+      "parts": 12,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/deck-hatch-open.json",
+      "sheet": "sheets/deck-hatch-open.png",
+      "width": 96,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 15,
+          "x": 96,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 30,
+          "x": 192,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 45,
+          "x": 288,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 60,
+          "x": 384,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 75,
+          "x": 480,
+          "y": 0,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 96,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 105,
+          "x": 96,
+          "y": 96,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 120,
+          "x": 192,
+          "y": 96,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 135,
+          "x": 288,
+          "y": 96,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 150,
+          "x": 384,
+          "y": 96,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 165,
+          "x": 480,
+          "y": 96,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 192,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 195,
+          "x": 96,
+          "y": 192,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 210,
+          "x": 192,
+          "y": 192,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 225,
+          "x": 288,
+          "y": 192,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 240,
+          "x": 384,
+          "y": 192,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 255,
+          "x": 480,
+          "y": 192,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 288,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 285,
+          "x": 96,
+          "y": 288,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 300,
+          "x": 192,
+          "y": 288,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 315,
+          "x": 288,
+          "y": 288,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 330,
+          "x": 384,
+          "y": 288,
+          "width": 96,
+          "height": 96
+        },
+        {
+          "angleDegrees": 345,
+          "x": 480,
+          "y": 288,
+          "width": 96,
+          "height": 96
+        }
+      ]
+    },
+    {
+      "anchor": {
+        "x": 38.5,
+        "y": 38.5
+      },
+      "bounds": [
+        -23,
+        -23,
+        26,
+        26
+      ],
+      "height": 80,
+      "id": "deck-hatch-closed",
+      "model": "models/deck-hatch-closed.aseprite",
+      "name": "Deck - hatch closed",
+      "options": {
+        "angle": 0,
+        "animation": "Rotation",
+        "axis": "Z",
+        "camera": "Tibia oblique",
+        "frameCount": 24,
+        "leafFlutter": 1.5,
+        "loop": true,
+        "newFps": 12,
+        "outerOutline": false,
+        "outline": true,
+        "resultName": "Deck - hatch closed",
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "scale": 1,
+        "shade": 35,
+        "smartOutline": false,
+        "smartOutlineStrength": 65,
+        "startFrame": 1,
+        "sweep": 360,
+        "woodSway": 0.8,
+        "x": 38.5,
+        "y": 38.5
+      },
+      "parts": 12,
+      "pivot": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "recipe": "definitions/deck-hatch-closed.json",
+      "sheet": "sheets/deck-hatch-closed.png",
+      "width": 80,
+      "frames": [
+        {
+          "angleDegrees": 0,
+          "x": 0,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 15,
+          "x": 80,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 30,
+          "x": 160,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 45,
+          "x": 240,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 60,
+          "x": 320,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 75,
+          "x": 400,
+          "y": 0,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 90,
+          "x": 0,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 105,
+          "x": 80,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 120,
+          "x": 160,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 135,
+          "x": 240,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 150,
+          "x": 320,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 165,
+          "x": 400,
+          "y": 80,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 180,
+          "x": 0,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 195,
+          "x": 80,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 210,
+          "x": 160,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 225,
+          "x": 240,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 240,
+          "x": 320,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 255,
+          "x": 400,
+          "y": 160,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 270,
+          "x": 0,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 285,
+          "x": 80,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 300,
+          "x": 160,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 315,
+          "x": 240,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 330,
+          "x": 320,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        },
+        {
+          "angleDegrees": 345,
+          "x": 400,
+          "y": 240,
+          "width": 80,
+          "height": 80
+        }
+      ]
+    }
+  ],
+  "pairs": [
+    [
+      "lateen-short",
+      "lateen-short-folded"
+    ],
+    [
+      "lateen-tall",
+      "lateen-tall-folded"
+    ],
+    [
+      "lateen-caravel-open",
+      "lateen-caravel-folded"
+    ],
+    [
+      "lateen-large-open",
+      "lateen-large-folded"
+    ],
+    [
+      "square-caravel-open",
+      "square-caravel-folded"
+    ],
+    [
+      "square-large-open",
+      "square-large-folded"
+    ]
+  ],
+  "slabThickness": 4.8,
+  "unitsPerMetre": 32,
+  "version": 1,
+  "sheetColumns": 6,
+  "sheetRows": 4
+}

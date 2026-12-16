@@ -1,0 +1,2 @@
+import {speciesById} from './marine-species.mjs';
+export function sharkFormCreatures(state){return (state.crew??[]).filter(a=>a.sharkForm&&a.water&&!a.dead).map(a=>({...speciesById('sea-great-white-shark'),id:'shark-form:'+a.id,speciesId:'sea-great-white-shark',x:a.water.x,y:a.water.y,z:(a.water.z??0)-.25,heading:a.facing??0,length:2.2,width:.6,bodyLength:2.2,bodyWidth:.6,hp:a.hp,maxHp:a.maxHp,swimPhase:state.time*2,swimSeed:.5,state:'swimming',attackAt:null,predator:false}));}

@@ -1,0 +1,688 @@
+{
+  "version": 1,
+  "author": "Original project-authored cannon; derived cuts of MIT nautical recipes",
+  "tool": "Aseprite 1.3.6 / installed LigAse Surface Creator",
+  "generator": [
+    "scripts/build-fractures.mjs",
+    "scripts/export-damage.lua"
+  ],
+  "sourceModuleSha256": "7b3d393ef8d7c46566185fd8698e085bf7f55b9d87af4162f26d32c16ceb153e",
+  "assets": {
+    "cannon-piercing-broken.png": {
+      "bytes": 464,
+      "sha256": "9fbc9e631f8ac28f415e8fc6d7be03f479ee7805b38fc9a04320e3d0573e3ca9"
+    },
+    "cannon-piercing-damaged.png": {
+      "bytes": 1442,
+      "sha256": "0b11db160bd5aecfeef3a014f5dff112e47a6f61f353d8f8aa1ac97fae0a5d1e"
+    },
+    "cannon-piercing.png": {
+      "bytes": 1424,
+      "sha256": "49f16fd15a7fc3cd9095ed8b01afdadffc3b4768f603aaa8a51df4adce3e6483"
+    },
+    "fractures.json": {
+      "bytes": 1176689,
+      "sha256": "922855379fb04b4e474e890d4bf6b00bb666b1395bc742a00b575d918f24ca7d"
+    },
+    "harbor-loadout.webp": {
+      "bytes": 64728,
+      "sha256": "8ec5a60f70fe6195405bc108aa89c0e3d3827bc7a1da3a05ccdbcba6fecbcbf8"
+    },
+    "models.json": {
+      "bytes": 4642,
+      "sha256": "ded43e82f29d6e0ef5e665c07860d62e3d8bd1a557b8e169038d63d099f37cd6"
+    },
+    "player-volley.webp": {
+      "bytes": 106206,
+      "sha256": "deff6edca5fa86e0cf1e66ffee3773cbfd3a08defab969dffbc62ae9b976ff3b"
+    },
+    "shipyard-purchases.webp": {
+      "bytes": 81642,
+      "sha256": "dd4664f1d952b88f5d16ff732d41e19f70cbc0c569aeabc2e21decbfd642a9a9"
+    },
+    "workshop.webp": {
+      "bytes": 77894,
+      "sha256": "f609daf0c59f1ebbab60eea7318f0efca317684ea32064772528db91c6d5a791"
+    },
+    "sources/anchor-body-model.json": {
+      "bytes": 11910,
+      "sha256": "a01d17734fa126655683c54a60d795aff00814cdbc14ba4557d64d11fa9796c6"
+    },
+    "sources/anchor-body.aseprite": {
+      "bytes": 1271,
+      "sha256": "82e9b13eedf153cfeac2b46ae4005401be1acf6b5ba706a81b163ea77abf1f7b"
+    },
+    "sources/anchor-chain-model.json": {
+      "bytes": 33683,
+      "sha256": "c1a95a053507ecfba11897820bbb7e0251210049bd507675b1ce0b5fb31aa5bb"
+    },
+    "sources/anchor-chain-windlass-model.json": {
+      "bytes": 21968,
+      "sha256": "162eaab3e23ca0523588301608ecd484982445e49b23dcc9cb6a6d393453c7c2"
+    },
+    "sources/anchor-chain-windlass.aseprite": {
+      "bytes": 1294,
+      "sha256": "913763bef4e4cb18f8de5e68a0e18fbe6ab287f96b74757c8766543a299d2e0e"
+    },
+    "sources/anchor-chain.aseprite": {
+      "bytes": 1513,
+      "sha256": "1be7a28b284dfd6d557217d7e2316bfd1d593b1db7aa078f90b5386f70af042e"
+    },
+    "sources/anchor-rope-model.json": {
+      "bytes": 33681,
+      "sha256": "6c95e0688beb29fd57a38816f05c53004bb5256879f0e47592196267a430c0dc"
+    },
+    "sources/anchor-rope-windlass-model.json": {
+      "bytes": 21966,
+      "sha256": "1819ed8d850d4b07f952aada32fe55ccd0377cc311df41cd1b10d70222f9788e"
+    },
+    "sources/anchor-rope-windlass.aseprite": {
+      "bytes": 1297,
+      "sha256": "e6ffe005387bacd1e4002eb83fa1bf5842277ba44593bf042c79407607ff8914"
+    },
+    "sources/anchor-rope.aseprite": {
+      "bytes": 1526,
+      "sha256": "b66c6c05bd6ef6f336b451f3c9cffcbd8c5c30a3c1ffc7fa5ec0238206a142f1"
+    },
+    "sources/barrel-rack-model.json": {
+      "bytes": 7577,
+      "sha256": "dd44a14a329f5197f8956a9d437cf7430f64cd0dc757a6edf6b0f1f362c8f652"
+    },
+    "sources/barrel-rack.aseprite": {
+      "bytes": 1604,
+      "sha256": "57131b487da168550ff2042b79377e01b25ea18258f0da2bb8756f4a87ea784e"
+    },
+    "sources/boarding-plank-model.json": {
+      "bytes": 6380,
+      "sha256": "0fdd0bd262d7ac76fc31737bad7557c161a7fc250afaafd66d89f25106e6f0b7"
+    },
+    "sources/boarding-plank.aseprite": {
+      "bytes": 1267,
+      "sha256": "0f874df943b64ef99478c3c8d4d1f3b1be806c1207ac459d1591574c53105e87"
+    },
+    "sources/boat-bow-model.json": {
+      "bytes": 24627,
+      "sha256": "3e6ae259b67e9d85444f2005d6d0db7793c89d97d089d902730ee4ea1f4a3520"
+    },
+    "sources/boat-bow.aseprite": {
+      "bytes": 1637,
+      "sha256": "3e25d68fe7f0f5deabfe2bb8b7c52216bbd95b1cc0f5453363bff41b2adbe1df"
+    },
+    "sources/boat-corner-model.json": {
+      "bytes": 15884,
+      "sha256": "72c4ac9772d2d9add181fc9469d98368fdd74fff983025ee692955c3e233a9a3"
+    },
+    "sources/boat-corner.aseprite": {
+      "bytes": 1357,
+      "sha256": "cf868f0b61b2156c168478d94f787346f14b8ab1317cd79040f3011f1e8676cb"
+    },
+    "sources/boat-diagonal-model.json": {
+      "bytes": 11596,
+      "sha256": "f7e5aa04f7d78d6b591ec876f6d2d40e6fdf138c03abde3f1749465be989e9c4"
+    },
+    "sources/boat-diagonal.aseprite": {
+      "bytes": 1321,
+      "sha256": "63667c1ad8e749c3881ff18d610845c303ccf9a62455e7cb5fc033540aeb90a1"
+    },
+    "sources/boat-shoulder-model.json": {
+      "bytes": 19590,
+      "sha256": "78ec3eeb6a3a728382cfd9ba14930c7790b8bfce1fa3bf363d2d0f66aca175b1"
+    },
+    "sources/boat-shoulder-port-model.json": {
+      "bytes": 19766,
+      "sha256": "f0b378b89d00a1599db0ff1703259b5b3e79f02cb10a22d90d45e586f89ca584"
+    },
+    "sources/boat-shoulder-port.aseprite": {
+      "bytes": 1354,
+      "sha256": "9a0d84aee5cc0be1a8435440f9e820219cc7ee88edc5d0023e4733bdd3c2a00e"
+    },
+    "sources/boat-shoulder.aseprite": {
+      "bytes": 1482,
+      "sha256": "0fab7699fa8b7b5dbec7738c049cd16e906ba41bcb57dd14299080b7b0b0824d"
+    },
+    "sources/boat-side-model.json": {
+      "bytes": 12985,
+      "sha256": "c38d862504c54b6c822534158ab011e2491026e70e416371025d4a737d82ee8d"
+    },
+    "sources/boat-side.aseprite": {
+      "bytes": 1372,
+      "sha256": "6a5dccba0e86b14b4501d329fb6d77195c2897384a707d2e8aebdbac5dbcaa9f"
+    },
+    "sources/boat-slope-model.json": {
+      "bytes": 14958,
+      "sha256": "8af84af8de21639cfef5b3fde3b82456c0c5ed4ec792b70cfff7398a6cbccd06"
+    },
+    "sources/boat-slope.aseprite": {
+      "bytes": 1517,
+      "sha256": "951fb8ac6baf55b9b5819d4ab6b87826813d3a3ca4960ad31bcef51a2466d674"
+    },
+    "sources/boat-steering-wheel-model.json": {
+      "bytes": 16995,
+      "sha256": "1a9628f632bee2ee288265e76e4915f7d75e2dcc476eca3daf0b8fe6457b8bfb"
+    },
+    "sources/boat-steering-wheel.aseprite": {
+      "bytes": 1837,
+      "sha256": "ee01a5e419026a85c12e1f0c947685a4a5ec7f78175e043756f6c93023aac089"
+    },
+    "sources/boat-stern-model.json": {
+      "bytes": 16669,
+      "sha256": "953c1b732e143e436fe5ba9aa77ade50df2d61a6068e712d229bbd7235230f5b"
+    },
+    "sources/boat-stern.aseprite": {
+      "bytes": 1346,
+      "sha256": "14d7ed22cd12ae90146704d0408a6b6dd22439d91a9765b5cfd953ea042b21d9"
+    },
+    "sources/bowsprit-model.json": {
+      "bytes": 4986,
+      "sha256": "933087e75abd9ddf7f2e441cc18b40e71232a0c6b86723febb5330226c350805"
+    },
+    "sources/bowsprit.aseprite": {
+      "bytes": 1610,
+      "sha256": "2bcac491c8e208813f77d3d0eaf0ca274ce89bafd7b7b538f3ac6b76b80f7cb6"
+    },
+    "sources/broken-mast-model.json": {
+      "bytes": 5763,
+      "sha256": "5f45c68c2f43e124eabbc3fe626c99fb28929d7dd263f86ad67a05168164394c"
+    },
+    "sources/broken-mast.aseprite": {
+      "bytes": 1659,
+      "sha256": "0135c61759d3f124f8227e213c4e42d59ccb9c9bc9a1db6618d818a9acb19b99"
+    },
+    "sources/cannon-large-model.json": {
+      "bytes": 30400,
+      "sha256": "1cb21e6ac84ade5a873de92c6abf3d41ed928eb21ec0891e2e7f09a149a5086f"
+    },
+    "sources/cannon-large.aseprite": {
+      "bytes": 1789,
+      "sha256": "a13520d6530f5df768dd912286ab6a9c80320f5e2565dc2eaa8dc1adb527e8f2"
+    },
+    "sources/cannon-piercing-model.json": {
+      "bytes": 8413,
+      "sha256": "a34627134b77b76eb8dd50f0ef316fd8d55335aab9bf4c0d36d92ca472f5c243"
+    },
+    "sources/cannon-piercing.aseprite": {
+      "bytes": 4034,
+      "sha256": "666d92a37678c9e364920dad2230a50ccf2030def1b764817a4dd2c3955d4c64"
+    },
+    "sources/cannon-small-model.json": {
+      "bytes": 30867,
+      "sha256": "e5ef5a0451d804f1a270db1ed7fa9964eedaaed1316d691c7036937018a1e083"
+    },
+    "sources/cannon-small.aseprite": {
+      "bytes": 1536,
+      "sha256": "fcd6d55b4270ae33c3750704099a845247c5196bfb33c392d502a278b33d48d8"
+    },
+    "sources/cannonball-stack-model.json": {
+      "bytes": 3590,
+      "sha256": "d91884f712d92d3cd37f4a93f4540c6dd7abcd1a37f22244b1bbc865ef625e9c"
+    },
+    "sources/cannonball-stack.aseprite": {
+      "bytes": 1401,
+      "sha256": "95dba612855335149e010514411f01c4033649df6b0cf907cdd09c450f4c8564"
+    },
+    "sources/capstan-model.json": {
+      "bytes": 6655,
+      "sha256": "573d15cf616b7bdb1c2d790a8ada850deb91aeed9b8394bc68a8dc586fa1c3d9"
+    },
+    "sources/capstan.aseprite": {
+      "bytes": 1535,
+      "sha256": "da4ae763ca0e9f277ee6fc2463b45ccf0d7806015489d710b342755ecffde90f"
+    },
+    "sources/captain-cabin-model.json": {
+      "bytes": 12249,
+      "sha256": "e6fd53d33f1a23a48481a2f7452faf8cb5de966071133f44dee12bc83c2915ee"
+    },
+    "sources/captain-cabin.aseprite": {
+      "bytes": 1510,
+      "sha256": "d0be842251ae90f0b59c0becfca9b4b46a61649ff69dc81cf81f7abad17e1fb4"
+    },
+    "sources/caravel-bow-model.json": {
+      "bytes": 36819,
+      "sha256": "6f17c749f546d85a031912b82a47e6246e2a2bd59554461831ce6b3d7bdc32a6"
+    },
+    "sources/caravel-bow.aseprite": {
+      "bytes": 1868,
+      "sha256": "966c39a1ec195f284ff5943dff98a5c79d3f85183e22ccae3c0ba21059594ef1"
+    },
+    "sources/caravel-corner-model.json": {
+      "bytes": 25325,
+      "sha256": "c3c21ad232ead1c843b441037a6112ecceef393b8dfd7624fbd15d0361e19a2b"
+    },
+    "sources/caravel-corner.aseprite": {
+      "bytes": 1512,
+      "sha256": "271a229b8eb0c4158ec130787480a8965ea853d46455914a2b4fb9d50779a392"
+    },
+    "sources/caravel-diagonal-model.json": {
+      "bytes": 17449,
+      "sha256": "2614d50f60d10d745fa09858d61d856cc1f0b9914104f0b0f604411bc47f5836"
+    },
+    "sources/caravel-diagonal.aseprite": {
+      "bytes": 1404,
+      "sha256": "09eac9994b6fc47b58c356888341b4aeb2326da685626e41ed7fe3b4951055cb"
+    },
+    "sources/caravel-shoulder-model.json": {
+      "bytes": 30427,
+      "sha256": "1147d24901ead3616f557a7696c8212e6fd741b39914e3a026add4b270eecb55"
+    },
+    "sources/caravel-shoulder-port-model.json": {
+      "bytes": 30767,
+      "sha256": "0fbaf02b2cf0a14e452108fe099613248e989c3a81f1941e2a51178957e615d9"
+    },
+    "sources/caravel-shoulder-port.aseprite": {
+      "bytes": 1491,
+      "sha256": "2ae231167af334a8d53fd7a90588435599e6c7fd1e82e42b4b19d4fb3c35b965"
+    },
+    "sources/caravel-shoulder.aseprite": {
+      "bytes": 1676,
+      "sha256": "5477ff8508f8ba1d81f6981da16d42e9ebf68ccdf17826f719cff9bfd53b02c7"
+    },
+    "sources/caravel-side-model.json": {
+      "bytes": 18645,
+      "sha256": "ba0e4d2ab5e44ad8e9b177333115c2b1dc1a4bc85cbe5efdd0230fe83821fb25"
+    },
+    "sources/caravel-side.aseprite": {
+      "bytes": 1482,
+      "sha256": "15cbcc60adc8f07236f2352aa4c88ab141e28abb006cbda959ef10ccdd57db44"
+    },
+    "sources/caravel-slope-model.json": {
+      "bytes": 20769,
+      "sha256": "0b09b4e88226817466bbc20aa761caa79ad091eb8d2984821ff9128a5b982c19"
+    },
+    "sources/caravel-slope.aseprite": {
+      "bytes": 1727,
+      "sha256": "1d678927f35f64ae42fad925cd9dbc40c9f7177779acd8610f55e8dd35dab3b2"
+    },
+    "sources/caravel-stern-model.json": {
+      "bytes": 22470,
+      "sha256": "9886d35d3aa66648a1971ab0f6a770f57efa0a9902d9b94358808633d5250e70"
+    },
+    "sources/caravel-stern.aseprite": {
+      "bytes": 1463,
+      "sha256": "1320391cf227c3ba0cd40ed9fe77edf11304aeda9911c01b11e1009242519c93"
+    },
+    "sources/carlin-ewe-model.json": {
+      "bytes": 15344,
+      "sha256": "1c94739b187abea57eb3c072bcad421c27ea49111bdcb71f991ee89d7cde39ff"
+    },
+    "sources/carlin-ewe.aseprite": {
+      "bytes": 1788,
+      "sha256": "d6db27ff650380279ec61af4f554dc5ea32c1a3d2fc6f564291c5ce00b3c1f25"
+    },
+    "sources/darama-lion-model.json": {
+      "bytes": 13361,
+      "sha256": "7ddb03b74f645fb4b9cf18a0ba20b9bfc3ee43cd11d98da7b0e883a476b387f9"
+    },
+    "sources/darama-lion.aseprite": {
+      "bytes": 1828,
+      "sha256": "ed2dfb322ca6c08d72495cd44946bc462c65248e259b21c4969d68f1939de2e9"
+    },
+    "sources/eagle-model.json": {
+      "bytes": 9730,
+      "sha256": "ea012ff06a8d762aab2ad52b34bef78c7a0c5766d90d8418f969afaea91d0bc2"
+    },
+    "sources/eagle.aseprite": {
+      "bytes": 1676,
+      "sha256": "f3ce67955c45229d0a19f2dceda7577012e64aa001950d3f0efe00eb60b96fea"
+    },
+    "sources/harpoon-large-model.json": {
+      "bytes": 24260,
+      "sha256": "62786e0e15b6efc1d341419c046b0990d9012dd0a812f97f827d0f3216a095d7"
+    },
+    "sources/harpoon-large.aseprite": {
+      "bytes": 1907,
+      "sha256": "b1a9fb7255caeb7295706eb1d82dd3706c90827be8c0adae06a3537e214fc0ac"
+    },
+    "sources/harpoon-small-model.json": {
+      "bytes": 23812,
+      "sha256": "aeb786753464185e44a42aeadf12eda4237ad79cc14563de731eaa51efc84fd6"
+    },
+    "sources/harpoon-small.aseprite": {
+      "bytes": 1611,
+      "sha256": "cc91407d9abefe49e6ec64d68c80af4a15e4aacef423d192d1ccd236b786bcda"
+    },
+    "sources/iron-ram-model.json": {
+      "bytes": 10479,
+      "sha256": "9f4b06cf351951f09e470630a8c057e679ec8bd53d1e46f72089fda330d446c8"
+    },
+    "sources/iron-ram.aseprite": {
+      "bytes": 1359,
+      "sha256": "4e12fabe87be7a08c2ebd736eb7c288e8d6902863fed15db2d4f322683c45b3a"
+    },
+    "sources/kraken-model.json": {
+      "bytes": 19738,
+      "sha256": "696d9877b586baf4430767538470d39bf7fb1f678ae844600860d0aadde80467"
+    },
+    "sources/kraken.aseprite": {
+      "bytes": 1813,
+      "sha256": "db3ef46bb1f59b10fde4919624bca8ef6835df7bb4c77611a778f1c4c8cc1779"
+    },
+    "sources/lantern-ghost-model.json": {
+      "bytes": 5803,
+      "sha256": "e0abfb91f265d17168c587e261b0435280d762c7587314b612557cff8fe7b861"
+    },
+    "sources/lantern-ghost.aseprite": {
+      "bytes": 1382,
+      "sha256": "ae044dfc5b01d33f469ddf5615be8cf0fbbc7d0f80459be8b147e58dcd2e379f"
+    },
+    "sources/lantern-iron-model.json": {
+      "bytes": 5801,
+      "sha256": "e09f3a585cd3abb9ad667453690512cd1ed8953bb032f47491953d9e85d0a9e3"
+    },
+    "sources/lantern-iron.aseprite": {
+      "bytes": 1384,
+      "sha256": "e16c141225649f29af0b07cc09c43c8fec247848ec4d0cc02f8249ceeefbd658"
+    },
+    "sources/lantern-royal-model.json": {
+      "bytes": 6045,
+      "sha256": "a363c4a5aa4fd8ea982a675dff90d39f0c8a7d74556d5a34af28b8c0f3b687c1"
+    },
+    "sources/lantern-royal.aseprite": {
+      "bytes": 1429,
+      "sha256": "f500ffa4ebba58de2ff59e3ba05cdc8d61e2c0286d118597992814a8037e9594"
+    },
+    "sources/lateen-short-model.json": {
+      "bytes": 40272,
+      "sha256": "4e143e966314587ccfb4503b0c26d6b5ce4df3fc60cc586a94d3d062aadefcf4"
+    },
+    "sources/lateen-short.aseprite": {
+      "bytes": 2067,
+      "sha256": "191fdd9c0875a9f2350fdf91886f0c8be5f375d198a792d3b1562b83d2249a28"
+    },
+    "sources/lateen-tall-model.json": {
+      "bytes": 40096,
+      "sha256": "639883c83a03b8f5b0156b9bf223d13d0d115f425febd127b506dab08ab749e7"
+    },
+    "sources/lateen-tall.aseprite": {
+      "bytes": 2455,
+      "sha256": "aa9a83169ed65505656cc29ebaa02a4b4668315595ed37fafcc9977da2775698"
+    },
+    "sources/lookout-mast-model.json": {
+      "bytes": 16870,
+      "sha256": "99a3a692e10f7b12bf2e16241f0347fe5e6bdc7e0ab4726916ac04d404e3380e"
+    },
+    "sources/lookout-mast.aseprite": {
+      "bytes": 2351,
+      "sha256": "7965b6f3d5a8a942ee29e63831426aac1f12f4c8b7d9b9853d717baf8245c025"
+    },
+    "sources/mast-short-folded-model.json": {
+      "bytes": 10008,
+      "sha256": "2fa175cad2a20bed4ad68ac6683524b03f7ed5b7de983cfe7a72b15d4e36455d"
+    },
+    "sources/mast-short-folded.aseprite": {
+      "bytes": 2085,
+      "sha256": "6cfa07e2e2c97661d4bd6aec7928e403dfe09871b7e159b63acc925a831dd200"
+    },
+    "sources/mast-short-open-model.json": {
+      "bytes": 38435,
+      "sha256": "216cafaf8811b861b50760fd204bf414781a14ba3692bb7af5aa1339e46ed051"
+    },
+    "sources/mast-short-open.aseprite": {
+      "bytes": 2425,
+      "sha256": "ab83bcb3056f07fb7fe18aa0a7421ef34547dfaf3585d09509232e8e42d3f0ef"
+    },
+    "sources/mast-tall-folded-model.json": {
+      "bytes": 9914,
+      "sha256": "8c41fef106e7cddc786647c9cc8b871585d0906cb4f7343d06ca609eefdf2cf7"
+    },
+    "sources/mast-tall-folded.aseprite": {
+      "bytes": 2309,
+      "sha256": "0a1aad7cbe739f889147596378f4636a8e3ed402ee4e91573a72bf35f68ed2a1"
+    },
+    "sources/mast-tall-open-model.json": {
+      "bytes": 38268,
+      "sha256": "3f7086ccc826d3694e56798cece3d84c675ff58cfbe3f2fc20a768688b1d8b19"
+    },
+    "sources/mast-tall-open.aseprite": {
+      "bytes": 2912,
+      "sha256": "4032a32612c19bc881602898904fbc8ae879fd4fb87df7d9c2eaf12815b6c96f"
+    },
+    "sources/mermaid-model.json": {
+      "bytes": 9193,
+      "sha256": "444d2a5b1167fa07ea137a2cd8e78cc56c5fc98dc39b8ab48be238f5e4aa865d"
+    },
+    "sources/mermaid.aseprite": {
+      "bytes": 1710,
+      "sha256": "ffe71ae48179afca70f1bde980793804ad0988147f6f39d574eadbe76ffce70b"
+    },
+    "sources/oar-large-lock-model.json": {
+      "bytes": 1651,
+      "sha256": "c73fa7dcc664d240d9ce311f090a8e58fc5415a1d803a89094be859364c85eb3"
+    },
+    "sources/oar-large-lock.aseprite": {
+      "bytes": 1476,
+      "sha256": "35c665a271f5afcf943c470151b2cd8dcaf7bc6e18da36692e63b66a72fabffa"
+    },
+    "sources/oar-large-model.json": {
+      "bytes": 5972,
+      "sha256": "0e22f9712e094012b1f9d05da85ed72acfe70b73aab6259d934b7f7c2ecf225b"
+    },
+    "sources/oar-large.aseprite": {
+      "bytes": 1860,
+      "sha256": "4c2f4de7bd68f5f7bef51e19616ffe56c028a134cd625a8f9ccadc33abc60ef4"
+    },
+    "sources/oar-small-lock-model.json": {
+      "bytes": 1651,
+      "sha256": "4c5d5d152c81d2ab5cec73e86fe7bc07ca310ea83aa113c0cc6af8148f19b5ac"
+    },
+    "sources/oar-small-lock.aseprite": {
+      "bytes": 1476,
+      "sha256": "35c665a271f5afcf943c470151b2cd8dcaf7bc6e18da36692e63b66a72fabffa"
+    },
+    "sources/oar-small-model.json": {
+      "bytes": 5942,
+      "sha256": "5e0b110da19b3dab55981cd90fa378d74b803bbc74bca8cd8a96a9c7f623aa00"
+    },
+    "sources/oar-small.aseprite": {
+      "bytes": 1822,
+      "sha256": "a111279e3c617c45907c1e9eaa97e19245d1c048a11e9f9b1b6480202e1970dc"
+    },
+    "sources/pirate-flagpole-model.json": {
+      "bytes": 19985,
+      "sha256": "2f1a3ccd55fdabdd75d674a0087fc9afb8fd25bb3da50db606ed2fccbb1d4523"
+    },
+    "sources/pirate-flagpole.aseprite": {
+      "bytes": 2011,
+      "sha256": "4e369b85c96e7b12d6a9790de61bf5bb66ba1ded6761e149a7968d07e9064513"
+    },
+    "sources/pirate-skull-model.json": {
+      "bytes": 9370,
+      "sha256": "a0540a632fe6de6d8fd9b7bc57fcbc6cb37f71ca0517a32377174f079d52e2c8"
+    },
+    "sources/pirate-skull.aseprite": {
+      "bytes": 1614,
+      "sha256": "1dff808c5df9f968ecdaa5e08abad1ea5483d31428f2ec14e78c5a87e03614ba"
+    },
+    "sources/red-dragon-model.json": {
+      "bytes": 15788,
+      "sha256": "435b922460c6f58ef1c29363b048c65d4a33e6cb5a6f380dd8844807b0992c18"
+    },
+    "sources/red-dragon.aseprite": {
+      "bytes": 1681,
+      "sha256": "a0e7de298194500d34fadea543ae4d80468349664f86751c9e386110665eba48"
+    },
+    "sources/repair-chest-model.json": {
+      "bytes": 2685,
+      "sha256": "f4296eac801a7ff6b04066f7db53fd2700a9bef1372f9f3a4dc6eafd4a79f29c"
+    },
+    "sources/repair-chest.aseprite": {
+      "bytes": 1502,
+      "sha256": "63eea7e03b453a25cef3a71b00e6a3bc6d9d92cb2c567ed61a7eb9de1b07afc7"
+    },
+    "sources/rudder-model.json": {
+      "bytes": 5597,
+      "sha256": "79a258cc4103024813650b8d44c3bdd97dec843cc92c237fcf4e7f496d339149"
+    },
+    "sources/rudder.aseprite": {
+      "bytes": 1301,
+      "sha256": "951e64171ad68aa8f2644e6974d4572fc01d7e90160ad1f04fbe9be3d39fa9fc"
+    },
+    "sources/sail-dragon-folded-model.json": {
+      "bytes": 8154,
+      "sha256": "3809e05a0eb4840d0166c3e81b3c9d41be653b0fc8865aa3e2de2438ccbf9925"
+    },
+    "sources/sail-dragon-folded.aseprite": {
+      "bytes": 2135,
+      "sha256": "bffc028f6a0b856bc2b72c988da3a15c3dc9e5dc7d338fb0a6e0b7ac3cf704d5"
+    },
+    "sources/sail-dragon-model.json": {
+      "bytes": 22997,
+      "sha256": "297a03015f976abef996c579fe4a3ef538d85011c2ac24e396bc45a775da5c52"
+    },
+    "sources/sail-dragon.aseprite": {
+      "bytes": 2099,
+      "sha256": "6f8156b6ee3e1b23d2a3333a1c6f5cc23a1a53b37cfddd12177794eaa72a4886"
+    },
+    "sources/sail-ghost-folded-model.json": {
+      "bytes": 8155,
+      "sha256": "175c42163d424d8d8d49f80354a8d5a40b2d300bb85fcfcc962b6bac5f64124a"
+    },
+    "sources/sail-ghost-folded.aseprite": {
+      "bytes": 2109,
+      "sha256": "72bc03a5c5844f369dea963e032a97d60cbf568c3e46717cd959ae0efc66c23f"
+    },
+    "sources/sail-ghost-model.json": {
+      "bytes": 27087,
+      "sha256": "d87e77131f56d6d1c56b3cb6593013a86b6f1329340ddbdb1d939fa42191cff8"
+    },
+    "sources/sail-ghost.aseprite": {
+      "bytes": 2162,
+      "sha256": "e45073b06ead5c85da5d02c8453f8430b102127ed00e07db8ef7f8053599cf44"
+    },
+    "sources/sail-kraken-folded-model.json": {
+      "bytes": 8154,
+      "sha256": "20269b9b7df79019cd0b2a968f0810d8a7e0fee002900b42a2feb64978449ecf"
+    },
+    "sources/sail-kraken-folded.aseprite": {
+      "bytes": 2141,
+      "sha256": "4894a922fcb6fcf9b3ecf7d8494c755d776539e4caab0f74bdcb32554bc2e7da"
+    },
+    "sources/sail-kraken-model.json": {
+      "bytes": 32339,
+      "sha256": "24b684a504c3e02d80bdbc62aaa6247068969ec4f8493413fd9001a4a48e4396"
+    },
+    "sources/sail-kraken.aseprite": {
+      "bytes": 2108,
+      "sha256": "5b5ed03b739bd561678d531551f96c8922a96dc84a023bf010c63daa6236ac15"
+    },
+    "sources/sail-lion-folded-model.json": {
+      "bytes": 8150,
+      "sha256": "469c2c4b7970b4aba0c9cf939ba3dbdb55bb4a181bb42ce1bf6bed29b0fcfbe0"
+    },
+    "sources/sail-lion-folded.aseprite": {
+      "bytes": 2143,
+      "sha256": "ee262be3e01cff1a7cc340dbd12dd86588192bb01debd633b76bd29ed246f109"
+    },
+    "sources/sail-lion-model.json": {
+      "bytes": 29462,
+      "sha256": "cfc6f504353f693edfc5dfbf0a9c80586a4e7289db8daaad8dc5c663911e63cb"
+    },
+    "sources/sail-lion.aseprite": {
+      "bytes": 2094,
+      "sha256": "e7001c50b8c954a6f57cdbd63844d972ca3e5ad0f0b33e483bf9cb8be451509c"
+    },
+    "sources/sail-rune-folded-model.json": {
+      "bytes": 8152,
+      "sha256": "46f3cfb1510a2a8f9b2f2bef759d9ff0b1f6f17d0655d9b1f6283ab5cacf8cfb"
+    },
+    "sources/sail-rune-folded.aseprite": {
+      "bytes": 2143,
+      "sha256": "ee262be3e01cff1a7cc340dbd12dd86588192bb01debd633b76bd29ed246f109"
+    },
+    "sources/sail-rune-model.json": {
+      "bytes": 25206,
+      "sha256": "c02ed6798557d5344f64694ec5e2043e080d0d26b70032c3bf78ece3c1293d59"
+    },
+    "sources/sail-rune.aseprite": {
+      "bytes": 2120,
+      "sha256": "12bbad50a235162d44116cf8d9d298271fdeaf0e290ce1c6954a47f655236840"
+    },
+    "sources/sail-skull-folded-model.json": {
+      "bytes": 8152,
+      "sha256": "02b08cf8be3c5df68b2376454fa398160418c21a348c7e83f1349dda188e93f5"
+    },
+    "sources/sail-skull-folded.aseprite": {
+      "bytes": 2137,
+      "sha256": "05f7aa57d8b6124453f796b3bd773002100f26afc8f35787880d7820fde201f0"
+    },
+    "sources/sail-skull-model.json": {
+      "bytes": 27084,
+      "sha256": "ad1da96086a0fc739e2786d36a46406aa3712d1ad00a0ecb26aee98549f4b3a5"
+    },
+    "sources/sail-skull.aseprite": {
+      "bytes": 2100,
+      "sha256": "fc2c4b1097a26a2eb2e862bca128346a95a91e5bc9819c0ec8c601ab9b5180cf"
+    },
+    "sources/sea-horse-model.json": {
+      "bytes": 9914,
+      "sha256": "90269755057c9850fb3a7209a3a802722a67e90944a239820dfdf4fbe98f7d3f"
+    },
+    "sources/sea-horse.aseprite": {
+      "bytes": 1588,
+      "sha256": "0b810801c5b41b48bdb5410969186e0edf8a02f60ecadcc6812bee5ca482ee67"
+    },
+    "sources/shield-rail-model.json": {
+      "bytes": 7021,
+      "sha256": "41c6811aa5e32c93dc72cb8b705abb21fd7f4306072cc8afd655d5992e84e0e6"
+    },
+    "sources/shield-rail.aseprite": {
+      "bytes": 1473,
+      "sha256": "17539c665f267dc9c559ca0042cd3615c707157d7c01a48b99cda9423be38b8a"
+    },
+    "sources/ship-bell-model.json": {
+      "bytes": 4540,
+      "sha256": "3e681fa0839921d3a4d08171e7814276dea449e9a4f906608092d8dae5aa2114"
+    },
+    "sources/ship-bell.aseprite": {
+      "bytes": 1448,
+      "sha256": "e69f66ccc08f2028c85b804fe991c6b152bce40ce8ff7fb28e99bae00a8fb29e"
+    },
+    "sources/skeletal-rig-model.json": {
+      "bytes": 7756,
+      "sha256": "bdc306793138ef5c852f0abf5f74fa42d4f438324b009dff1555b09894d77553"
+    },
+    "sources/skeletal-rig.aseprite": {
+      "bytes": 2207,
+      "sha256": "ad6793ff665975d5a872bd3b953a2d6b05b6ff84cd1962115ca807186843178f"
+    },
+    "sources/svargrond-whale-model.json": {
+      "bytes": 7324,
+      "sha256": "1070100c51b62cad0e1baec5f3701b56daf095f47da9f35bb7bba79e6e72f4a2"
+    },
+    "sources/svargrond-whale.aseprite": {
+      "bytes": 1568,
+      "sha256": "4804aa4412a187acfe34e72139c0b4c65e99fa1a28804b79a0525e226255af6b"
+    },
+    "sources/swan-model.json": {
+      "bytes": 8561,
+      "sha256": "6f41d1952320912e350b363033c560a061aa012e14457b23f6da4ee758273f41"
+    },
+    "sources/swan.aseprite": {
+      "bytes": 1585,
+      "sha256": "8ee9100086b65c3afd05c58faad9031963797f0e7a9fe9e1fb330ab127644375"
+    },
+    "sources/tied-crates-model.json": {
+      "bytes": 12914,
+      "sha256": "6a0ea5a3e8b35fa90aef673301d7fa6b380b0a955b314eb77bd4ac55db814a25"
+    },
+    "sources/tied-crates.aseprite": {
+      "bytes": 1416,
+      "sha256": "90e05c0df660221b5d8f512f6fb6fc9ebd91c614978d108df084dd02dc6716b2"
+    },
+    "sources/treasure-chest-model.json": {
+      "bytes": 4158,
+      "sha256": "2aabae7fb084f5167fe430c710952ab3e14abb3d72ca7cc5542ecc7089f47e1d"
+    },
+    "sources/treasure-chest.aseprite": {
+      "bytes": 1537,
+      "sha256": "bb94b51b662455735d6b5b2231fb77d64d901d82392a509962030a06994cc1d7"
+    },
+    "sources/viking-dragon-model.json": {
+      "bytes": 14516,
+      "sha256": "737c391725d12c27fe16c269e2100cbfc8c0908d5d1303f3ba075256d3d1514e"
+    },
+    "sources/viking-dragon.aseprite": {
+      "bytes": 1626,
+      "sha256": "0903b22dbdd9eff015c882cf38e8e270ab68c08a149144ea33a15ee92246230a"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+.arcade-checkpoint-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:hidden;clip-path:inset(112px 0 180px)}
+.arcade-checkpoint-lines[hidden]{display:none}
+.arcade-checkpoint-lines line{stroke:#c6b78777;stroke-width:1;stroke-dasharray:5 9;vector-effect:non-scaling-stroke}
+.arcade-checkpoint-lines .is-current{stroke:#ffd27c;stroke-width:2;stroke-dasharray:8 7;filter:drop-shadow(0 0 3px #09252b)}
+.arcade-checkpoint-lines .is-passed{stroke:#7dab95;opacity:.55}
+.arcade-waypoint{width:210px;max-width:calc(100% - 40px)}
+.arcade-waypoint span{display:block;line-height:1.4}
+.arcade-waypoint small{display:block;margin-top:5px;font:9px/1.4 system-ui;color:#c9dddc;text-shadow:0 1px 4px #00151d}
+@media(max-width:600px){.arcade-checkpoint-lines{clip-path:inset(105px 0 230px)}}

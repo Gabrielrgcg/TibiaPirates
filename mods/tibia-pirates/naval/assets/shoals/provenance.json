@@ -1,0 +1,128 @@
+{
+  "tool": "Installed LigAse Model Editor / Surface Creator",
+  "source": "../../src/shoal-models.mjs",
+  "brief": "Five original fractured sea rocks and five branching coral isles; submerged shelf and exposed tops at Z=0, true Tibia P45; no external assets or generation API.",
+  "surfaceSha256": "491d9bb52ff95dc92b590943d533983bea35b5c4bf28ffa7b7f27d56956ed376",
+  "files": {
+    "rock-1-model.json": {
+      "bytes": 2483,
+      "sha256": "556956615a9b382a315d8d607fa4d5c21cbb29846005c16af5c9adb57de9bc0b"
+    },
+    "rock-1.png": {
+      "bytes": 1740,
+      "sha256": "d54de5e5a3a3bfefd3784a49a5824b5c73575dde17980f4f8709326e757ad403"
+    },
+    "rock-1.aseprite": {
+      "bytes": 2149,
+      "sha256": "9bdc6e94411910eee44993dae65e5cb4668bc6bb7dabce11879a91663f99c863"
+    },
+    "rock-2-model.json": {
+      "bytes": 2417,
+      "sha256": "848353660ca33698a2086294f2b4d305dd3762406b56bf30f4836e0ec563b5f6"
+    },
+    "rock-2.png": {
+      "bytes": 1958,
+      "sha256": "56061fc3d27dab3e6396a039f1f771d6645f53a0703b40d6e23aef0e9d4fd586"
+    },
+    "rock-2.aseprite": {
+      "bytes": 2296,
+      "sha256": "e2543524ee6c1fc6839ea443125ffc46dff58caab5aa900263b445eea22769d5"
+    },
+    "rock-3-model.json": {
+      "bytes": 2956,
+      "sha256": "8cd1ae1d955506834a5732efc447c79a79372ae865f06480099ca69307431663"
+    },
+    "rock-3.png": {
+      "bytes": 1883,
+      "sha256": "243526bc49712c7f8521cc7ed4c06336fa42da27002dceba7c421d6008d30206"
+    },
+    "rock-3.aseprite": {
+      "bytes": 2193,
+      "sha256": "909c461a80ed40f32976a7215dee8e69febd05d8f8a1c99fbca0832cf0a9e557"
+    },
+    "rock-4-model.json": {
+      "bytes": 2439,
+      "sha256": "c52423514b9aeb240bda3bde7cba99db85655c395be9dd0250df6fbe8b87dee6"
+    },
+    "rock-4.png": {
+      "bytes": 1808,
+      "sha256": "f2d8e063173704a45eb8d6b8ad7142589994819ae5def9cb43de06060a21b676"
+    },
+    "rock-4.aseprite": {
+      "bytes": 2169,
+      "sha256": "60d35e38bb87086dd56a123799e3a2145b9ba3d45bcf1e158783b95bbc65a4f7"
+    },
+    "rock-5-model.json": {
+      "bytes": 2915,
+      "sha256": "f9b4539267169f39cbc2bd71f63d8a65568d61639563224d32c706a9b7fcb10e"
+    },
+    "rock-5.png": {
+      "bytes": 2004,
+      "sha256": "ede911f12dc77420c565535afb13698f6e2f5b002dd672cf1b3407193dd9bb97"
+    },
+    "rock-5.aseprite": {
+      "bytes": 2234,
+      "sha256": "2d8dcb0a54bf29bec94cff277872bc04c647967c185990525a13d51f9b5c37eb"
+    },
+    "coral-1-model.json": {
+      "bytes": 5890,
+      "sha256": "7ad643e88e48e01e9398a5acd31a2d65642df3e0687d4a314ab5225941ff5c35"
+    },
+    "coral-1.png": {
+      "bytes": 3479,
+      "sha256": "650f19d72728016c8a3faaa1118b5176d827ddd1d7b0e2cdb70328b7dd01d93b"
+    },
+    "coral-1.aseprite": {
+      "bytes": 2928,
+      "sha256": "126dc80b0447b973c8808be0b9629182b1cdefa533b3faf6cf6ffe9a2f1017fd"
+    },
+    "coral-2-model.json": {
+      "bytes": 6515,
+      "sha256": "252f31e9146a35ec80f1a77bcbf28def78ea113790504af40a240324d8fff18b"
+    },
+    "coral-2.png": {
+      "bytes": 3826,
+      "sha256": "bfca086a7f9bfb955b72a6d85794f77c94d591890ce20ed334719ead6e3c1f48"
+    },
+    "coral-2.aseprite": {
+      "bytes": 3154,
+      "sha256": "cb521aca13ea60ab050e16321dda8274ea0d50b773bb269bf3ac201902d9440d"
+    },
+    "coral-3-model.json": {
+      "bytes": 5901,
+      "sha256": "67a17081da6e642ac8c9c07520adce7d69b03c487ec97b131c71eda6582b9119"
+    },
+    "coral-3.png": {
+      "bytes": 3590,
+      "sha256": "ff6018f207bbcc301027f4e201af346d63e75a39435d102db2d7f14635892e1e"
+    },
+    "coral-3.aseprite": {
+      "bytes": 2990,
+      "sha256": "2d6811ee07fca8b1eb3f148fb7b10f7b9444bfd1d5202ee05230f652e610ed12"
+    },
+    "coral-4-model.json": {
+      "bytes": 6538,
+      "sha256": "5a0de5fe3f51e45a1a74166512d6b2adadd656d988a368eb44051256976eca74"
+    },
+    "coral-4.png": {
+      "bytes": 3909,
+      "sha256": "0638c82f28d936392a4e44ef458ee8d5b00bff3742066c6c3f66dffa33d1bd34"
+    },
+    "coral-4.aseprite": {
+      "bytes": 3190,
+      "sha256": "918e50eaf739997665e1215722426706b8738d33cab2064763ef51fac8d8798f"
+    },
+    "coral-5-model.json": {
+      "bytes": 5902,
+      "sha256": "a8c6b361185c2616e78d83f6238e93009674ae88e56abc06152730349c26be06"
+    },
+    "coral-5.png": {
+      "bytes": 3579,
+      "sha256": "2fdfefc3b4286363b82671d2bf2ade9e84d486483f9a58c4202dc213993976fd"
+    },
+    "coral-5.aseprite": {
+      "bytes": 3029,
+      "sha256": "315c4a8ddfeb5eca435823bad84dc048d3c2a4e9250648fbe5ebe5af542cd412"
+    }
+  }
+}

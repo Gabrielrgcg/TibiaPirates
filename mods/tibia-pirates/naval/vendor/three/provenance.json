@@ -1,0 +1,31 @@
+{
+  "package": "three",
+  "version": "0.180.0",
+  "license": "MIT",
+  "source": "https://github.com/mrdoob/three.js/tree/r180",
+  "files": {
+    "three.module.min.js": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+    "three.core.min.js": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+    "LICENSE": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+    "loaders/GLTFLoader.js": "82865ef28e394c8fc3c61723df67415b028185604dc5f2179c58b49eefedfb56",
+    "utils/SkeletonUtils.js": "a93ece54f53902795478f21225c1d39f9229054553986a45ed5eadecc56f8f6e",
+    "utils/BufferGeometryUtils.js": "8bc775b53574a67c61c94c61ab0951d09612d1cc07a9d405e965263ff0059f12"
+  },
+  "adaptations": {
+    "loaders/GLTFLoader.js": {
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/loaders/GLTFLoader.js",
+      "sourceSha256": "67ac5551fdafa6e349bd80c8f8e5e39c136d6b2fb1ad647db9abb21dc86f9e4a",
+      "change": "Bare three import redirected to the sibling pinned local runtime."
+    },
+    "utils/SkeletonUtils.js": {
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/utils/SkeletonUtils.js",
+      "sourceSha256": "0761b1e003917b215d25dd81439d854b36034b5a57ce84c2cfe3b02428d7b253",
+      "change": "Bare three import redirected to the sibling pinned local runtime."
+    },
+    "utils/BufferGeometryUtils.js": {
+      "source": "https://raw.githubusercontent.com/mrdoob/three.js/r180/examples/jsm/utils/BufferGeometryUtils.js",
+      "sourceSha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751",
+      "change": "Bare three import redirected to the sibling pinned local runtime."
+    }
+  }
+}

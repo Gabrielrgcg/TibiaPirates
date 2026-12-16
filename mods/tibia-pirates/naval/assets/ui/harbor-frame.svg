@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108" shape-rendering="crispEdges">
+ <defs><g id="corner"><path fill="#211b19" d="M0 0h36v7H18v11H7v18H0z"/><path fill="#765035" d="M3 3h33v8H15v25H3z"/><path fill="#a07448" d="M4 3h32v2H6v31H4z"/><path fill="#3d2c23" d="M12 13h3v23h-3zM15 8h21v3H15z"/><path fill="#303b3c" d="M1 23h17v13H1zM23 1h13v17H23z"/><path fill="#617070" d="M2 24h15v2H2zM24 2h2v15h-2z"/><path fill="#bd9b56" d="M6 28h5v5H6zm22-22h5v5h-5z"/><path fill="#f0cc7a" d="M6 28h3v2H6zm22-22h3v2h-3z"/></g></defs>
+ <path fill="#251b17" d="M0 0h108v108H0z"/>
+ <path fill="#67432e" d="M3 3h102v102H3z"/>
+ <path fill="#ac7e4c" d="M4 3h100v2H6v98H4z"/>
+ <path fill="#3b2920" d="M10 10h88v88H10z"/>
+ <path fill="#9a7046" d="M7 36h2v36H7zM36 7h36v2H36z"/>
+ <path fill="#281e1a" d="M99 36h3v36h-3zM36 99h36v3H36z"/>
+ <path fill="#0d2d39" d="M15 15h78v78H15z"/>
+ <use href="#corner"/><use href="#corner" transform="translate(108 0) rotate(90)"/><use href="#corner" transform="translate(108 108) rotate(180)"/><use href="#corner" transform="translate(0 108) rotate(270)"/>
+</svg>

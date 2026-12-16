@@ -1,0 +1,122 @@
+{
+  "nativeFrames": 1800,
+  "asepriteFramesReopened": 1800,
+  "savedRecipeReplays": 1800,
+  "originalReferenceFramesIdentical": 0,
+  "riggedModels": 5,
+  "jointsPerModel": 24,
+  "pixelScale": 1,
+  "glbPixelsPerMetre": 20,
+  "camera": "Tibia oblique",
+  "modelPitch": 0,
+  "blackOuterBorderPixels": 1,
+  "models": [
+    {
+      "model": "cutthroat",
+      "bones": 24,
+      "boundPrimitives": 65,
+      "nativeFrames": 360,
+      "referenceFramesMatched": 8,
+      "sourceMotions": [
+        "Walk",
+        "Run",
+        "Jump"
+      ],
+      "glbSkinAndNativeMotionAgree": true,
+      "allNativeOuterBordersBlack": true,
+      "previewWindowS": [
+        27,
+        35,
+        81,
+        81
+      ]
+    },
+    {
+      "model": "corsair",
+      "bones": 24,
+      "boundPrimitives": 81,
+      "nativeFrames": 360,
+      "referenceFramesMatched": 8,
+      "sourceMotions": [
+        "Walk",
+        "Run",
+        "Jump"
+      ],
+      "glbSkinAndNativeMotionAgree": true,
+      "allNativeOuterBordersBlack": true,
+      "previewWindowS": [
+        27,
+        35,
+        88,
+        85
+      ]
+    },
+    {
+      "model": "buccaneer",
+      "bones": 24,
+      "boundPrimitives": 84,
+      "nativeFrames": 360,
+      "referenceFramesMatched": 8,
+      "sourceMotions": [
+        "Walk",
+        "Run",
+        "Jump"
+      ],
+      "glbSkinAndNativeMotionAgree": true,
+      "allNativeOuterBordersBlack": true,
+      "previewWindowS": [
+        28,
+        35,
+        82,
+        79
+      ]
+    },
+    {
+      "model": "marauder",
+      "bones": 24,
+      "boundPrimitives": 60,
+      "nativeFrames": 360,
+      "referenceFramesMatched": 8,
+      "sourceMotions": [
+        "Walk",
+        "Run",
+        "Jump"
+      ],
+      "glbSkinAndNativeMotionAgree": true,
+      "allNativeOuterBordersBlack": true,
+      "previewWindowS": [
+        31,
+        32,
+        90,
+        84
+      ]
+    },
+    {
+      "model": "quartermaster",
+      "bones": 24,
+      "boundPrimitives": 78,
+      "nativeFrames": 360,
+      "referenceFramesMatched": 8,
+      "sourceMotions": [
+        "Walk",
+        "Run",
+        "Jump"
+      ],
+      "glbSkinAndNativeMotionAgree": true,
+      "allNativeOuterBordersBlack": true,
+      "previewWindowS": [
+        28,
+        34,
+        85,
+        82
+      ]
+    }
+  ],
+  "previews": {
+    "Walk": "previews/five-pirates-walk.webp",
+    "Run": "previews/five-pirates-run.webp",
+    "Jump": "previews/five-pirates-jump.webp"
+  },
+  "revisedReferenceFramesIdentical": 40,
+  "anatomyValidation": "anatomy-validation.json"
+}

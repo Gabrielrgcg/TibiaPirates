@@ -1,0 +1,1 @@
+export const coastProfile={version:1,id:'mainland',name:'Mainland',width:600,height:500,cellSize:2,rects:[[240,180,120,140,0]],props:[],ports:[{id:'home',name:'Home',x:100,y:100,radius:20,heading:0}]};

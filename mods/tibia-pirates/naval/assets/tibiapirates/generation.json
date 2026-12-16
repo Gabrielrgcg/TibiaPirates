@@ -1,0 +1,309 @@
+{
+  "mode": "built-in image_gen",
+  "status": "complete",
+  "sourcePolicy": "Source basenames refer to the original imagegen PNGs retained in the user's Codex generated_images directory. Final selected exports are in this pack.",
+  "assets": [
+    {
+      "id": "tibiapirates-logo",
+      "sourceFile": "exec-617c732e-599f-4c8d-9f63-aa9425284c56.png",
+      "referenceIds": [
+        "user-logo-sketch"
+      ]
+    },
+    {
+      "id": "portrait-corsair",
+      "sourceFile": "exec-d1a773e8-b218-4d8c-84ca-b2cd0929a62f.png",
+      "referenceIds": []
+    },
+    {
+      "id": "portrait-cutthroat",
+      "sourceFile": "exec-c7255069-e8aa-4a88-a77d-18a46f1d16ea.png",
+      "referenceIds": [
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "portrait-buccaneer",
+      "sourceFile": "exec-44bf5648-0714-4061-94ad-cf583b74fc99.png",
+      "referenceIds": [
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "portrait-marauder",
+      "sourceFile": "exec-1d3c492e-c6ea-46ac-b16e-ac3d953b858e.png",
+      "referenceIds": [
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "portrait-quartermaster",
+      "sourceFile": "exec-91bab118-d173-4b0d-805e-ae5593a4d1a5.png",
+      "referenceIds": [
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "warning-creature-below",
+      "sourceFile": "exec-1329c906-6eeb-4ed7-aea3-b98af2686f90.png",
+      "referenceIds": []
+    },
+    {
+      "id": "warning-incoming-attack",
+      "sourceFile": "exec-1718c21c-1c18-4a3f-9db3-ef40b96eb2a1.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-leak",
+      "sourceFile": "exec-aca72bf1-b327-4fe0-81c7-9396de328022.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-hull-damage",
+      "sourceFile": "exec-e592784b-fed2-4b83-8dd2-8151dc8e2776.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-sinking",
+      "sourceFile": "exec-325fe302-a668-4b65-ab48-85fceae9a7a1.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-repairable",
+      "sourceFile": "exec-25197af8-a743-4959-ba81-106a17105f65.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-low-supplies",
+      "sourceFile": "exec-708ea00b-9ec0-4200-9b6b-c5f0fd3ea707.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "warning-line-overload",
+      "sourceFile": "exec-0f9ecded-14f7-46f1-8e9a-527067237b4d.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-deck-breach",
+      "sourceFile": "exec-c46b781b-389f-4eac-b525-1ad0f836eee3.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-rudder",
+      "sourceFile": "exec-79af3d78-6b81-4a33-98fa-02c8cc0cdd8a.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-wheel",
+      "sourceFile": "exec-4947c9b3-ca98-428e-a3e2-8bdbef485700.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-sail-rigging",
+      "sourceFile": "exec-23d69431-c2e0-46cf-b210-f9817c2a7518.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-mast",
+      "sourceFile": "exec-51d682a2-3449-4159-aee4-926af8ac94c4.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-cannon",
+      "sourceFile": "exec-2cc97b2b-310c-4072-8c26-33410fece827.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-harpoon-launcher",
+      "sourceFile": "exec-e48154b0-d816-42ab-9da1-6433e0abb771.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "repair-chest",
+      "sourceFile": "exec-d6a6d835-4005-417b-9ebf-dc3d1fbc5be8.png",
+      "referenceIds": [
+        "warning-creature-below"
+      ]
+    },
+    {
+      "id": "intro-departure",
+      "sourceFile": "exec-873e6ef0-446c-48e8-9f80-ae8e076f7db4.png",
+      "referenceIds": [
+        "intro-departure-layout-draft"
+      ]
+    },
+    {
+      "id": "intro-hidden-depths",
+      "sourceFile": "exec-5cacd9a7-e262-42a6-8901-f1b4acbdd8e2.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "intro-voyage-complete",
+      "sourceFile": "exec-4a8c363d-73ff-40f0-ac06-56a30342be71.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "tutorial-deck-interaction",
+      "sourceFile": "exec-bf2f5055-ecc6-4b55-8801-18b7b3e65f53.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-marauder"
+      ]
+    },
+    {
+      "id": "tutorial-helm",
+      "sourceFile": "exec-d8d194b5-e0c6-4c76-9b5b-c84235f6fc84.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "tutorial-sails",
+      "sourceFile": "exec-1a4f9caf-8b8e-401a-8045-97c3ab0a1ed4.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-marauder"
+      ]
+    },
+    {
+      "id": "tutorial-chart-crew",
+      "sourceFile": "exec-69fe8769-cca1-46c4-9c29-84994b658249.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-corsair"
+      ]
+    },
+    {
+      "id": "tutorial-anchor",
+      "sourceFile": "exec-e9587411-55ca-4fe5-8a7b-d2ec9d1d4f7d.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-cutthroat"
+      ]
+    },
+    {
+      "id": "tutorial-oars",
+      "sourceFile": "exec-95611bf2-d927-494c-bd3c-8441b46d01df.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-cutthroat"
+      ]
+    },
+    {
+      "id": "tutorial-harpoon",
+      "sourceFile": "exec-d3da416c-e020-433c-8b41-d4c21615ebaa.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-buccaneer"
+      ]
+    },
+    {
+      "id": "tutorial-line-tension",
+      "sourceFile": "exec-2a8c68ec-d28f-4051-b664-b86afa4e0be9.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-buccaneer"
+      ]
+    },
+    {
+      "id": "tutorial-secure-catch",
+      "sourceFile": "exec-8e374ef9-aa58-4405-bbc9-d7bee175f470.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-buccaneer"
+      ]
+    },
+    {
+      "id": "tutorial-leaks-repairs",
+      "sourceFile": "exec-ce6f9756-ce05-4a2e-a83c-e816a24df332.png",
+      "referenceIds": [
+        "tutorial-leaks-repairs-draft"
+      ]
+    },
+    {
+      "id": "tutorial-voyage-results",
+      "sourceFile": "exec-c1b67ea7-05c6-4b81-bbbe-4d0aa9b36311.png",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-corsair"
+      ]
+    }
+  ],
+  "externalReferences": [
+    {
+      "id": "user-logo-sketch",
+      "file": "references/logo-sketch.png",
+      "sha256": "2f3271a68c352ece10ef20572531c4352c0898a5e163fd4dbe759f216473dc41",
+      "role": "User hand sketch; composition and lettering architecture"
+    },
+    {
+      "id": "original-primitive-p45-gameplay",
+      "repositoryFile": "build/pirate-review/five-heroes-run.jpg",
+      "sha256": "3f7d4aefb9acad5cbbef00579c635bc437c11034b5282f127bd1fa7aff12ebec",
+      "role": "Verified original untextured primitive-model gameplay fixture; camera/layout only"
+    },
+    {
+      "id": "original-hero-costumes",
+      "repositoryFile": "mods/ship-wars/assets/pirates/pirate-symmetric-scenes.lua",
+      "sha256": "9a68f47a4127f5d98b0b493c81a0e7ee2ac22bce540607f34d8fa57fca19ce95",
+      "role": "Original costume descriptions; read as source, not uploaded as a restricted image"
+    }
+  ],
+  "drafts": [
+    {
+      "id": "intro-departure-low-camera-draft",
+      "sourceFile": "exec-dd99684b-666b-4df2-91dd-45f80b398378.png",
+      "reason": "Camera too low; regenerated with verified original primitive-model screenshot as high-overhead P45 reference."
+    },
+    {
+      "id": "intro-departure-layout-draft",
+      "sourceFile": "exec-faaaea62-8393-4b69-ba31-58b7d9806d69.png",
+      "reason": "Camera corrected; stern quarterdeck/wheel placed at pointed bow. Targeted edit restores stern left and launcher at right bow."
+    },
+    {
+      "id": "tutorial-leaks-repairs-draft",
+      "sourceFile": "exec-29d37b61-5e6b-4026-a6aa-12d58e5a083d.png",
+      "reason": "Removed broom and bucket beside breach to avoid implying bailing; repair remains at the chest.",
+      "prompt": "Use case: scientific-educational\nAsset type: wordless solo gameplay tutorial illustration for TibiaPirates.\nStyle/medium: Authentic painted pixel art: deliberate square pixel clusters, crisp stepped outlines, rich but restrained material shading. Dark teal outlines, warm brown wood, cream cloth, brass highlights. No smooth digital painting, blur, photorealism, glossy 3D, copied sprites, franchise characters, watermark or extra text.\nPerspective: match reference image 1 exactly: HIGH OVERHEAD P45, nearly flat rectangular deck, minimal vertical hull walls, ground axes horizontal/vertical, height shears up-left. No horizon, low camera, side-view tall hull or diagonal diamond-grid camera.\nWorld: the SAME compact warm-brown block-built wooden caravel, cream square sail, raised stern quarterdeck with brass wheel, repair-supply chest, side-mounted iron cannons and foredeck harpoon launcher, no modern engines. Original crew identities: Corsair captain in dark plum coat with red/gold trim, forest-green hat with short white feather; broad Cutthroat in black and brown hat; lean green-clothed Buccaneer with cream neckcloth; teal-clothed Marauder with red bandana; ivory skeletal Quartermaster in open green vest, brown hat and turquoise skull band. Keep faces and costumes consistent with portrait references.\nComposition: wide 16:9 image, full-bleed teal ocean/deck scene, safe 8% inset for all important subjects. Clearly separate characters, equipment and action. No generated words, letters, numbers, controls, UI windows, HUD, watermark or logo. Leave some uncluttered sea for later UI overlays.\nPrimary request: The skeletal Quartermaster physically operates an open repair chest containing timber and supplies. A nearby clearly outlined broken deck plank hole admits two small turquoise splashes; a small inset-free brass repair trail links the CHEST to the damaged section. The crew member remains at chest, not manually bailing or hammering the hole. No magic beam.\nInput images: image 1 is our generated original accepted departure scene, the SAME BOAT, pixel-art style and HIGH OVERHEAD P45 projection reference. Preserve its left squared stern and raised left stern wheel, right pointed LOW foredeck with harpoon launcher, central mast and cream sail; do not swap fore/aft. Image 2 is our generated quartermaster portrait, used only for that hero's identity and costume. Translate all crew to SMALL proportional full-body pixel game characters, not giant heads. For a focused lesson you may crop closer to its relevant station while retaining the same overhead projection. No words or keyboard labels. Canvas: landscape 16:9, target 960x540.",
+      "referenceIds": [
+        "intro-departure",
+        "portrait-quartermaster"
+      ]
+    }
+  ]
+}

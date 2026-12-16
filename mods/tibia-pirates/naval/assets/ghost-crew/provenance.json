@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "referenceHeight": 2.2500000949949026,
+  "referenceSha256": "35004af8eff3c2e3002e89172a6cbd2b3cf31c83f1544491555c93d2789a82e4",
+  "models": [
+    {
+      "id": "captain-veyr",
+      "name": "Captain Veyr",
+      "role": "helm",
+      "heightRatio": 1.2,
+      "bones": 50,
+      "sourceHeight": 2.206841230392456,
+      "sourceSha256": "0b27dfd9c121e7d175c91a5ac051dc86cbb02220edcf841f4225010ee468bec4",
+      "height": 2.700000047683716,
+      "uniformScale": 1.2234682209167016,
+      "bytes": 1635380,
+      "sha256": "899b1fb40c2edc9b9f495470c08a7c7e1002174603ce6d9996062c32395d6b33"
+    },
+    {
+      "id": "rask",
+      "name": "Rask",
+      "role": "port",
+      "heightRatio": 1.6,
+      "bones": 24,
+      "sourceHeight": 2.25,
+      "sourceSha256": "b9338d1d3fbe66211887c0af20e20347a277183c5dbccff3f72d535f66b7e3c7",
+      "height": 3.6000001430511475,
+      "uniformScale": 1.6000000675519308,
+      "bytes": 1457712,
+      "sha256": "5db2364fd2f496aa273eedcdeab17d4bd9e06e2fe8ad50c58024b51602ef2c74"
+    },
+    {
+      "id": "brakka",
+      "name": "Brakka",
+      "role": "starboard",
+      "heightRatio": 2,
+      "bones": 27,
+      "sourceHeight": 1.9887499809265137,
+      "sourceSha256": "b2287d3bc8a6e06ce1cd0f7e7fb60843a9a03dbf61f5e39f3abd83fc900bad7a",
+      "height": 4.5,
+      "uniformScale": 2.262727961356589,
+      "bytes": 1477748,
+      "sha256": "7ce828ddc1916f3622009d1e63027607631089a0598ab7e4573d5667fec676ff"
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "role": "rigger",
+      "heightRatio": 0.7375570091808774,
+      "bones": 28,
+      "sourceHeight": 1.6595033407211304,
+      "sourceSha256": "715aadc39e399f418a17ec47a45a2b2531464142e4d4dd6179f92255de31aece",
+      "height": 1.6595033407211304,
+      "uniformScale": 1,
+      "bytes": 1217676,
+      "sha256": "297f63cb789a2da4e59c456ddcb7f164dcbe3c7c0f1b715d5d45eedb28979299"
+    },
+    {
+      "id": "sile",
+      "name": "Sile",
+      "role": "engineer",
+      "heightRatio": 1.0222221578712845,
+      "bones": 25,
+      "sourceHeight": 2.299999952316284,
+      "sourceSha256": "2ecc22bad1444205144d9acd062dc7c719d458bf5083dc19e709cfe6c5b6c790",
+      "height": 2.299999952316284,
+      "uniformScale": 1,
+      "bytes": 1297620,
+      "sha256": "4595b9341b8d1b52898445d7de543db35d1300ed4e8f265d18bf02ce1208c4de"
+    }
+  ]
+}

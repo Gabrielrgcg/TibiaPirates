@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hull contact · Ship Wars</title><link rel="icon" href="data:,"><link rel="stylesheet" href="./collision.css"></head>
+<body><canvas id="ocean" aria-label="Ship collision and ramming preview"></canvas>
+<aside><small>SHIP WARS · HULL PHYSICS</small><h1>Brace for impact.</h1><p>Contact follows the hull.<br>Damage follows the energy lost.</p>
+<label>VESSELS<select id="ship"><option value="caravel">Caravels</option><option value="wooden-boat">Wooden Boats</option><option value="galleon">Galleons</option><option value="custom">Custom hulls</option></select></label>
+<label>CONTACT<select id="scenario"><option value="bow">Pointed bow → broadside</option><option value="side">Broadside → broadside</option><option value="stern">Stern → broadside</option><option value="head">Bow → bow</option><option value="drift">Shared drift · no impact</option></select></label>
+<label>APPROACH SPEED <output id="speed-label">6 m/s</output><input id="speed" type="range" min="1" max="12" step="1" value="6"></label>
+<div class="actions"><button id="launch">RELEASE SHIPS</button><button id="reset">RESET</button></div><label class="check"><input id="outline" type="checkbox" checked> Show physical hulls</label>
+<dl><dt>TOTAL COLLISION ENERGY LOST</dt><dd id="energy">Awaiting impact</dd><dt>AZURE HULL DAMAGE</dt><dd id="damage-a">—</dd><dt>CRIMSON HULL DAMAGE</dt><dd id="damage-b">—</dd></dl><p id="status" role="status">Choose a contact scenario, then release the ships.</p><a href="../">Return to Ship Wars →</a></aside>
+<script type="module" src="./collision.mjs"></script></body></html>

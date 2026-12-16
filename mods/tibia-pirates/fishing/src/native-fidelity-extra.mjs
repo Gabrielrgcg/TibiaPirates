@@ -1,0 +1,11 @@
+import {NATIVE_ORDER_BYTES} from '../../naval/src/native-draw-order.mjs';
+export function validateFidelityExtras(rows,m){
+ const int=(n,a,b)=>Number.isInteger(n)&&n>=a&&n<=b;
+ if(!Array.isArray(rows)||rows.length>8192)throw Error('Invalid additional native pieces.');
+ for(const e of rows)if(!e||!Array.isArray(e.chunk)||e.chunk.length!==2||e.chunk.some(n=>!int(n,-32768,65536)||n%256)||!Array.isArray(e.point)||e.point.length!==2||e.point.some(n=>!int(n,-31,255))||!int(e.floor,0,m.floors[1])||!Array.isArray(e.order)||e.order.length!==5||!int(e.order[0],-32,2048)||!int(e.order[1],-32,2048)||![0,1,2,3,4,8,9].includes(e.order[2])||!int(e.order[3],0,65535)||!int(e.order[4],0,65535)||!int(e.shift,0,512)||!Array.isArray(e.frames)||!e.frames.length||e.frames.length>64||e.frames.some(n=>!int(n,0,m.fidelity.sprites-1))||e.redraw&&(!Array.isArray(e.redraw)||e.redraw.length!==2||e.redraw.some(n=>!int(n,1,4)))||e.mask&&(!Array.isArray(e.mask)||e.mask.length!==2||!int(e.mask[0],0,m.sectors.length-1)||!int(e.mask[1],0,m.sectors[e.mask[0]][1]/6-1)))throw Error('Invalid additional native piece.');return rows;
+}
+export function appendFidelityExtras(packet,extras){
+ const count=packet.bytes.length/6,total=count+extras.length,bytes=new Uint8Array(total*6),floors=new Uint8Array(total),orders=new Uint8Array(total*NATIVE_ORDER_BYTES),view=new DataView(bytes.buffer),order=new DataView(orders.buffer),extraIndices=new Map(),extraMasks=new Map(),fidelity=[...packet.fidelity];bytes.set(packet.bytes);floors.set(packet.floors);orders.set(packet.orders);
+ for(const [n,e]of extras.entries()){const i=count+n,at=i*6,o=i*NATIVE_ORDER_BYTES;view.setInt16(at,e.point[0],true);view.setInt16(at+2,e.point[1],true);floors[i]=e.floor;order.setInt16(o,e.order[0],true);order.setInt16(o+2,e.order[1],true);order.setUint8(o+4,e.order[2]);order.setUint16(o+6,e.order[3],true);order.setUint16(o+8,e.order[4],true);const key=e.chunk.join(':');if(!extraIndices.has(key))extraIndices.set(key,[]);extraIndices.get(key).push(i);if(e.mask)extraMasks.set(i,e.mask);fidelity.push([i,e.shift,e.frames,e.redraw??null,e.order[4]]);}
+ return {...packet,bytes,floors,orders,fidelity,extraIndices,extraMasks,cost:packet.cost+extras.reduce((n,e)=>n+192+e.frames.length*8,0)+extras.length*17};
+}

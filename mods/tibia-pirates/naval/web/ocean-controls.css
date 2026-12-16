@@ -1,0 +1,15 @@
+.sw-ocean-tools { position: fixed; z-index: 40; top: 104px; right: 22px; width: 250px; color: #d9e8e2; border: 1px solid #547579; border-radius: 5px; background: rgba(7,28,37,.97); box-shadow: 0 10px 32px #0005; font: 12px system-ui,sans-serif; }
+.sw-ocean-tools summary { cursor: pointer; padding: 12px; font-size: 10px; letter-spacing: .12em; color: #e3d3ad; }
+.sw-ocean-tools-body { padding: 0 12px 12px; max-height: calc(100vh - 185px); overflow: auto; }
+.sw-ocean-tools p { color: #a3c1c3; font-size: 11px; line-height: 1.6; margin: 0 0 12px; }
+.sw-ocean-tools label { display: block; font-size: 11px; margin-bottom: 11px; }
+.sw-ocean-tools select { display: block; box-sizing: border-box; width: 100%; margin-top: 5px; padding: 8px; color: #dbe8df; background: #173841; border: 1px solid #48616a; border-radius: 3px; }
+.sw-ocean-tools button { cursor: pointer; padding: 9px 6px; width: 100%; background: #d8c69d; color: #17323a; border: 1px solid #efddb3; border-radius: 3px; font: 11px system-ui,sans-serif; }
+.sw-ocean-tools button:disabled { opacity: .55; cursor: wait; }
+.sw-ocean-tool-actions { display: flex; gap: 7px; margin-top: 8px; }
+.sw-ocean-tool-actions button { color: #bcd6d5; background: #173841; border-color: #48616a; }
+.sw-ocean-tools output { display: block; font-size: 10px; font-variant-numeric: tabular-nums; line-height: 1.6; margin-top: 13px; color: #a9d4ce; }
+.sw-ocean-tools [role=status] { font-size: 10px; line-height: 1.5; margin-top: 9px; color: #e1cda8; }
+.sw-ocean-tools .sw-ocean-tip { margin-top: 12px; margin-bottom: 0; }
+.sw-ocean-tools :focus-visible { outline: 2px solid #a9ece0; outline-offset: 3px; }
+@media (max-width: 700px) { .sw-ocean-tools { top: 88px; right: 10px; width: min(250px, 80vw); } }

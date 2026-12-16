@@ -1,0 +1,47 @@
+{
+  "project": "TibiaCraft",
+  "commit": "e6e4e7001ed186d4346901b09e3819b765f55280",
+  "files": {
+    "src/game/surface-renderer.ts": "c0d7791875b2afe56053dc7730764f219b211df8dbc9316dbcc83c93ced67e79",
+    "src/game/fluid-physics.ts": "af4a65463348e1efaa811e43babf757c6b6c599a25c569c44157c8e91123098a",
+    "public/game-assets/tibiacraft/ship-hulls-24/boat-side-model.json": "3ead3186e115847f7f5875f00e1343858dd41ea9b9afa40d1a683516bf2c050f",
+    "public/game-assets/tibiacraft/ship-hulls-24/boat-corner-model.json": "38100146fc3a42fe6940dd26f38716f4840f0b4c6b8e13e25d9c1d274f3db3e2",
+    "public/game-assets/tibiacraft/ship-hulls-24/boat-diagonal-model.json": "49f156e6cc345e229871d170f5658e27849c835492a5628c63723e4fcbfce5dd",
+    "public/game-assets/tibiacraft/ship-hulls-24/boat-bow-model.json": "e24e6275ced271a171d8f0b10c4adaf6d820d67b1b8c6128a0a0fcb9c8310404",
+    "public/game-assets/tibiacraft/ship-hulls-24/boat-stern-model.json": "a7ef3e028d641041cd2380405a61947ddaeefac22feb7c39d5314a239e192b73",
+    "public/game-assets/tibiacraft/ship-hulls-24/boat-slope-model.json": "2432533dd44ffbf38ce69c56a1a5b46497ba270ff745ec28ee078942213a045c",
+    "public/game-assets/tibiacraft/ship-hulls-24/boat-shoulder-model.json": "45ab6767195d3c9066b7717a1eaa5c48d9c08ace5d79ae15e117299dea1c1dd9",
+    "public/game-assets/tibiacraft/ship-hulls-24/boat-shoulder-port-model.json": "03ce54a8be266d680aa381083c7096d9168909ebef55ae674553db8cb6a28d5a",
+    "public/game-assets/tibiacraft/ship-hulls-24/caravel-side-model.json": "0cb7a4da6d7e1ac1cbabed7513ba15808bbe8a0d607c59440cd09296a0181cf9",
+    "public/game-assets/tibiacraft/ship-hulls-24/caravel-corner-model.json": "b3c47eab12f53756f4edc1252a0c4a6a1c026d2585cc617e79bcbcaf21079e6d",
+    "public/game-assets/tibiacraft/ship-hulls-24/caravel-diagonal-model.json": "b5bb38c4238b54aa353a991babd27dd02a32ba60f79271a1e7985dbe04d2e626",
+    "public/game-assets/tibiacraft/ship-hulls-24/caravel-bow-model.json": "0d91e8a94a71e3088cf965839f65c84c8f7f792019c8aa37e3c0174e9f75eae6",
+    "public/game-assets/tibiacraft/ship-hulls-24/caravel-stern-model.json": "a2aaa0c9168595a6a1a703c2574b6c1b137edb02a43c7f1d114c87fb60e7ec2a",
+    "public/game-assets/tibiacraft/ship-hulls-24/caravel-slope-model.json": "7be85ff8a27eca7cb9b1077817a97108ecbd1a00cf87d3779a01ef2f25ac5e3f",
+    "public/game-assets/tibiacraft/ship-hulls-24/caravel-shoulder-model.json": "6e3a4da36312a7871d3a7e726e72c2174c83570a34b39f460d2d341fbca8146d",
+    "public/game-assets/tibiacraft/ship-hulls-24/caravel-shoulder-port-model.json": "c8174e29eb2c3cf13db509c5315376b2db8918ed694d84a34f8db179e542d2d4",
+    "public/game-assets/tibiacraft/ship-props-24/boat-steering-wheel-model.json": "e1fb9295acec1d5cbf2a65c62ad285448e75800537f841c90e14e240f4061aec",
+    "public/game-assets/tibiacraft/ship-props-24/mast-short-open-model.json": "f098760375939299f4e40ce3fd8a59b61e587aeddb883009bac729c5129372ad",
+    "public/game-assets/tibiacraft/ship-props-24/mast-short-folded-model.json": "e2ea5ed0237a490f89f75a65679a5ca2a278fd688a60caf2784acd4f00da9cd9",
+    "public/game-assets/tibiacraft/ship-props-24/mast-tall-open-model.json": "3667556445281e76e404a1843a70bb726308791c76e4414e28ca0e403f613e7f",
+    "public/game-assets/tibiacraft/ship-props-24/mast-tall-folded-model.json": "bd00f9825421093f934c96496f8cc211f50f53d0fc81df1b56be51aeeb0cb61a",
+    "public/game-assets/tibiacraft/triangular-sails-24/lateen-short-model.json": "2074b7ffab40822bea217f8b436be459fae5e64eb9dfc5e21f8db0478acb5b6b",
+    "public/game-assets/tibiacraft/triangular-sails-24/lateen-tall-model.json": "beabb3639d63e97f801bb8021ebb2a1aa557c0b05738351223a074d190056730",
+    "public/game-assets/tibiacraft/ship-weapons-24/cannon-small-model.json": "8faabe48da9928a2128c1e7107dbddd086fc590254ce386970a3d313017fc9eb",
+    "public/game-assets/tibiacraft/ship-weapons-24/cannon-large-model.json": "2c21269e5836d2f0af919144bd05a9f2b6da0923b8c821469cd5beca9da035c0",
+    "public/game-assets/tibiacraft/ship-weapons-24/harpoon-small-model.json": "8e0fd6fa2c8458f5b50471c80a4cd3ed1ae2cba4d96f542bad8f098dddf7651b",
+    "public/game-assets/tibiacraft/ship-weapons-24/harpoon-large-model.json": "ed1d024c9ff266a8124d35d655fdef09f6e32aabadbb46ecf125df5223e4347b",
+    "src/game/tibia/outfit.ts": "c79f0fa758295342fdf6759bb03cf21a357fe69c33c3485cf9094c08c5ffe0bf"
+  },
+  "hardware": {
+    "baseCommit": "e6e4e7001ed186d4346901b09e3819b765f55280",
+    "workingTree": true,
+    "files": {
+      "public/game-assets/tibiacraft/ship-hardware-24/anchor-rope-model.json": "1d57d059543f4224cd8248bd59379671477c494ef3c81c362dfdfe9d18081de4",
+      "public/game-assets/tibiacraft/ship-hardware-24/anchor-chain-model.json": "99aa9c359282e7b12707932a55c7bcc199ccc92df4c4a2366f2347699c517b59",
+      "public/game-assets/tibiacraft/ship-hardware-24/anchor-body-model.json": "2533acaf2bec00c428810db74c6c50a19628d6c437d13576348b1608eead8401",
+      "public/game-assets/tibiacraft/ship-hardware-24/rudder-model.json": "a3a9c934c91214c273e3c32300cecda9dac02c91b673061cf12259cac06c32ef",
+      "src/game/ship-anchors.ts": "72a892b405db615edeae709a5c10967b170954ecac1d45d9acc54f563afedcea"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "sourcePack": "pirates-symmetric-outfits-p45-2026-11-03",
+  "importDate": "2026-11-03",
+  "artwork": "User-supplied original LigAse primitive pirate models. No extracted Tibia sprites or original source humanoid mesh/textures included.",
+  "rig": "User-supplied humanoid bone hierarchy and motion curves; source-provenance.json retains source hashes. No new third-party license grant is asserted.",
+  "runtimeWeaponPose": {
+    "corsair": "Supplied lowered swords retained.",
+    "quartermaster": "Both swords rotate 180 degrees around the bind-space grip center on X to point upward, matching the original skeletal pirate reference. Bone transforms, hand poses and skin weights remain unchanged."
+  },
+  "calibration": {
+    "nativePixelsPerMetre": 20,
+    "worldPixelsPerMetre": 32,
+    "modelMetresToWorld": 0.625
+  },
+  "files": {
+    "cutthroat-rigged.glb": {
+      "sha256": "2d0d8512998fd73f5022d75a2c8d69cb2cdbafd3ab25f19810a628f29a9117f5",
+      "bytes": 899820,
+      "heroId": "cutthroat"
+    },
+    "corsair-rigged.glb": {
+      "sha256": "35004af8eff3c2e3002e89172a6cbd2b3cf31c83f1544491555c93d2789a82e4",
+      "bytes": 985992,
+      "heroId": "corsair"
+    },
+    "buccaneer-rigged.glb": {
+      "sha256": "10d7ac751168e21aeafe7be62246617a22c9a5f502ed174cfc2692d53ec05de6",
+      "bytes": 936640,
+      "heroId": "buccaneer"
+    },
+    "marauder-rigged.glb": {
+      "sha256": "ffa461e5c928fd60cd3a58033d2fd882d011130e1b5b31b20014b3b55187390d",
+      "bytes": 732144,
+      "heroId": "marauder"
+    },
+    "quartermaster-rigged.glb": {
+      "sha256": "375a7e0a65d9cdb38eab2cc314374a797ffc217e47ebd873cb93929610e4e0bf",
+      "bytes": 766488,
+      "heroId": "quartermaster"
+    }
+  }
+}

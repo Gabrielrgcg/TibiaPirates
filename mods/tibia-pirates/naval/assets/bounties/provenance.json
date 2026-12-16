@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "generator": "built-in image_gen",
+  "originalConcepts": "Unmodified original 1536 x 1024 two-view sheets; exact original prompts in concepts/prompts.json.",
+  "prompts": "prompts.json",
+  "sources": {
+    "paper": "exec-59a81795-65e6-4efd-abc2-f77a83e59263.png",
+    "nix": "exec-5b2b2320-c560-4a22-a99e-29e305fe0478.png",
+    "sile": "exec-27c1a76d-dfa4-4ce5-91e4-8bb17839067a.png",
+    "rask": "exec-9aa3be9c-639e-4cac-8e85-524e4a2fb496.png",
+    "brakka": "exec-e40361d5-fe9f-424f-af8e-5cec83ba9b69.png",
+    "captain-veyr": "exec-02ba5013-0590-4435-ab7d-13614ed1a6e3.png",
+    "ghost-crew": "exec-ed693425-09a9-4c5e-bc09-830d556c5175.png",
+    "ghostShip": "exec-fe635cc3-bb64-445b-a202-af84eef3b131.png"
+  },
+  "exportRecipe": "Paper and key art converted RGB WebP quality 96/95, no crop. Medal alpha preserved, proportional 512px WebP quality 96. Original concept WebPs copied byte-for-byte. Posters exported by scripts/export-bounties.mjs from live DOM at 1536 x 2048 WebP q96; exact text from encounterQuote().",
+  "assets": [
+    {
+      "file": "achievements/brakka.webp",
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "41e5ff99271a471ddfc3f9242cf50a624bb9c01438c3ea1667532e6421394f1a",
+      "alpha": true
+    },
+    {
+      "file": "achievements/captain-veyr.webp",
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "33343c5b4c41fc751d9bd8888b5006e2803b41cfb579df93baf91eb9f2380c41",
+      "alpha": true
+    },
+    {
+      "file": "achievements/ghost-crew.webp",
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "113507384e2c2f6cf6811b250cd7d76283f9f26e05a89b6fb5de590e3d574d26",
+      "alpha": true
+    },
+    {
+      "file": "achievements/nix.webp",
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "ea100b1969ce1318b3c8f9d0af7b78defbad5dc958b2d9d0aa5a7eefbacb7e75",
+      "alpha": true
+    },
+    {
+      "file": "achievements/rask.webp",
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "783d95557951f229dc9be73091d6a8e6526b1653dc3fda4a8d323a31be295838",
+      "alpha": true
+    },
+    {
+      "file": "achievements/sile.webp",
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "db7f8f1a4aa0bbe9c601031a011a11702b3cdc13d2357c8fc27646def1509ca1",
+      "alpha": true
+    },
+    {
+      "file": "concepts/brakka.webp",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "d414706ea74309bcf1f856eb92e6486c8b28a30b4acc73ed1790d3267db08072",
+      "alpha": false
+    },
+    {
+      "file": "concepts/captain-veyr.webp",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "58e8292142b6d400dca121165d3763a1ae3c6ad9c33e4a2142de34bd954344d7",
+      "alpha": false
+    },
+    {
+      "file": "concepts/nix.webp",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "bcc95d9ae1c403b075d2d94261245e210e2da15139ad6ed86461ccc128925e91",
+      "alpha": false
+    },
+    {
+      "file": "concepts/rask.webp",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "04688bb7b1ae0ef7552163e9dbd83641d6be90035a64faaad0851e132e900a01",
+      "alpha": false
+    },
+    {
+      "file": "concepts/sile.webp",
+      "size": [
+        1536,
+        1024
+      ],
+      "sha256": "0dc0ad7e6f9c33ff2eab732df244339b539caf5ed6e8220eb94834ce4defd072",
+      "alpha": false
+    },
+    {
+      "file": "ghost-ship.webp",
+      "size": [
+        1672,
+        941
+      ],
+      "sha256": "e36f68248301c05b41efdb697f6e74cd0492c08de0d082580bd8a8a27783d363",
+      "alpha": false
+    },
+    {
+      "file": "paper.webp",
+      "size": [
+        1086,
+        1448
+      ],
+      "sha256": "6150f1e22a32918acda08a223ea533eff2993de11f2cdcf3edf860c8c9b13f60",
+      "alpha": false
+    },
+    {
+      "file": "posters/brakka.webp",
+      "size": [
+        1536,
+        2048
+      ],
+      "sha256": "56514a9656c3511fd34d6d001ca8847674034340b395e55cae873d601c86372d",
+      "alpha": false
+    },
+    {
+      "file": "posters/captain-veyr.webp",
+      "size": [
+        1536,
+        2048
+      ],
+      "sha256": "df27658f52a096296ba0ba3ccb6777314c2581bf28f48db81dacffd9e5b59794",
+      "alpha": false
+    },
+    {
+      "file": "posters/ghost-crew.webp",
+      "size": [
+        1536,
+        2048
+      ],
+      "sha256": "7d631b9289033bedfcc4855f83cacf30690f9d010a4112554b5dc0d260be2e76",
+      "alpha": false
+    },
+    {
+      "file": "posters/nix.webp",
+      "size": [
+        1536,
+        2048
+      ],
+      "sha256": "e20baad3c3be8d73ec1e13a039a85691ba9ced94f473279ddfc52b56670a7b0c",
+      "alpha": false
+    },
+    {
+      "file": "posters/rask.webp",
+      "size": [
+        1536,
+        2048
+      ],
+      "sha256": "31e160947c87a8939528f823a994d1058911dfad6b1ad67ee430cfc7c634fc1f",
+      "alpha": false
+    },
+    {
+      "file": "posters/sile.webp",
+      "size": [
+        1536,
+        2048
+      ],
+      "sha256": "f5791c40dc3d437ab3d4ad111c18c4a06e0a9cf4e35025234c4e48672c4048c9",
+      "alpha": false
+    }
+  ],
+  "references": {
+    "paper": [],
+    "nix": [
+      "concepts/nix.webp"
+    ],
+    "sile": [
+      "concepts/sile.webp",
+      "sources.nix (original generated PNG as style reference)"
+    ],
+    "rask": [
+      "concepts/rask.webp",
+      "sources.nix (original generated PNG as style reference)"
+    ],
+    "brakka": [
+      "concepts/brakka.webp",
+      "sources.nix (original generated PNG as style reference)"
+    ],
+    "captain-veyr": [
+      "concepts/captain-veyr.webp",
+      "sources.nix (original generated PNG as style reference)"
+    ],
+    "ghost-crew": [
+      "sources.nix (original generated PNG as style reference)"
+    ],
+    "ghostShip": []
+  }
+}

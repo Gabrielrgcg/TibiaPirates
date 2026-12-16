@@ -1,0 +1,10 @@
+import {spawn} from 'node:child_process';
+import {resolve} from 'node:path';
+import {existsSync,readFileSync} from 'node:fs';
+const executable=process.env.ASEPRITE,ligase=process.env.LIGASE_ROOT;
+if(!executable||!ligase||!existsSync(resolve(ligase,'extension/surface.lua')))throw Error('Set ASEPRITE to the installed executable and LIGASE_ROOT to the read-only Liga Extent checkout.');
+const args=['--batch','--script-param','ligase='+resolve(ligase),'--script-param','output='+resolve('assets/map/coasts/thais-native/models'),'--script',resolve(import.meta.dirname,'export-coast-models.lua')];
+const count=JSON.parse(readFileSync('assets/map/coasts/thais-native/models/index.json')).models.length;
+const child=spawn(executable,args,{windowsHide:true,stdio:['ignore','pipe','pipe']});let passed=false,last='';
+const log=data=>{process.stdout.write(data);last=(last+data).slice(-4096);if(new RegExp('COAST_MODELS_PASSED '+count+'(?:\\s|$)').test(last))passed=true;};child.stdout.on('data',log);child.stderr.on('data',log);
+const timer=setTimeout(()=>child.kill(),180000);child.once('error',error=>{clearTimeout(timer);console.error(error.message);process.exitCode=1;});child.once('exit',code=>{clearTimeout(timer);if(code!==0||!passed)process.exitCode=1;});
