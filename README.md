@@ -8,7 +8,7 @@ A local browser game with four modes available immediately. Run it on your own c
 
 Install [Node.js](https://nodejs.org/) 24.7 or newer with npm. Use a desktop browser with WebGL 2 and hardware acceleration enabled. The first installation needs an internet connection.
 
-**Windows** — [download the ZIP](https://github.com/Gabrielrgcg/TibiaPirates/archive/HEAD.zip), extract it, and double-click **Pirates-Start.bat**. Keep the terminal open while you play.
+**Windows** — [download the ZIP](https://github.com/Gabrielrgcg/TibiaPirates/archive/refs/heads/codex/standalone.zip), extract it, and double-click **Pirates-Start.bat**. Keep the terminal open while you play.
 
 **Windows, macOS or Linux** — open a terminal in the extracted folder and run
 
@@ -54,6 +54,6 @@ npm run leak-guard
 
 The leak guard requires a Git checkout. Use `git config core.hooksPath .githooks` to enable it before committing. `bash scripts/test-all` runs the complete offline gate. Private-asset checks skip when their inputs are absent.
 
-For the browser smoke test, set `NAVAL_BROWSER` to a local Chromium or Edge executable and run `npm run verify:browser`. It starts a separate server on an unused port with temporary saves, visits the four cards and saves screenshots under `build/browser/`.
+For the browser smoke test, set `NAVAL_BROWSER` to a local Chromium or Edge executable and run `npm run verify:browser`. It starts a separate server on an unused port with temporary saves, visits the four cards and saves screenshots under `build/browser/`. Run `npm run verify:browser -- versus` for a two-captain matchmaking check.
 
 See the [project layout and private asset boundary](mods/tibia-pirates/README.md) and [asset credits](CREDITS.md).

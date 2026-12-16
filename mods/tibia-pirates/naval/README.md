@@ -1,8 +1,8 @@
 # Tibia Pirates naval engine
 
-See [Hero standard, aerial combat and marine progression](../../../docs/PIRATES_HERO_STANDARD.md) for the current rules.
+Use the [local launcher](../../../README.md) to enter **Naval Wars** against bots or **Arcade** for a solo campaign. To play a duel, select the two-captain link below the four game cards.
 
-The shared naval simulation and renderer power Tibia Pirates PvP and Solo Arcade. Start the unified local game with `npm run pirates:dev`; Node.js 24 and a browser are sufficient. Hosted public matches use scoped tickets and the ten-hero lobby draft. See [the game and integration guide](../README.md).
+The engine notes below also cover the original hosted and editor environments. Their workshop commands and private libraries are outside this distribution. Use `npm test` at the repository root to run the simulation checks.
 
 ## Controls
 

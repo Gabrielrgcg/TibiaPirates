@@ -49,11 +49,29 @@ try{
    await wait('document.querySelector(".pirates-hud:not([hidden])")&&!document.querySelector(".arcade-chart")');await painted('.sw-ocean');
   }else if(mode==='world/'){
    await painted('#island');
+   await click('#actions button');
+   await wait('document.getElementById("notice").textContent.includes("heal you. Follow")');
+   await click('#actions button:nth-child(2)');
+   await wait('document.getElementById("notice").textContent.includes("restored your health")');
    const x=await evaluate('Number(document.querySelector("#island").dataset.x)');
    await send('Input.dispatchKeyEvent',{type:'keyDown',key:'d',code:'KeyD',windowsVirtualKeyCode:68});
    await wait('Number(document.querySelector("#island").dataset.x)>'+x+'+.25');
    await send('Input.dispatchKeyEvent',{type:'keyUp',key:'d',code:'KeyD',windowsVirtualKeyCode:68});
-  }
+  }else if(mode==='versus'){
+   await wait('document.querySelector("#duel button:not(:disabled)")');
+   await evaluate(`(()=>{
+    const frame=document.createElement("iframe");frame.src="/versus";frame.id="opponent";
+    frame.style.cssText="position:fixed;right:0;top:0;width:50vw;height:100vh;z-index:1000";
+    document.body.append(frame);
+   })()`);
+   const both='[document,document.querySelector("#opponent").contentDocument]';
+   await wait(both+'.every(d=>d?.querySelector("#duel button:not(:disabled)"))');
+   await evaluate(both+'.forEach(d=>d.querySelector("#duel button").click())');
+   await wait(both+'.every(d=>d.querySelector("#duel button:not(:disabled)")?.textContent==="Accept duel")');
+   await evaluate(both+'.forEach(d=>d.querySelector("#duel button").click())');
+   await wait(both+'.every(d=>d.querySelector(".sw-ocean")&&!d.querySelector(".voyage-loading"))');
+   await painted('.sw-ocean');
+  }else throw Error('Unknown mode '+mode);
   await browser.screenshot(mode.replace('/',''));console.log('Played '+mode);
  }
  const failed=browser.events.filter(e=>e.method==='Network.responseReceived'&&e.params.response.status>=400).map(e=>[e.params.response.status,e.params.response.url]);

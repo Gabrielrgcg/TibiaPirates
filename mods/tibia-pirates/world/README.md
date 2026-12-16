@@ -1,6 +1,12 @@
-# Persistent Pirates world
+# Open Tibia World
 
-Pirates uses Rookgaard and the connected mainland on source floors **0â€“15**. The local account portal provides four independent MMO characters, appearance, deletion, Enter World and Games. TibiaCamp's existing characters and task game retain their original API and rules.
+Use the [local launcher](../../../README.md) and choose **Open Tibia World** to enter Saltwind Cay as a guest. The island uses the persistent simulation with its own terrain and encounters. The [standalone game guide](../README.md) describes the optional private export.
+
+## Original mainland development notes
+
+The rest of this document records the original hosted game, its private tools and the full mainland. Those instructions require resources outside this distribution.
+
+Pirates uses Rookgaard and the connected mainland on source floors **0–15**. The local account portal provides four independent MMO characters, appearance, deletion, Enter World and Games. TibiaCamp's existing characters and task game retain their original API and rules.
 
 On a hosted world, sign into TibiaCamp and choose **Tibia Pirates** above the Camp character slots. An empty Pirates roster opens **Create character**. Returning players select a saved pirate and choose **Enter World**. This works with zero Camp characters. Camp exchanges its one-use management ticket before the tab navigates to `/world/`. Only the Pirates roster session and the displayed account name carry across. When the player chooses a pirate, the world checks ownership and issues a single-use entry ticket for that character.
 

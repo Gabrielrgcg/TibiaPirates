@@ -1,18 +1,8 @@
-# Deepwater
+# Deepsea Fishing
 
-The mainland is integrated into ordinary expeditions and public competitions,
-with shared Naval PvP rendering/collision and the physical capture rules from the
-prototype. Use the normal Pirates launcher; see [shared mainland setup](../../../docs/MAINLAND_MAP.md).
-
-The local imported coast now has textured 3D walls, floors and roofs on source floors 0–7, with 1.75 m storeys and editable Aseprite base models. See [Private coast 3D build and editing](../../../docs/COAST_3D.md). Press **C** in the local coast preview to use the perspective camera.
-
-See [Hero standard, aerial combat and marine progression](../../../docs/PIRATES_HERO_STANDARD.md) for the current rules.
+Follow the [local setup](../../../README.md) and choose **Deepsea Fishing**. Select **Cast off** to start with a crew of bots. Your fishing career is saved on this computer.
 
 The 1–5 player co-op fishing component of Tibia Pirates, sharing its naval simulation and character systems. Each voyage lasts ten minutes. Harpoon creatures, tire them through cable loads, and secure as many catches as possible. Sinking immediately ends the voyage and loses its catch. Catch coins are divided among the human departure roster; each player receives a personal marine-card roll.
-
-## Start
-
-Use `npm run pirates:dev` or `Pirates-Start.bat`, then choose Deepwater Fishing. The local guest career is isolated from hosted careers. Hosted entry uses a TFS-issued Pirates expedition ticket, never an account bearer. See [the unified mod guide](../README.md).
 
 ## Play
 
@@ -78,7 +68,11 @@ another attempt. The browser verifier is `scripts/verify-net-loot-browser.mjs`.
 
 Bot harpoon operators use manual reel/payout decisions through the same cable solver. Sailing bots require a destination, repair bots require supplies and walk to damaged parts, and human operators can relieve bots by walking to their stations. Unassigned bots stand by.
 
-## Experimental local camera modes
+## Engine reference
+
+The remaining notes describe the original development setup. Hosted competitions, internal workshops and their npm scripts are outside the standalone quick start. Run `npm test` at the repository root for the simulation tests.
+
+### Experimental local camera modes
 
 Run `npm run fishing:cameras` (also enabled by `npm run fishing:kraken`) and open the printed loopback URL. Choose a hero to enter the real in-memory expedition. The camera starts in P45; **C** switches between P45 and third person. **Esc** opens graphics settings in the pause menu. Hosted Deepwater remains unchanged: `createFishingServer({ development: true, experimentalCameras: true })` is an explicit opt-in and refuses a non-loopback bind. `/api/status` advertises this capability; ordinary servers default to false. There is no new environment key, migration, account permission or game-server connection.
 
