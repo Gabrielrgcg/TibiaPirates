@@ -46,7 +46,7 @@ test('private account can enter the complete world and switch to all three caree
  assert.equal(app.world.atlas.profile.id,'pirates-world');
  assert.ok(app.world.atlas.cities.some(c=>c.name==='Thais'));
  assert.ok(app.world.atlas.data.spawns.length>1000);
- for(const path of ['/assets/860/Tibia.dat','/assets/860/Tibia.spr','/world/held-items/index.json','/pirates/modules/naval/assets/outfits/134.glb','/pirates/modules/world/web/assets/creatures/rat-animated.glb','/world/ui/skin/rounded.otf']){
+ for(const path of ['/assets/860/Tibia.dat','/assets/860/Tibia.spr','/world/held-items/index.json','/pirates/modules/naval/assets/outfits/134.glb','/pirates/modules/world/web/assets/creatures/Rat-animated.glb','/world/ui/skin/rounded.otf']){
   const r=await get(path,{method:'HEAD'});assert.equal(r.status,200,path);
  }
  await send('/world/api/logout',{},entered.token);

@@ -1,11 +1,12 @@
 import {start} from '../start.mjs';
+import {configuredRoot} from '../scripts/setup.mjs';
 import {reviewBrowser} from '../mods/tibia-pirates/naval/scripts/review-browser.mjs';
 import {mkdir,mkdtemp} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import assert from 'node:assert/strict';
 import {randomBytes} from 'node:crypto';
 import {PNG} from 'pngjs';
-const campRoot=process.env.PIRATES_CAMP_ROOT;
+const campRoot=await configuredRoot();
 const output=resolve(campRoot?'build/private-browser':'build/browser');
 await mkdir(output,{recursive:true});
 const directory=await mkdtemp(resolve(output,'saves-'));

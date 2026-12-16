@@ -1,4 +1,4 @@
-import {readFile} from 'node:fs/promises';
+import {configuredRoot} from './scripts/setup.mjs';
 import {campAssets} from './mods/tibia-pirates/local/camp.mjs';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
@@ -17,11 +17,7 @@ export async function start({directory=resolve(import.meta.dirname,'build/saves'
  }catch(error){await app.close();throw error;}
 }
 export async function launch(){
- let campRoot=process.env.PIRATES_CAMP_ROOT;
- if(!campRoot){
-  try{campRoot=JSON.parse(await readFile(new URL('./build/tibiacamp.json',import.meta.url),'utf8')).root;}
-  catch(error){if(error.code!=='ENOENT')throw error;}
- }
+ const campRoot=await configuredRoot();
  if(campRoot)console.log('Loading Rookgaard, the mainland and local model libraries…');
  const options={campRoot,port:Number(process.env.PIRATES_PORT??8787),privateWorld:process.env.PIRATES_PRIVATE_WORLD==='on'};
  const {app,base}=await start(options).catch(error=>{

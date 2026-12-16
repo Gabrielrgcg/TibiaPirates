@@ -85,6 +85,8 @@ const CREATURE_MODELS = {
   109: {file:'gazer-animated.glb', move:'Float'}
 };
 
+export const creatureModelFiles=Object.freeze([...new Set(Object.values(CREATURE_MODELS).map(model=>model.file))]);
+
 function modelFor(actor){
   if(actor.creature||actor.terrainSupport==='creature')return CREATURE_MODELS[actor.nativeLooktype];
 }

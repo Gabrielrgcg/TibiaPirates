@@ -23,7 +23,12 @@ export function inspectFile(path, { size, head }) {
 
   const v = [];
   const add = (rule, detail) => v.push({ path, rule, detail });
-  if (/^(?:assets|build|node_modules)\//i.test(path.replace(/\\/g, '/')) || /(?:^|\/)(?:local-secret|[^/]+\.sqlite(?:-wal|-shm)?)$/i.test(path)) add('private-data','local files cannot be published');
+  const normalized = path.replace(/\\/g, '/');
+  if (/^(?:assets|build|node_modules)\//i.test(normalized)
+    || /(?:^|\/)(?:assets\/client\/860|assets\/map\/mainland|world\/web\/assets|naval\/assets\/outfits|\.generated)\//i.test(normalized)
+    || /(?:^|\/)(?:tibiacamp\.json|local-secret|[^/]+\.sqlite(?:-wal|-shm)?)$/i.test(normalized)) {
+    add('private-data', 'local files cannot be published');
+  }
   const e = ext(path);
   const name = base(path);
 

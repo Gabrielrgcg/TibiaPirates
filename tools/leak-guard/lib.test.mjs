@@ -57,3 +57,9 @@ test('the exception is exact: other paths and asset kinds are still rejected', (
 });
 
 test('no client asset exemptions',()=>assert.equal(ALLOWED_FOR_TEST.size,0));
+
+test('private libraries and machine settings stay out of the public snapshot even when force-added',()=>{
+ for(const path of ['tibiacamp.json','mods/tibia-pirates/world/.generated/skin/data/ui.png','mods/tibia-pirates/world/web/assets/creatures/Rat-animated.glb','mods/tibia-pirates/naval/assets/outfits/128.glb','extra/assets/client/860/held-items/index.json','copy/assets/map/mainland/manifest.json']){
+  assert.ok(inspectFile(path,{head:Buffer.alloc(4),size:4}).some(v=>v.rule==='private-data'),path);
+ }
+});

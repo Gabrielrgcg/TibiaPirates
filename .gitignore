@@ -17,3 +17,4 @@ mods/tibia-pirates/world/web/assets/
 *.pic
 local-secret
 *.log
+tibiacamp.json
