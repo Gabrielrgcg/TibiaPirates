@@ -31,7 +31,7 @@ async function update(){
   }else if(ticket){
    boarding=true;panel.hidden=true;game.hidden=false;
    await mountShipWars({element:game,character:captain.character,characterName:captain.character.name,lockedHero:true,
-    transport:new HttpShipWarsTransport(ticket.base,{accountToken:ticket.token,requestTimeout:10000}),onExit:leave,onReturnToCrew:leave});
+    transport:new HttpShipWarsTransport(ticket.base,{accountToken:ticket.token,requestTimeout:10000,credentials:'same-origin'}),onExit:leave,onReturnToCrew:leave});
    return;
   }else if(accepting)throw Error('The invitation expired. Queue again with both captains.');
   setTimeout(update,450);

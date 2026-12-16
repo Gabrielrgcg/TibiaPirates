@@ -43,6 +43,14 @@ The server listens on loopback only. Guest saves are in `build/saves/` on the co
 
 The public world uses the Pirates RPG simulation on an original island, with an independent guest character and a compact island interface. The private Rookgaard and mainland map, original client data and private outfit library are excluded. The standalone Adventurer uses the included Corsair artwork and keeps Adventurer stats. The sound bank is synthesized locally from original recipes.
 
+## Local Rookgaard and mainland
+
+If you have the original private TibiaCamp export and client libraries, set `PIRATES_CAMP_ROOT` to the folder containing its `assets/` and `mods/` directories. To remember that folder for both launchers, save a JSON object with a single `root` property in the ignored file `build/tibiacamp.json`. Use forward slashes in the path. An incomplete configured folder stops startup with an error.
+
+Run **Pirates-Start.bat** or `npm start`. Select **Create account** to register locally and sign in. Returning players use **Log in**. The four game cards appear immediately. Only **Open Tibia World** needs a world character. Choose a name and outfit, create the character, then press **Enter world**. Use **WASD** to walk, **F** to interact, **C** for the camera, and right-click to use items or attack. **Games** takes you home from a safe area. **Account** returns to character selection.
+
+Private mode reads the original map, client data, skin and models in place. It creates separate local account and character databases in `build/saves/world/`. Keep that folder and its local signing key together when backing up saves. No online TibiaCamp login or production database is used. Keep the server on loopback and never share the private folder or saves.
+
 ## Development
 
 ```sh

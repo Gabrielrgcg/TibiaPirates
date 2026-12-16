@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-standalone>
+<html lang="en" {{mode}}>
 <head>
  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
  <title>Tibia Pirates · Choose a game</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="/pirates/modules/naval/assets/ui/harbor-anchor.svg">
@@ -11,7 +11,7 @@
   <nav class="modes" aria-label="Game modes">
    <a href="/world/" class="card">
     <img class="cover" src="/pirates/modules/naval/assets/arcade/sea-chart.webp" alt="">
-    <div><small>Persistent RPG</small><h2>Open Tibia World</h2><p>Explore Saltwind Cay, hunt shore rats and trade your finds with the islanders.</p><strong>Enter world</strong></div>
+    <div><small>Persistent RPG</small><h2>Open Tibia World</h2><p>{{world}}</p><strong>Enter world</strong></div>
    </a>
    <a href="/training" class="card">
     <img class="cover" src="/pirates/modules/naval/assets/ui/arcade-sea-v1.webp" alt="">
@@ -26,6 +26,8 @@
     <div><small>Solo campaign</small><h2>Arcade</h2><p>Hire a crew and chase the ghost fleet through six acts of The Last Watch.</p><strong>Open campaign</strong></div>
    </a>
   </nav>
-  <footer><span>Local play · Progress saved on this computer</span><a href="/versus">Naval Wars with two local captains ↗</a></footer>
+  <p class="issue" role="alert"></p>
+  <footer><span>{{account}}</span><a href="/versus">Naval Wars with two local captains ↗</a></footer>
  </main>
+{{script}}
 </body></html>

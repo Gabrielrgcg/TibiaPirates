@@ -15,6 +15,8 @@ The default world is Saltwind Cay. Its terrain and encounters are defined in `wo
 
 ### Optional private development files
 
-The original mainland renderer and import tools remain for owners of an existing matching export. Setting `PIRATES_PRIVATE_WORLD=on` requires the complete private export in `assets/map/mainland/`, including the matching version-2 world catalogue. The full client also expects the private 8.60 files under `assets/client/860/`, the matching outfit models in `naval/assets/outfits/` and the creature and held-item libraries in `world/web/assets/`. The classic skin preparation script verifies its pinned resources and may fetch missing skin files on first use. Private world saves use a separate SQLite file. This path is optional and outside the public quick start.
+The [local account setup](../../README.md#local-rookgaard-and-mainland) reads a matching version-2 export from `assets/map/mainland/`. The original client data, outfits and held models live under `assets/client/860/`. The classic skin lives in `mods/tibia-pirates/world/.generated/skin/` and the creature models in `mods/tibia-pirates/world/web/assets/creatures/`. Requests use the existing scoped map and model handlers on loopback. The local world editor is disabled.
+
+The account gateway consumes the HttpOnly login cookie before dispatching to a game. Characters and the three game profiles use scoped tickets and separate save records. Set `PIRATES_CAMP_ROOT` explicitly for the private integration suite and the browser check. Both use disposable accounts separate from your play saves.
 
 Never commit private game data, imported models, client files, maps, credentials or saves. Keep the game bound to loopback. Earlier component guides and authoring utilities describe the original development environment. Their hosted, editor, private library and deployment instructions are outside the standalone distribution.

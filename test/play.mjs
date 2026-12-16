@@ -3,10 +3,13 @@ import {reviewBrowser} from '../mods/tibia-pirates/naval/scripts/review-browser.
 import {mkdir,mkdtemp} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import assert from 'node:assert/strict';
-const output=resolve('build/browser');
+import {randomBytes} from 'node:crypto';
+import {PNG} from 'pngjs';
+const campRoot=process.env.PIRATES_CAMP_ROOT;
+const output=resolve(campRoot?'build/private-browser':'build/browser');
 await mkdir(output,{recursive:true});
 const directory=await mkdtemp(resolve(output,'saves-'));
-const {app,base}=await start({directory,port:0});
+const {app,base}=await start({directory,port:0,campRoot});
 let browser;
 try{
  browser=await reviewBrowser(output,{args:['--enable-unsafe-swiftshader','--disable-dev-shm-usage']});
@@ -14,8 +17,12 @@ try{
  await send('Network.enable');
  await send('Emulation.setDeviceMetricsOverride',{width:1366,height:768,deviceScaleFactor:1,mobile:false});
  const wait=async expression=>{
-  for(let n=0;n<160;n++){
+  for(let n=0;n<(campRoot?480:160);n++){
    if(await evaluate('Boolean('+expression+')'))return;
+   const failure=await evaluate('document.querySelector(\'[role=alert]\')?.textContent');
+   if(failure)throw Error(failure);
+   const refused=browser.events.find(e=>e.method==='Network.responseReceived'&&e.params.response.status>=400);
+   if(refused)throw Error('HTTP '+refused.params.response.status+' on '+new URL(refused.params.response.url).pathname);
    await new Promise(r=>setTimeout(r,180));
   }
   throw Error('Timed out waiting for '+expression);
@@ -31,6 +38,18 @@ try{
   await evaluate('document.fonts.ready.then(()=>true)');
  };
  const painted=async selector=>wait('(()=>{const c=document.querySelector('+JSON.stringify(selector)+');if(!c||c.width<100)return false;const v=document.createElement("canvas");v.height=v.width=32;const ctx=v.getContext("2d");ctx.drawImage(c,0,0,32,32);return new Set(new Uint32Array(ctx.getImageData(0,0,32,32).data.buffer)).size>20})()');
+ const password=randomBytes(18).toString('hex');
+ async function login(create=false){
+  await wait('document.querySelector("#login")');
+  if(create){
+   await evaluate('document.fonts.ready.then(()=>true)');
+   await browser.screenshot('login');await click('#signup');
+  }
+  await evaluate('(()=>{const f=document.getElementById("login").elements; f.account.value="testcaptain";f.password.value=f.confirmation.value='+JSON.stringify(password)+';})()');
+  await click('#login [type=submit]');
+  await wait('document.querySelector("#captain")?.textContent==="testcaptain"');
+ }
+ if(campRoot){await browser.navigate(base+'/');await login(true);}
  await home();await browser.screenshot('home');
  const modes=process.argv.slice(2);
  for(const mode of modes.length?modes:['training','deepwater','solo','world/']){
@@ -47,6 +66,22 @@ try{
    await evaluate('[...document.querySelectorAll(".cp-main-actions button")].find(b=>b.textContent.includes("Choose act")).click()');
    await click('[data-act="0"]');await click('[data-difficulty="story"]');await click('.atlas-launch');
    await wait('document.querySelector(".pirates-hud:not([hidden])")&&!document.querySelector(".arcade-chart")');await painted('.sw-ocean');
+  }else if(mode==='world/'&&campRoot){
+    await wait('document.querySelector("#create:not([hidden]) select[name=outfit]")?.options.length>1');
+    await evaluate('document.querySelector("#create input").value="Avelyn"');
+    await click('#create button');await click('[data-enter]');
+   await wait('document.querySelector(".world-ocean")&&!document.querySelector(".world-loading")');
+   const clip=await evaluate('(()=>{const {x,y,width,height}=document.querySelector(".dw-perspective").getBoundingClientRect();return {x,y,width,height,scale:1}})()');
+   assert.ok(clip.width>300&&clip.height>200);
+   const scene=await send('Page.captureScreenshot',{format:'png',clip});
+   const {data}=PNG.sync.read(Buffer.from(scene.data,'base64'));
+   assert.ok(new Set(new Uint32Array(data.buffer,data.byteOffset,data.byteLength/4)).size>400,'The visible 3D scene has rendered');
+   const position='document.querySelector("[data-position]").textContent';
+   const before=await evaluate(position);
+   await send('Input.dispatchKeyEvent',{type:'keyDown',key:'d',code:'KeyD',windowsVirtualKeyCode:68});
+   await wait(position+'!=='+JSON.stringify(before));
+   await send('Input.dispatchKeyEvent',{type:'keyUp',key:'d',code:'KeyD',windowsVirtualKeyCode:68});
+   console.log('World movement confirmed',before,await evaluate(position));
   }else if(mode==='world/'){
    await painted('#island');
    await click('#actions button');
@@ -73,6 +108,15 @@ try{
    await painted('.sw-ocean');
   }else throw Error('Unknown mode '+mode);
   await browser.screenshot(mode.replace('/',''));console.log('Played '+mode);
+  if(campRoot&&mode==='world/'){await click('[data-games]');await wait('document.querySelector("#captain")?.textContent==="testcaptain"');}
+ }
+ if(campRoot){
+  await home();await click('#logout');await login();
+  if(!modes.length||modes.includes('world/')){
+   await click('a[href="/world/"]');
+   await wait('document.querySelector("[data-enter] b")?.textContent==="Avelyn"');
+   console.log('Character persisted after signing out and back in.');
+  }
  }
  const failed=browser.events.filter(e=>e.method==='Network.responseReceived'&&e.params.response.status>=400).map(e=>[e.params.response.status,e.params.response.url]);
  assert.deepEqual(failed,[]);

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-mainland>
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Open Tibia World · Tibia Pirates</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="data:,">
+</head>
+<body class="home">
+ <main class="entry roster">
+  <a href="/" class="back">← All games</a>
+  <p class="ribbon">Open Tibia World</p>
+  <section class="panel book">
+   <h1>Choose a character</h1>
+   <div id="characters"></div>
+   <form id="create" hidden>
+    <label>Character name<input name="name" required maxlength="29" placeholder="e.g. Arlen Vale"></label>
+    <div class="row">
+     <label>Character<select name="sex"><option value="male">Male</option><option value="female">Female</option></select></label>
+     <label>Outfit<select name="outfit"></select></label>
+    </div>
+    <button type="submit" class="action">Create character</button>
+   </form>
+   <button id="new" type="button" class="link" hidden>+ Create another character</button>
+   <p role="alert" class="issue"></p>
+  </section>
+  <p class="fine">Rookgaard &amp; Mainland · Up to four characters</p>
+ </main>
+ <script type="module" src="/roster.mjs"></script>
+</body></html>

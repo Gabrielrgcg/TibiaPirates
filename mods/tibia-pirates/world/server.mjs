@@ -17,7 +17,7 @@ async function body(req){let bytes=0,text='';for await(const chunk of req){bytes
 export function snapshotSlotDue(slot,first,steps){return (slot-first+SNAPSHOT_SLOTS)%SNAPSHOT_SLOTS<steps;}
 
 /** The world consumes scoped tickets only. Account sessions terminate at the account adapter. */
-export function createWorldService({world,accounts=null,guestAccess=false,ticketSecret,local=false,allowedOrigin=null,gameEntry=null,legacyProof=null,now=Date.now,monotonic=()=>performance.now(),autoTick=true}={}){
+export function createWorldService({world,accounts=null,browserSessions=false,guestAccess=false,ticketSecret,local=false,allowedOrigin=null,gameEntry=null,legacyProof=null,now=Date.now,monotonic=()=>performance.now(),autoTick=true}={}){
  if(!ticketSecret||ticketSecret.length<32)throw Error('A world ticket secret is required.');
  const sessions=new Map(),rates=new Map(),streams=new Set(),store=world.store;let timer,broadcastTick=0,streamSerial=0,closed=false,frame=0,pruneAt=0;
  const nowSec=()=>Math.floor(now()/1000),clock=new SimulationClock(30,monotonic());
@@ -37,14 +37,19 @@ export function createWorldService({world,accounts=null,guestAccess=false,ticket
     if(!local||!accounts)throw fail('Use the shared TibiaCamp account service.',404);
     if(req.method!=='POST'&&!(path==='/account/session'&&['GET','DELETE'].includes(req.method)))throw fail('Method not allowed.',405);
     if(path==='/account/session'&&req.method==='GET'){reply(res,accounts.authenticate(bearer(req)));return true;}
-    if(path==='/account/session'&&req.method==='DELETE'){accounts.logout(bearer(req));reply(res,{ok:true});return true;}
+    if(path==='/account/session'&&req.method==='DELETE'){accounts.logout(bearer(req));if(browserSessions)res.setHeader('Set-Cookie','pirates_login=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0');reply(res,{ok:true});return true;}
     const data=await body(req);let value;
     if(['/account/create','/account/session'].includes(path)&&++rate.logins>60)throw fail('Too many login attempts.',429);
     if(path==='/account/create')value={account:await accounts.create(data)};
     else if(path==='/account/session')value=await accounts.login(data);
     else if(path==='/account/refresh')value=accounts.refresh(bearer(req));
     else if(path==='/account/world-ticket'){const account=accounts.authenticate(bearer(req));if(Object.keys(data).some(k=>!['scope','characterId','profileId'].includes(k))||!['manage','world','game'].includes(data.scope)||[data.characterId,data.profileId].some(s=>s!==undefined&&(typeof s!=='string'||s.length>100)))throw fail('Invalid ticket scope.');value={ticket:mintWorldTicket({account:account.subject,...data},ticketSecret,nowSec()),expiresIn:90};}
-    else throw fail('Not found.',404);reply(res,value);return true;
+    else throw fail('Not found.',404);
+    if(browserSessions&&value.token){
+     res.setHeader('Set-Cookie','pirates_login='+value.token+'; HttpOnly; SameSite=Strict; Path=/; Max-Age=900');
+     value={expiresAt:value.expiresAt};
+    }
+    reply(res,value);return true;
    }
    if(path==='/world/api/manage'){if(req.method!=='POST')throw fail('Method not allowed.',405);const d=await body(req),claims=consume(d.ticket,'manage');reply(res,{token:issue(claims.account,'manage'),expiresIn:900});return true;}
    if(path==='/world/api/manage-end'){if(req.method!=='POST')throw fail('Method not allowed.',405);const s=auth(req,'manage');for(const [key,v]of sessions)if(v.account===s.account&&v.scope==='manage')sessions.delete(key);reply(res,{ok:true});return true;}
